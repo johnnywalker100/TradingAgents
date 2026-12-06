@@ -1,0 +1,32 @@
+# Swing-trading rules for the daily cloud routine.
+# The routine reads this file every run. Change a value here and push; the next run uses it.
+
+mode: paper            # paper = analyze and journal only, place NO orders. live = place real orders.
+
+account: Robinhood Agentic account only (never any other Robinhood account)
+starting_capital_usd: 1000
+
+instruments: long US stocks and ETFs only   # no options, no crypto, no shorting, no margin
+max_open_positions: 4
+max_position_usd: 250
+min_cash_reserve_usd: 0
+order_type: limit                           # limit orders only, never market
+entry_limit_max_above_last_pct: 0.5         # entry limit no more than 0.5% above the last price
+stop_loss_pct: 7                            # every position gets a stop this far below entry
+take_profit_pct: 15                         # optional target; sell half or all when reached
+max_holding_days: 20                        # exit a position held longer than this unless the thesis is re-confirmed
+max_new_entries_per_day: 2
+max_daily_loss_usd: 75                      # if the account is down more than this since yesterday's close, no new entries today
+settled_cash_only: true                     # never buy with unsettled sale proceeds
+
+watchlist:                                  # candidates; the research may add up to 3 more liquid US names per run
+  - SPY
+  - QQQ
+  - IWM
+  - XLK
+  - XLF
+  - XLE
+  - XLV
+  - NVDA
+  - MSFT
+  - AAPL
