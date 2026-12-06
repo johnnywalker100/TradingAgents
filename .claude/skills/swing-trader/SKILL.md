@@ -29,8 +29,13 @@ You do the research yourself, using the Tauric connector for data and TradingAge
 
 - Load the Tauric tools with ToolSearch (query "Tauric"). Use them for quotes, price history, technical indicators,
   market movers and sector moves, macro series, company profiles, statements, estimates, earnings dates and news.
-- Use only Tauric **data** tools. Do not start Tauric research runs, copilot runs or model inference: they spend the
-  small daily AI allowance. Keep the whole run under ~300 Tauric data requests (the daily data allowance is 3,000).
+  Useful tools (all `mcp__Tauric__*`): `get_market_digest`, `get_equity_summary`, `get_equity_indices`,
+  `get_equity_sectors`, `get_equity_sector_rotation`, `get_equity_movers`, `get_cross_asset` (rates, 10Y yield),
+  `get_credit_spreads`, `get_security_quote`, `get_security_history`, `get_security_technicals` (SMA50, RSI, MACD,
+  Bollinger), `get_security_calendar` (next earnings), `get_security_digest`, `list_news` (pass a symbol; the
+  unfiltered feed includes crypto and other noise).
+- Use only Tauric **data** tools. Never call `create_research_run`, `get_security_research` or any copilot/inference
+  tool: they spend the small daily AI allowance. Keep the whole run under ~300 Tauric data requests (the daily data allowance is 3,000).
 - Follow these TradingAgents methods, which are in this repo: `specs/skills/market-brief/SKILL.md`,
   `specs/skills/macro-outlook/SKILL.md`, `specs/skills/technical-analysis/SKILL.md`,
   `specs/skills/risk-assessment/SKILL.md`. Read them before starting. Cite each figure's source and date.
