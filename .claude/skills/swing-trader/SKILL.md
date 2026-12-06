@@ -33,7 +33,7 @@ It asks TradingAgents for:
 
 Read the saved answers.
 
-If the script exits 2 (no `TAURIC_API_KEY`) or fails, do the same three pieces of research yourself instead: use
+If the script exits non-zero, or the saved answers are errors (e.g. an authentication or key error in the `.log` files), do the same three pieces of research yourself instead: use
 WebSearch / WebFetch for the latest session's market news and macro, and Yahoo Finance's chart endpoint
 (`curl -s "https://query1.finance.yahoo.com/v8/finance/chart/<SYMBOL>?range=6mo&interval=1d"`) for prices, computing
 20/50-day moving averages, 14-day RSI and distance from recent highs/lows. Save your write-up to

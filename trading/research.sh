@@ -10,10 +10,13 @@ MODEL="${TRADINGAGENTS_MODEL:-}"
 if ! command -v tradingagents >/dev/null 2>&1; then
   npm i -g @tauric/tradingagents@1.0.2 >/dev/null 2>&1 || { echo "install failed"; exit 1; }
 fi
-if [ -z "${TAURIC_API_KEY:-}" ]; then
-  echo "TAURIC_API_KEY is not set in this environment; research cannot run." >&2
+# The cloud environment injects the real Tauric key as a network secret on requests to api.tauric.ai,
+# so the CLI only needs a non-empty value here. Set TRADINGAGENTS_DISABLED=1 to skip the CLI entirely.
+if [ -n "${TRADINGAGENTS_DISABLED:-}" ]; then
+  echo "TradingAgents disabled for this environment." >&2
   exit 2
 fi
+export TAURIC_API_KEY="${TAURIC_API_KEY:-injected-by-network-secret}"
 
 DAY="$(TZ=America/New_York date +%F)"
 OUT="trading/research/$DAY"
@@ -28,6 +31,7 @@ ask() { # name, question
   tradingagents "${args[@]}" >"$OUT/$1.md" 2>"$OUT/$1.log"
   local code=$?
   echo "$1: exit $code"
+  [ $code -eq 0 ] || FAILED=1
   return 0
 }
 
@@ -39,3 +43,4 @@ fi
 
 ask 03-candidates "From this watchlist: $WATCH. Rank at most 3 names that are the best long swing-trade setups (1-4 week horizon) as of $DAY, using trend, momentum, relative strength vs SPY, upcoming earnings or events in the next 2 weeks, and recent news. For each: rating (strong buy / buy / hold / avoid), entry zone, invalidation (stop) level, target, catalyst, and the main risk. Say 'no setups' if none qualify. Exclude any name with earnings in the next 5 trading days."
 echo "saved to $OUT"
+[ "${FAILED:-0}" -eq 0 ] || exit 1
