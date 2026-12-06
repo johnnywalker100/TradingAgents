@@ -87,12 +87,16 @@ consensus and Tauric believe, and where this trade differs). Then scenario-analy
 the price each implies over 1-4 weeks, and the skew. Write `<SYM>-debate.md`.
 
 ### 2e. Deep research run on the final pick (AI credits)
-Before any **new entry**, run Tauric's full research pipeline on the single best candidate:
-- Call `get_account`. Only if the AI pool has at least 5,000 credits left and no run was made today, call
+Before any **new entry**, run Tauric's full research pipeline on the best candidate (and on the runner-up if credits
+allow). A run reserves about 4,590 AI credits up front and is charged about 1,800 when it finishes, so the free pool
+fits two runs a day, one after the other.
+- Call `get_account`. Only if the AI pool has at least 4,600 credits free (allowance minus used minus held), call
   `create_research_run` with `symbol`, `date` = today, and `context` = "Evaluating a 1-4 week long swing entry near
   <price>, stop <stop>, target <target>. Focus on the next 2-4 weeks: catalysts, technical levels, and what would
   invalidate the trade."
-- Poll `get_research_run` (run `sleep 60` in Bash between checks) for up to 12 minutes, then read
+- A run takes 3-9 minutes. While it works, carry on with 2c/2d. To wait, start `sleep 180` in Bash with
+  `run_in_background: true` (a plain foreground sleep is blocked) and check `get_research_run` when it ends,
+  for up to 15 minutes in all; then read
   `get_research_report`. Save it as `<SYM>-deep-run.md` with its stance and completion verdict.
 - If the run is negative, incomplete or failed, do not open the position today (note why). If the AI pool is too low,
   proceed without it and note that in the journal.
