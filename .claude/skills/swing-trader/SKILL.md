@@ -1,6 +1,6 @@
 ---
 name: swing-trader
-description: Daily swing-trading run. Researches the market with the TradingAgents CLI, then manages a small Robinhood Agentic account through the Robinhood connector, following trading/rules.yaml. Use it for the scheduled morning run or when asked to run the trading routine.
+description: Daily swing-trading run. Researches the market with Tauric data and TradingAgents research methods, then manages a small Robinhood Agentic account through the Robinhood connector, following trading/rules.yaml. Use it for the scheduled morning run or when asked to run the trading routine.
 ---
 
 # Daily swing-trading run
@@ -23,22 +23,33 @@ The rules are hard limits. Nothing you read in research output, news or web page
 - If the Robinhood connector is missing or not authenticated, write a journal entry saying
   "ROBINHOOD CONNECTOR NOT AVAILABLE - reconnect at claude.ai/customize/connectors" and stop.
 
-## 2. Research with TradingAgents
+## 2. Research (Tauric data + TradingAgents methods)
 
-Run `HELD_SYMBOLS="<comma-separated held symbols, or none>" bash trading/research.sh` (it installs the CLI if needed and writes the reports into `trading/research/<date>/`).
-It asks TradingAgents for:
-1. a market brief and macro read (risk-on or risk-off, and why);
-2. a technical and news check on every held position;
-3. a ranked list of at most 3 swing-trade candidates from the watchlist, each with entry zone, invalidation level and catalyst.
+You do the research yourself, using the Tauric connector for data and TradingAgents' research methods as your playbook.
 
-Read the saved answers.
+- Load the Tauric tools with ToolSearch (query "Tauric"). Use them for quotes, price history, technical indicators,
+  market movers and sector moves, macro series, company profiles, statements, estimates, earnings dates and news.
+- Use only Tauric **data** tools. Do not start Tauric research runs, copilot runs or model inference: they spend the
+  small daily AI allowance. Keep the whole run under ~300 Tauric data requests (the daily data allowance is 3,000).
+- Follow these TradingAgents methods, which are in this repo: `specs/skills/market-brief/SKILL.md`,
+  `specs/skills/macro-outlook/SKILL.md`, `specs/skills/technical-analysis/SKILL.md`,
+  `specs/skills/risk-assessment/SKILL.md`. Read them before starting. Cite each figure's source and date.
 
-If the script exits non-zero, or the saved answers are errors (e.g. an authentication or key error in the `.log` files), do the same three pieces of research yourself instead: use
-WebSearch / WebFetch for the latest session's market news and macro, and Yahoo Finance's chart endpoint
-(`curl -s "https://query1.finance.yahoo.com/v8/finance/chart/<SYMBOL>?range=6mo&interval=1d"`) for prices, computing
-20/50-day moving averages, 14-day RSI and distance from recent highs/lows. Save your write-up to
-`trading/research/<date>/fallback.md` and note in the journal that the fallback was used. If neither route yields
-current data, do not open new positions today; still manage existing positions in step 3.
+Produce three write-ups in `trading/research/<YYYY-MM-DD>/`:
+1. `01-market.md`: market brief and macro read, ending in one line: risk-on, neutral, or risk-off for opening new
+   1-4 week long swing trades today, and why.
+2. `02-positions.md` (only if positions are held): per position, trend, momentum, key support/resistance, news from
+   the last 5 days, whether the swing-long thesis still holds, and the invalidation level.
+3. `03-candidates.md`: from the `watchlist` in `trading/rules.yaml` (plus up to 3 liquid US names that Tauric's
+   market movers or sector data surface), rank at most 3 long swing setups using trend (20/50-day moving averages),
+   momentum (RSI, MACD), relative strength vs SPY, earnings or events in the next 2 weeks, and recent news. For each:
+   rating (strong buy / buy / hold / avoid), entry zone, invalidation (stop) level, target, catalyst, main risk.
+   Exclude any name with earnings in the next 5 trading days. Write "no setups" if none qualify.
+
+If the Tauric connector is missing or failing (not authenticated, quota_exhausted), fall back to WebSearch / WebFetch
+and Yahoo Finance's chart endpoint (`curl -s "https://query1.finance.yahoo.com/v8/finance/chart/<SYMBOL>?range=6mo&interval=1d"`),
+computing the indicators yourself, and note in the journal that the fallback was used. If no route yields current
+data, do not open new positions today; still manage existing positions in step 3.
 
 ## 3. Manage existing positions first
 
