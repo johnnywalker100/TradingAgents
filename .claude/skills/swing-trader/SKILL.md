@@ -31,8 +31,14 @@ It asks TradingAgents for:
 2. a technical and news check on every held position;
 3. a ranked list of at most 3 swing-trade candidates from the watchlist, each with entry zone, invalidation level and catalyst.
 
-Read the saved answers. If the script fails or the answers are missing or stale (not today's data), do not open new
-positions today; still manage existing positions in step 3.
+Read the saved answers.
+
+If the script exits 2 (no `TAURIC_API_KEY`) or fails, do the same three pieces of research yourself instead: use
+WebSearch / WebFetch for the latest session's market news and macro, and Yahoo Finance's chart endpoint
+(`curl -s "https://query1.finance.yahoo.com/v8/finance/chart/<SYMBOL>?range=6mo&interval=1d"`) for prices, computing
+20/50-day moving averages, 14-day RSI and distance from recent highs/lows. Save your write-up to
+`trading/research/<date>/fallback.md` and note in the journal that the fallback was used. If neither route yields
+current data, do not open new positions today; still manage existing positions in step 3.
 
 ## 3. Manage existing positions first
 
