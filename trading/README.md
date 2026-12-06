@@ -1,7 +1,10 @@
 # Daily swing-trading routine
 
 A Claude Code cloud routine runs every weekday morning on this repo. It loads the `swing-trader` skill
-(`.claude/skills/swing-trader/SKILL.md`), researches the market with the Tauric connector's data, following TradingAgents' research methods in `specs/skills/`,
+(`.claude/skills/swing-trader/SKILL.md`), researches the market the TradingAgents way through the Tauric connector:
+Tauric's daily AI research reports and theses for every watchlist name, the four specialist agents in `specs/agents/`
+(equity, macro, quant, risk) working in parallel, a bull/bear debate with a pre-mortem, and one full Tauric deep research
+run on the final pick before any buy. It then
 and manages the Robinhood Agentic account through the Robinhood connector within `trading/rules.yaml`.
 
 - `trading/rules.yaml`: risk limits and `mode` (paper / live).
@@ -10,4 +13,7 @@ and manages the Robinhood Agentic account through the Robinhood connector within
 
 Research only, not financial advice. TradingAgents itself places no trades; orders go through the Robinhood connector.
 
-`trading/research.sh` runs the full TradingAgents CLI instead. It is not used by default, because it needs a Tauric API key and spends Tauric's small daily AI allowance.
+Cost: Claude's reasoning runs on the Claude plan. On Tauric's free tier, reports and data cost 1 data credit each
+(3,000/day) and the one deep research run uses about 4,600 of the 7,000 daily AI credits.
+
+`trading/research.sh` runs the TradingAgents CLI headless; it is an alternative, not used by default.
