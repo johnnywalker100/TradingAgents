@@ -1,0 +1,139 @@
+{
+ "note": "Extract of Tauric responses pulled 2026-12-08 ~14:46-14:55Z. Full responses came back inline (not saved to files by the tool), so only key fields are kept here.",
+ "technicals": {
+  "NVDA": {
+   "through": "2026-12-07",
+   "last": 130.87,
+   "rsi": 31.8649,
+   "macd": -14.2249,
+   "macd_signal": -14.5525,
+   "sma_50": 192.5382,
+   "sma_200": 200.9254,
+   "bb_middle": 154.0899,
+   "bb_lower": 127.9083,
+   "bb_upper": 180.2716,
+   "adx": 40.6342,
+   "atr": 11.5775
+  },
+  "MSFT": {
+   "through": "2026-12-07",
+   "last": 458.57,
+   "rsi": 32.5734,
+   "macd": -15.6886,
+   "macd_signal": -11.0763,
+   "sma_50": 514.8176,
+   "sma_200": 445.8755,
+   "bb_middle": 496.9961,
+   "bb_lower": 447.447,
+   "bb_upper": 546.5453,
+   "adx": 36.9799,
+   "atr": 15.2546
+  },
+  "AAPL": {
+   "through": "2026-12-07",
+   "last": 349.46,
+   "rsi": 50.9167,
+   "macd": 1.3581,
+   "macd_signal": 2.3754,
+   "sma_50": 344.6939,
+   "sma_200": 307.0348,
+   "bb_middle": 351.484,
+   "bb_lower": 343.6502,
+   "bb_upper": 359.3177,
+   "adx": 10.5421,
+   "atr": 7.4685
+  },
+  "SHOP": {
+   "through": "2026-12-07",
+   "last": 147.02,
+   "rsi": 52.4266,
+   "macd": -2.9963,
+   "macd_signal": -4.5679,
+   "sma_50": 153.773,
+   "sma_200": 131.5908,
+   "bb_middle": 140.916,
+   "bb_lower": 126.7199,
+   "bb_upper": 155.1121,
+   "adx": 28.876,
+   "atr": 8.4421
+  },
+  "CRWD": {
+   "through": "2026-12-07",
+   "last": 245.47,
+   "rsi": 53.1436,
+   "macd": 3.1302,
+   "macd_signal": -1.646,
+   "sma_50": 244.283,
+   "sma_200": 182.7392,
+   "bb_middle": 231.5395,
+   "bb_lower": 198.2721,
+   "bb_upper": 264.8069,
+   "adx": 11.8985,
+   "atr": 16.9063
+  },
+  "FTNT": {
+   "through": "2026-12-07",
+   "last": 168.39,
+   "rsi": 64.2656,
+   "macd": 3.9827,
+   "macd_signal": -2.3293,
+   "sma_50": 156.4732,
+   "sma_200": 135.1354,
+   "bb_middle": 137.676,
+   "bb_lower": 105.467,
+   "bb_upper": 169.885,
+   "adx": 29.5788,
+   "atr": 9.1678,
+   "mfi": 77.4998
+  }
+ },
+ "next_earnings": {
+  "NVDA": "2027-02-24",
+  "MSFT": "2027-01-27",
+  "AAPL": "2027-01-28",
+  "SHOP": "2027-02-10",
+  "CRWD": "2027-03-02",
+  "FTNT": "2027-02-04"
+ },
+ "research": {
+  "NVDA": {
+   "stance": null,
+   "note": "get_security_research returned response_too_large (70024 bytes > 65536); thesis rv_a4b224d07e1bbbde generated 2026-12-08T08:30:51Z"
+  },
+  "MSFT": {
+   "stance": "neutral",
+   "data_session": "2026-12-07",
+   "prepared_for": "2026-12-08",
+   "generated_at": "2026-12-08T09:47:07Z",
+   "thesis": "rv_f91951d90d57cfe0"
+  },
+  "AAPL": {
+   "stance": "neutral",
+   "data_session": "2026-12-07",
+   "prepared_for": "2026-12-08",
+   "generated_at": "2026-12-08T09:52:57Z",
+   "thesis": "rv_98e5993a215bec32"
+  },
+  "SHOP": {
+   "stance": "positive",
+   "data_session": "2026-12-07",
+   "prepared_for": "2026-12-08",
+   "generated_at": "2026-12-08T13:06:17Z",
+   "thesis": "rv_bd1d48f768c4f910"
+  },
+  "CRWD": {
+   "stance": "neutral",
+   "data_session": "2026-12-07",
+   "prepared_for": "2026-12-08",
+   "generated_at": "2026-12-08T10:08:48Z",
+   "thesis": "rv_781a95dd85846d24"
+  },
+  "FTNT": {
+   "stance": "neutral",
+   "data_session": "2026-12-07",
+   "prepared_for": "2026-12-08",
+   "generated_at": "2026-12-08T10:21:58Z",
+   "thesis": "rv_3e5f97049b571d48 (generated 2026-12-07T08:29Z)"
+  }
+ }
+}
