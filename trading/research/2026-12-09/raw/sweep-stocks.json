@@ -1,0 +1,348 @@
+{
+ "generated": "2026-12-09",
+ "note": "Sources: Tauric get_security_research/thesis/technicals/history/calendar, pulled 2026-12-09; technicals and history through 2026-12-08 close. 1m=21 sessions, 3m=63 sessions. SMA20 = Bollinger middle band.",
+ "spy": {
+  "close_2026-12-08": 724.36,
+  "ret_1m_pct": -1.49,
+  "ret_3m_pct": -4.75
+ },
+ "symbols": {
+  "NVDA": {
+   "research": {
+    "error": "response_too_large (69267 bytes > 65536 limit); report not retrievable via MCP, relying on thesis"
+   },
+   "thesis": {
+    "revision": "rv_5e8de8a81d092330",
+    "generated_at": "2026-12-09T08:33:34.629452Z",
+    "drivers": [
+     "Nvidia reported fiscal Q3 2027 revenue of $115.8 billion, a 103% year-on-year increase, with data center segment revenue more than doubling to $107.6 billion, and net income of $2.70 per share, both exceeding analyst estimates.",
+     "Nvidia projected fiscal Q4 2027 revenue between $127.4 billion and $132.6 billion, surpassing the $125.25 billion estimate, and raised its fiscal 2028 growth outlook to approximately 75 percent, citing demand that continues to exceed supply.",
+     "Nvidia's board unanimously reinstated CEO Jensen Huang on November 23, 2026, following discussions with senior U.S. government officials, which triggered a 31.5% stock surge and was described by analysts as positive for the AI ecosystem.",
+     "Interim CEO Colette Kress stated that operations remain 'business as usual' and that the company's momentum is real, demand is accelerating, and supply is growing, despite the leadership change and export controls.",
+     "Nvidia announced expanded supply chain commitments with partners including Amkor Technology, Foxconn, Kinsus, Samsung Electro-Mechanics, SPIL, and TSMC to support long-term growth in AI infrastructure, including a 3.5x expansion of Kinsus's substrate capacity.",
+     "Nvidia announced a 'massive' build-out of AI infrastructure in Israel, committing more than 200,000 Blackwell and Rubin GPUs to AI factories that will come online in phases through 2030."
+    ],
+    "risks": [
+     "Nvidia's stock has fallen more than 45% since its October record high, erasing approximately $2.5 trillion in market value, as the company faces a proposed class action lawsuit, an independent investigation into whether Huang was targeted by a foreign intelligence effort, and a shareholder lawsuit alleging the board breached fiduciary duties by reinstating Huang before the investigation was completed.",
+     "The U.S. Department of Justice unsealed a superseding indictment on December 8 charging Shuwei 'Sam' Shao with conspiring to divert approximately $2.5 billion worth of servers containing Nvidia B200 and H200 GPUs to China for military applications, alleging he worked with Megaspeed and former Super Micro Computer executives to bypass compliance controls.",
+     "Nvidia delayed the filing of its quarterly 10-Q report, citing 'material weaknesses' in internal controls over financial reporting related to CEO Jensen Huang's conduct and an ongoing investigation into policy violations, while SEC enforcement staff are scrutinizing potential accounting issues at the company.",
+     "Nvidia stated it has stopped shipping licensed Hopper-generation AI chips to China, with current guidance excluding any such products, and has informed investors that it is not forecasting any revenue from data center products in China going forward due to export control restrictions and Beijing's opposition to the chips.",
+     "S&P Global Ratings placed Nvidia on 'CreditWatch with negative implications,' warning that deficiencies in its management and governance framework could lead to a downgrade from its current AA rating to AA-minus within 90 days, citing concerns related to its role in AI circular financing and 'key man risk.'",
+     "Nvidia General Counsel Tim Teter testified that the company agreed to 'non-public' conditions with Chinese regulators to secure approval for its 2020 acquisition of Mellanox, including a concession not to move key technology to the U.S., a disclosure that has intensified congressional scrutiny of the company's export control compliance."
+    ],
+    "catalysts": [
+     {
+      "date": "2026-12-09",
+      "text": "Nvidia's delayed 10-Q quarterly disclosure filing is due Wednesday, December 9, 2026.",
+      "timing_stated": "Wednesday",
+      "timing_status": "same_day"
+     },
+     {
+      "date": "2026-12-10",
+      "text": "CEO Jensen Huang is scheduled to testify before the House Intelligence Committee on Thursday, December 10, 2026, for a classified briefing regarding national security concerns and his relationship with Alice Huang.",
+      "timing_stated": "Thursday",
+      "timing_status": "upcoming"
+     },
+     {
+      "date": "2026-12-17",
+      "text": "Commerce Secretary Howard Lutnick is scheduled to testify before the Senate Banking Committee on December 17, 2026, regarding Nvidia chip sales to China.",
+      "timing_stated": "December 17",
+      "timing_status": "upcoming"
+     }
+    ]
+   },
+   "technicals": {
+    "through": "2026-12-08",
+    "close": 129.86,
+    "sma20": 151.66,
+    "sma50": 190.57,
+    "sma200": 200.62,
+    "ema10": 144.15,
+    "rsi14": 31.5,
+    "macd": -14.72,
+    "macd_signal": -14.586,
+    "macd_vs_signal": "below",
+    "adx": 42.3,
+    "atr": 11.05,
+    "bb_upper": 177.35,
+    "bb_lower": 125.97
+   },
+   "history": {
+    "through": "2026-12-08",
+    "close": 129.86,
+    "ret_1m_pct": -30.31,
+    "ret_3m_pct": -41.78,
+    "rs_vs_spy_1m_pp": -28.82,
+    "rs_vs_spy_3m_pp": -37.03,
+    "high_20d": 177.26,
+    "low_20d": 124.3,
+    "close_high_20d": 173.45,
+    "close_low_20d": 125.33
+   },
+   "next_earnings": "2027-02-24"
+  },
+  "MSFT": {
+   "research": {
+    "stance": "neutral",
+    "data_session": "2026-12-08",
+    "prepared_for": "2026-12-09",
+    "generated_at": "2026-12-09T09:51:00.355288Z",
+    "freshness": {
+     "refreshed_at": "2026-12-09T09:51:00.355288Z",
+     "through": "2026-12-08"
+    },
+    "stale": false,
+    "stale_note": "freshness.stale not present in payload; stale computed as data_session < 2026-12-08 (latest completed session)",
+    "conclusion": "**Synthesizing reported fundamentals, technicals, valuation, macro, and news, our 12-month total-return view is neutral, meaning we expect Microsoft to fall between -10% and +10% over the next 12 months from the 2026-12-08 close of 476.88.**\n\n- First, the reported growth and contracted backlog support the stock: latest-quarter revenue grew 18.8% to $92.28B, net income grew 32.0% to $36.63B, Azure grew 48% to $33.16B, and RPO rose 73% to $677B.\n- Second, the valuation/macro/technical backdrop limits expected upside: FCF yield is 1.69% against a 5.01% 10-year Treasury yield, the Fed is expected to raise rates, and the close is below both the 50-session average and the 50 EMA.\n- The single most important risk that would change this view is a confirmed break in the AI-infrastructure payoff cycle\u2014most importantly, Azure/RPO growth or free cash flow missing expectations after the ~$170B capex guide\u2014because that would push the thesis from neutral toward negative.\n\n**The investment case is therefore a balance, not a directional conviction: Microsoft's franchise and Azure backlog justify a floor, but the FCF-yield gap, expected Fed hike, and AI-capex/AI-debt overhang prevent us from assigning a high-probability >10% total return.**"
+   },
+   "thesis": {
+    "revision": "rv_0353811528e36626",
+    "generated_at": "2026-12-09T08:32:08.813060Z",
+    "drivers": [
+     "Azure revenue grew 48% year-over-year to $33.16 billion in fiscal Q1 2027, and commercial remaining performance obligations surged 73% to $677 billion, driven by enterprise AI commitments.",
+     "Microsoft generated $18.6 billion in free cash flow in the September quarter, a position of relative strength compared to peers like Oracle and Alphabet which reported negative free cash flow.",
+     "Microsoft committed $1 billion to Anthropic's private placement and maintains cloud computing agreements with Anthropic worth between $47.2 billion and $49.2 billion extending into 2033.",
+     "The Trump administration is expected to designate Microsoft as an AI 'national champion,' a move intended to provide expedited export license approvals and federal financing.",
+     "Microsoft signed a long-term agreement with Intel to secure multi-year supply capacity for Xeon processors and became the first company to publicly commit to using Intel's EMIB advanced packaging technology for its in-house Azure silicon.",
+     "Microsoft raised its quarterly dividend to $0.98 per share, a 7.7% increase, supported by fiscal 2026 free cash flow of $66.99 billion and a payout ratio of roughly 19%."
+    ],
+    "risks": [
+     "A 24-hour global outage on November 12-13 disrupted Outlook, Teams, and Copilot, affecting over 450 million users and costing an estimated $200 million to $500 million in lost revenue, with Microsoft 365 Commercial Cloud year-over-year revenue growth expected to fall by 1 to 2 percentage points.",
+     "Capital expenditures reached $45.2 billion in the most recent quarter, with management guiding for over $50 billion in the December quarter and approximately $170 billion for the calendar year, causing free cash flow to decline approximately 23% to 27% year-over-year.",
+     "Off-balance-sheet AI obligations and data-center leases have nearly doubled to approximately $3.2 trillion among major tech firms, with the Federal Reserve and European Central Bank flagging these commitments as systemic risks comparable to the subprime mortgage crisis.",
+     "The European Commission designated Microsoft Azure as a 'gatekeeper' under the Digital Markets Act on Tuesday, subjecting the cloud service to stricter competition rules and a six-month compliance deadline; Microsoft criticized the decision for 'ignoring the growing power' of Google Cloud, arguing it risks 'distorting competition rather than strengthening it.'",
+     "Microsoft is barred from sponsoring foreign employees for green cards, with 598 labor certification applications placed on hold following an October suspension from the Permanent Labor Certification program.",
+     "Microsoft launched a voluntary severance programme covering approximately 60,000 employees, roughly 27% of its global workforce, driven by heavy capital expenditure on artificial intelligence and data centre construction."
+    ],
+    "catalysts": [
+     {
+      "date": "2026-12-09",
+      "text": "The Federal Reserve is expected to raise its benchmark interest rate at the close of its final two-day meeting of the year on Wednesday, with economists predicting further hikes in 2027 due to stubbornly high inflation.",
+      "timing_stated": "Wednesday",
+      "timing_status": "same_day"
+     },
+     {
+      "date": null,
+      "text": "The release of the latest consumer price update is expected to show a 3.7% inflation rate in November.",
+      "timing_stated": "",
+      "timing_status": "undated"
+     },
+     {
+      "date": null,
+      "text": "Microsoft's Patch Tuesday update is expected to provide a potential patch to the actively exploited Exchange zero-day vulnerability.",
+      "timing_stated": "",
+      "timing_status": "undated"
+     },
+     {
+      "date": null,
+      "text": "Microsoft must comply with the EU Digital Markets Act obligations within the six-month deadline following the gatekeeper designation.",
+      "timing_stated": "six-month deadline",
+      "timing_status": "undated"
+     }
+    ]
+   },
+   "technicals": {
+    "through": "2026-12-08",
+    "close": 476.88,
+    "sma20": 493.63,
+    "sma50": 514.19,
+    "sma200": 446.35,
+    "ema10": 476.12,
+    "rsi14": 42.4,
+    "macd": -14.735,
+    "macd_signal": -11.808,
+    "macd_vs_signal": "below",
+    "adx": 33.0,
+    "atr": 15.54,
+    "bb_upper": 538.63,
+    "bb_lower": 448.63
+   },
+   "history": {
+    "through": "2026-12-08",
+    "close": 476.88,
+    "ret_1m_pct": -9.95,
+    "ret_3m_pct": -2.82,
+    "rs_vs_spy_1m_pp": -8.46,
+    "rs_vs_spy_3m_pp": 1.93,
+    "high_20d": 543.14,
+    "low_20d": 446.13,
+    "close_high_20d": 532.13,
+    "close_low_20d": 450
+   },
+   "next_earnings": "2027-01-27"
+  },
+  "AAPL": {
+   "research": {
+    "stance": "neutral",
+    "data_session": "2026-12-08",
+    "prepared_for": "2026-12-09",
+    "generated_at": "2026-12-09T09:57:47.959151Z",
+    "freshness": {
+     "refreshed_at": "2026-12-09T09:57:47.959151Z",
+     "through": "2026-12-08"
+    },
+    "stale": false,
+    "stale_note": "freshness.stale not present in payload; stale computed as data_session < 2026-12-08 (latest completed session)",
+    "conclusion": "**Synthesizing fundamental strength, valuation, sentiment, technicals, and risk factors into a 12-month view.**\n\n- Earnings and cash flow remain the strongest part of the case. *Supporting evidence: \"Net income: fiscal year ending 2026-09-26 132.18B vs 2025-09-27 112.01B (+18.0%)\". \"Free cash flow, twelve months ending 2026-09-26: operating cash flow 145.10B minus capital expenditure 9.04B = 136.06B\"* `Sources: Period-over-period comparison, fiscal year ending 2026-09-26; Computed measures, twelve months ending 2026-09-26`\n- Valuation and consensus upside are the strongest restraint. *Supporting evidence: \"Apple shares are trading at 36 times expected earnings over the next 12 months, roughly 50% above the stock's 10-year average of about 24 times.\" \"Each target's distance from the close of 354.05 on 2026-12-08: mean -1.5%, median +1.7%, high +20.0%, low -29.4%\"* `Sources: News, 2026-12-08; Analyst recommendations, 2026-12-08`\n- Insider sales and negative volume add tactical caution. *Supporting evidence: \"Open-market sales (S): 36 by 8 insiders, 494,050 shares, $168,776,818; 32 under a Rule 10b5-1 plan\". \"2026-12-08: -7.539\"* `Sources: Insider transactions, last 90 days to 2026-12-09; PVO line, 2026-12-08`\n- The risk side includes margin compression, legal exposure, and a tightening macro backdrop. *Supporting evidence: \"Apple's gross margin declined from 50.1% in the June quarter to 47.9% in the September quarter, with the company guiding its December quarter gross margin to a range of 45% to 46% as memory costs account for more than the entire drop in adjusted gross margin.\" \"A coalition of 32 states and the District of Columbia filed a friend-of-the-court brief on November 20 supporting Epic Games in Apple's U.S. Supreme Court appeal.\" \"Federal Reserve expected to raise benchmark interest rate at final meeting of the year\"* `Sources: News thesis (version 123), 2026-11-19; News, 2026-11-26; News, 2026-12-09`\n\n**Our 12-month view is neutral, with an expected total-return range between -10% and +10%. The dominant drivers are (1) high-quality earnings and free cash flow, (2) a premium valuation with little mean target upside, and (3) margin, legal, and rate risks. The single most important risk that would change this view is sustained gross-margin compression from the memory shortage, because it would undermine the earnings durability supporting the multiple.**"
+   },
+   "thesis": {
+    "revision": "rv_a31dbb49ae25f568",
+    "generated_at": "2026-12-09T08:20:41.504478Z",
+    "drivers": [
+     "Apple reported fiscal 2026 Q4 revenue of $114.5 billion, a 12% year-over-year increase, and diluted EPS of $2.10, which CEO John Ternus described as a September quarter revenue record and the company's best fiscal year ever.",
+     "Apple's Services revenue hit an all-time high of $31.57 billion in the September quarter, and the segment now drives over 40% of gross profit with mid-70s margins.",
+     "The iPhone Duo sold out within hours of orders opening, with over 100,000 apps optimized for the device and ship times extending into the next year due to supply constraints.",
+     "Apple generated $136 billion in free cash flow in fiscal 2026, an increase of nearly 38% from the previous year, while its revenue for the fiscal year ended September 26 increased by 15% to $478.8 billion.",
+     "Apple is the most valuable US company with a market capitalization of $5.08 trillion, having outperformed other 'Magnificent Seven' stocks with a 30% year-to-date rally in 2026.",
+     "Apple reported $2.2 billion in tariff refunds, adding about 2 percentage points to its gross margin, following the Supreme Court's decision to strike down emergency-powers tariffs."
+    ],
+    "risks": [
+     "CEO John Ternus described the current memory chip shortage as 'unprecedented,' noting that AI data centers are outbidding Apple for parts, which is impacting supply chain costs and contributed to a gross margin decline to 45% in the latest earnings report.",
+     "Apple's gross margin declined from 50.1% in the June quarter to 47.9% in the September quarter, with the company guiding its December quarter gross margin to a range of 45% to 46% as memory costs account for more than the entire drop in adjusted gross margin.",
+     "Apple is cutting its 2027 smartphone shipment goal by 5.6% to 220 million units, down from 233 million units, as global manufacturers scale back targets due to an AI-driven memory supply crunch.",
+     "Apple filed an amended lawsuit in federal court in San Jose on Monday, November 30, accusing OpenAI, its hardware unit io Products, and former Apple employees of stealing at least 481 trade secrets related to product design, manufacturing, and supply chain information.",
+     "A coalition of 32 states and the District of Columbia filed a friend-of-the-court brief on November 20 urging the Supreme Court to uphold the civil contempt ruling against Apple regarding App Store payment rules, with oral arguments scheduled for January 11, 2027.",
+     "Apple's stock trades at approximately 40 times earnings, well above its five-year median of about 31, with a median analyst price target of $353, slightly below the Friday close, as investors view the stock as a safe holding during the AI infrastructure selloff."
+    ],
+    "catalysts": [
+     {
+      "date": "2026-12-09",
+      "text": "The Federal Reserve is expected to raise its benchmark interest rate by 25 basis points at the close of its final two-day meeting of the year on Wednesday, with Chair Kevin Warsh scheduled to hold a press conference at 2:30 p.m. ET.",
+      "timing_stated": "Wednesday",
+      "timing_status": "same_day"
+     },
+     {
+      "date": "2026-12-18",
+      "text": "Apple's answer to OpenAI's counterclaims is due December 18, 2026.",
+      "timing_stated": "December 18, 2026",
+      "timing_status": "upcoming"
+     },
+     {
+      "date": "2027-01-11",
+      "text": "The Supreme Court has scheduled oral arguments for January 11, 2027, to address the legal standard for holding Apple in contempt.",
+      "timing_stated": "January 11, 2027",
+      "timing_status": "upcoming"
+     },
+     {
+      "date": null,
+      "text": "Apple's next earnings report is expected in late January for holiday-quarter sales.",
+      "timing_stated": "late January",
+      "timing_status": "undated"
+     }
+    ]
+   },
+   "technicals": {
+    "through": "2026-12-08",
+    "close": 354.05,
+    "sma20": 351.67,
+    "sma50": 345.01,
+    "sma200": 307.48,
+    "ema10": 350.8,
+    "rsi14": 55.5,
+    "macd": 1.567,
+    "macd_signal": 2.214,
+    "macd_vs_signal": "below",
+    "adx": 8.7,
+    "atr": 7.4,
+    "bb_upper": 359.56,
+    "bb_lower": 343.77
+   },
+   "history": {
+    "through": "2026-12-08",
+    "close": 354.05,
+    "ret_1m_pct": 3.49,
+    "ret_3m_pct": 12.36,
+    "rs_vs_spy_1m_pp": 4.98,
+    "rs_vs_spy_3m_pp": 17.11,
+    "high_20d": 360.83,
+    "low_20d": 340.56,
+    "close_high_20d": 358.54,
+    "close_low_20d": 342.56
+   },
+   "next_earnings": "2027-01-28"
+  },
+  "SHOP": {
+   "research": {
+    "stance": "positive",
+    "data_session": "2026-12-07",
+    "prepared_for": "2026-12-08",
+    "generated_at": "2026-12-08T13:06:17.742283Z",
+    "freshness": {
+     "refreshed_at": "2026-12-08T13:06:17.742283Z",
+     "through": "2026-12-07"
+    },
+    "stale": true,
+    "stale_note": "freshness.stale not present in payload; stale computed as data_session < 2026-12-08 (latest completed session)",
+    "conclusion": "**Synthesizing fundamental strength, technical recovery, analyst support, macro headwinds, and valuation risk into a 12-month view.**\n\n- I view XNAS:SHOP as positive over 12 months, meaning our view is that expected total return is above +10%, because the company is growing revenue and free cash flow rapidly while holiday and AI catalysts support the story.\n- The dominant drivers are: (1) Q3 revenue +31.6%, operating income +65.6%, and Q4 revenue guide in the low thirties; (2) record BFCM merchant sales of $18.1 billion, up 24%, and AI protocol/agent catalysts; (3) analyst mean target +20.2%, institutional buying, buybacks, and a liquid balance sheet.\n- The main bear case is that the stock is already expensive, holiday growth decelerated, AI agents are still tiny revenue, and long-term rates are high.\n- The single most important risk that would change the view is a next-quarter GMV/revenue print or guide showing growth slowing away from the low-30s, because the premium valuation depends on sustained growth.\n\n**The evidence supports a positive 12-month stance, but this is a quality-growth and momentum trade rather than a value trade.**"
+   },
+   "thesis": {
+    "revision": "rv_0fa4453bd5610f3e",
+    "generated_at": "2026-12-09T08:36:02.606963Z",
+    "drivers": [
+     "Shopify's third-quarter gross merchandise volume reached $119 billion, a 29% year-over-year increase, surpassing Amazon's online and third-party sales of $116 billion for the same period.",
+     "Merchants generated a record $18.1 billion in global sales from Black Friday through Cyber Monday, a 24% increase from the previous year, with orders from AI channels rising 6.6 times from 2025.",
+     "Shopify reported third-quarter revenue of $3.74 billion, a 31.6% year-over-year increase, with free cash flow margin expanding to 22% from 18% in the prior year.",
+     "Coatue Management disclosed a new position of 7,796,372 shares of Shopify, valued at $1.16 billion as of September 30, in its third-quarter 13F filing.",
+     "Shopify co-developed the Universal Commerce Protocol with Google to allow AI agents to accurately read inventory and prices, leading to higher conversion rates from AI searches.",
+     "Shopify repurchased approximately $2.5 billion of its stock in the first nine months of 2026, reducing its diluted share count by about 2% year over year."
+    ],
+    "risks": [
+     "Shopify shares fell approximately 10% over the last month following quarterly results that slightly missed Wall Street expectations, with GMV and subscription revenue missing guidance by roughly 1%.",
+     "A California federal judge refused to dismiss a class action lawsuit against Shopify regarding consumer data collection.",
+     "The stock trades at a P/E multiple of around 87x and approximately 65 times free cash flow, which one author describes as extremely expensive.",
+     "Deutsche Bank analyst Bhavin Shah noted that the $7.6 billion Black Friday haul represents about 4.8% of Wall Street's fourth-quarter GMV consensus, a share that has been contracting since 2023.",
+     "Data from Triple Whale indicates that AI agents placed only 5,708 orders across 2,323 Shopify brands, representing 0.02% of total revenue, despite Shopify's statement that orders from AI channels were up 6.6 times."
+    ],
+    "catalysts": [
+     {
+      "date": null,
+      "text": "Shopify's fourth-quarter earnings report, where management expects revenue to grow at a low-thirties percentage rate.",
+      "timing_stated": "fourth quarter",
+      "timing_status": "undated"
+     },
+     {
+      "date": null,
+      "text": "Morgan Stanley predicts a narrative inflection and rally in the vertical software sector in 2027 as investors recognize these firms as AI beneficiaries.",
+      "timing_stated": "2027",
+      "timing_status": "undated"
+     },
+     {
+      "date": "2026-12-09",
+      "text": "The Federal Reserve's interest rate decision, with a quarter-point hike widely anticipated.",
+      "timing_stated": "Wednesday",
+      "timing_status": "same_day"
+     }
+    ]
+   },
+   "technicals": {
+    "through": "2026-12-08",
+    "close": 150.85,
+    "sma20": 140.86,
+    "sma50": 153.91,
+    "sma200": 131.76,
+    "ema10": 142.93,
+    "rsi14": 55.6,
+    "macd": -2.004,
+    "macd_signal": -4.055,
+    "macd_vs_signal": "above",
+    "adx": 22.2,
+    "atr": 8.29,
+    "bb_upper": 154.86,
+    "bb_lower": 126.85
+   },
+   "history": {
+    "through": "2026-12-08",
+    "close": 150.85,
+    "ret_1m_pct": 1.3,
+    "ret_3m_pct": 18.98,
+    "rs_vs_spy_1m_pp": 2.79,
+    "rs_vs_spy_3m_pp": 23.73,
+    "high_20d": 156.24,
+    "low_20d": 122.83,
+    "close_high_20d": 150.85,
+    "close_low_20d": 123.72
+   },
+   "next_earnings": "2027-02-10"
+  }
+ }
+}
