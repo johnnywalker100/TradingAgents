@@ -1,0 +1,316 @@
+{
+ "source": "Tauric get_security_research / get_security_thesis / get_security_calendar",
+ "fetched": "2026-12-10 ~14:47-14:55Z",
+ "NVDA": {
+  "research": {
+   "stance": "neutral",
+   "data_session": "2026-12-09",
+   "prepared_for": "2026-12-10",
+   "generated_at": "2026-12-10T09:29:04Z",
+   "freshness_through": "2026-12-09",
+   "note": "succeeded today (54.8KB, persisted to file); prior two days response_too_large"
+  },
+  "thesis": {
+   "revision": "rv_698a6cf5b8a09045",
+   "generated_at": "2026-12-10T08:33:59Z",
+   "catalysts": [
+    [
+     "undated (this month)",
+     "Huang closed-door House Intelligence Committee hearing"
+    ],
+    [
+     "2026-12-17",
+     "Lutnick Senate Banking testimony on Nvidia China chip sales"
+    ]
+   ],
+   "drivers": [
+    "FQ3'27 rev $115.8B +103% y/y, DC $107.6B",
+    "FQ4 guide $127.4-132.6B vs $125.25B est; FY28 growth ~75%",
+    "Huang reinstated 11-23",
+    "supply-chain expansion"
+   ],
+   "risks": [
+    "-40% since Oct; class action, fiduciary suit",
+    "DOJ superseding indictment 12-08 ($2.5B B200/H200 diversion)",
+    "10-Q 12-09: material weakness; fines reasonably possible & could be material; SEC/DOJ/Commerce probes",
+    "no China DC revenue forecast",
+    "S&P CreditWatch negative (AA->AA-)",
+    "Mellanox non-public China conditions"
+   ]
+  },
+  "calendar": {
+   "next_earnings": "2027-02-24",
+   "eps_est": 2.87,
+   "last_ex_div": "2026-12-02"
+  }
+ },
+ "MSFT": {
+  "research": {
+   "stance": "positive",
+   "data_session": "2026-12-09",
+   "prepared_for": "2026-12-10",
+   "generated_at": "2026-12-10T09:29:28Z",
+   "close_1209": 457.89,
+   "sma50": 513.19,
+   "sma200": 446.7,
+   "pt_median": 630.0
+  },
+  "thesis": {
+   "revision": "rv_31b16f143d98735a",
+   "generated_at": "2026-12-10T08:32:44Z",
+   "catalysts": [
+    [
+     "2027-01-12",
+     "EU Data Act egress-fee ban"
+    ],
+    [
+     "2027-06-08",
+     "EU DMA gatekeeper compliance deadline"
+    ]
+   ],
+   "drivers": [
+    "FQ1'27 rev $92.3B +19%, Azure +48%, cRPO $677B +73%",
+    "Anthropic $1B + $47-49B cloud contracts",
+    "Intel Xeon/EMIB deal",
+    "possible AI national champion designation"
+   ],
+   "risks": [
+    "Nov 12-13 global outage ~$500M",
+    "EU DMA gatekeeper (12-08)",
+    "US probe on China AI-chip access",
+    "FCF -27% y/y, capex >$50B Dec qtr",
+    "$1T+ unstarted DC leases"
+   ]
+  },
+  "calendar": {
+   "next_earnings": "2027-01-27",
+   "next_ex_div": "2027-02-18"
+  }
+ },
+ "AAPL": {
+  "research": {
+   "stance": "neutral",
+   "data_session": "2026-12-09",
+   "prepared_for": "2026-12-10",
+   "generated_at": "2026-12-10T09:27:36Z",
+   "close_1209": 352.27,
+   "52w_close_high": [
+    358.54,
+    "2026-11-27"
+   ],
+   "sma50": 345.47,
+   "sma200": 307.88,
+   "pt_mean": 348.62
+  },
+  "thesis": {
+   "revision": "rv_743a1e0cdc120755",
+   "generated_at": "2026-12-10T08:20:47Z",
+   "catalysts": [
+    [
+     "2026-12-18",
+     "answer to OpenAI counterclaims due"
+    ],
+    [
+     "2027-01-11",
+     "Supreme Court oral args (Epic contempt)"
+    ],
+    [
+     "late Jan",
+     "FQ1 earnings"
+    ]
+   ],
+   "drivers": [
+    "record Sep-qtr rev $114.5B",
+    "Services $31.57B record",
+    "iPhone Duo sold out",
+    "FY26 FCF $136B",
+    "safe-haven, AI-light capex"
+   ],
+   "risks": [
+    "memory shortage; GM guide 45-46%",
+    "2027 iPhone target cut 5.6%",
+    "OpenAI trade-secret litigation",
+    "Epic SCOTUS",
+    "~40x trailing P/E"
+   ]
+  },
+  "calendar": {
+   "next_earnings": "2027-01-28",
+   "last_ex_div": "2026-11-12"
+  }
+ },
+ "SHOP": {
+  "research": {
+   "stance": "positive",
+   "data_session": "2026-12-09",
+   "prepared_for": "2026-12-10",
+   "generated_at": "2026-12-10T12:41:59Z",
+   "close_1209": 154.08,
+   "sma50": 154.03,
+   "sma200": 131.94,
+   "52w_close_high": [
+    179.22,
+    "2026-10-12"
+   ],
+   "atr14": 8.207,
+   "pt_median": 180.0
+  },
+  "thesis": {
+   "revision": "rv_b61890c8c986a751",
+   "generated_at": "2026-12-10T08:35:52Z",
+   "catalysts": [
+    [
+     "undated",
+     "Q4 earnings (low-30s% rev growth guide)"
+    ],
+    [
+     "2027",
+     "MS vertical software inflection call"
+    ]
+   ],
+   "drivers": [
+    "Q3 GMV $119B +29%",
+    "BFCM $18.1B +24%, AI-channel orders 6.6x",
+    "Q3 rev +31.6%, FCF margin 22%",
+    "Coatue new $1.16B stake",
+    "$2.5B buybacks 9M"
+   ],
+   "risks": [
+    "~10% drop after slight GMV/subscription miss",
+    "data-collection class action proceeds",
+    "~87x P/E, ~65x FCF",
+    "BF share of Q4 GMV consensus shrinking",
+    "AI agent orders only 0.02% of revenue (Triple Whale)"
+   ],
+   "data_note": "thesis narrative cites TSX price $222.80 (CAD) - not the USD Nasdaq price"
+  },
+  "calendar": {
+   "next_earnings": "2027-02-10"
+  }
+ },
+ "AVGO": {
+  "research": {
+   "stance": "positive",
+   "data_session": "2026-12-09",
+   "prepared_for": "2026-12-10",
+   "generated_at": "2026-12-10T09:34:27Z",
+   "close_1209": 316.37,
+   "sma50": 335.03,
+   "sma200": 366.17,
+   "52w_close_low": [
+    291.53,
+    "2026-11-05"
+   ],
+   "pt_median": 515.0
+  },
+  "thesis": {
+   "revision": "rv_a139208e85a0eae7",
+   "generated_at": "2026-12-10T08:22:24Z",
+   "catalysts": [
+    [
+     "2026-12-09",
+     "FQ4 results (past)"
+    ]
+   ],
+   "drivers": [
+    "FQ4 rev $35.44B +97%, AI semi $22.3B +245%",
+    "FQ1 guide ~$38.7B vs $37.21B est",
+    "FY27 AI ~$115B",
+    "dividend +11%"
+   ],
+   "risks": [
+    "Anthropic $161.2B leases / ~$43.5B residual-value exposure; $42B convert facility",
+    "$1T+ unstarted DC leases (Fed FSR)",
+    "Alphabet TPU 8i cut 1M units (20% of 2027)",
+    "FY28 $230B AI target not reaffirmed"
+   ]
+  },
+  "calendar": {
+   "next_earnings": null,
+   "earnings_field_state": "temporarily_unavailable",
+   "note": "just reported 2026-12-09 AMC; next ~March 2027"
+  }
+ },
+ "MU": {
+  "research": {
+   "stance": "positive",
+   "data_session": "2026-12-09",
+   "prepared_for": "2026-12-10",
+   "generated_at": "2026-12-10T09:34:41Z",
+   "close_1209": 739.08,
+   "sma50": 832.88,
+   "sma200": 789.4,
+   "pt_median": 1500.0
+  },
+  "thesis": {
+   "revision": "rv_eadb4a3d750c1e68",
+   "generated_at": "2026-12-10T08:32:56Z",
+   "catalysts": [
+    [
+     "2026-12-17",
+     "FQ1 earnings, guide $61.5B rev, ~86.25% GM"
+    ],
+    [
+     "2026-12-09",
+     "$35.16B buyback effective (past)"
+    ]
+   ],
+   "drivers": [
+    "FY26 rev $133.2B, NI $85B",
+    "75% of FY27 shipments contracted",
+    "DRAM supply tight through 2028",
+    "$35.16B buyback, return 100% excess cash"
+   ],
+   "risks": [
+    "-41% from June high",
+    "DRAM antitrust class action",
+    "export licensing rules",
+    "Taiwan union dispute",
+    "TrendForce DRAM outlook cut; NAND contract -8% Nov"
+   ]
+  },
+  "calendar": {
+   "next_earnings": "2026-12-17",
+   "eps_est": 38.26,
+   "disqualified": "earnings within 5 trading days"
+  }
+ },
+ "SNOW": {
+  "research": {
+   "stance": "positive",
+   "data_session": "2026-12-09",
+   "prepared_for": "2026-12-10",
+   "generated_at": "2026-12-10T09:53:22Z",
+   "close_1209": 292.24,
+   "sma50": 307.31,
+   "sma200": 252.28,
+   "pt_median": 440.0
+  },
+  "thesis": {
+   "revision": "rv_d414fd719d68a7dd",
+   "generated_at": "2026-12-10T08:36:23Z",
+   "catalysts": [
+    [
+     "undated",
+     "FQ4'27 earnings, product rev guide +40-41%"
+    ]
+   ],
+   "drivers": [
+    "product rev +45% (4th qtr of acceleration), FY27 guide $6.232B",
+    "NRR 129%",
+    "Azure multi-billion commitment; $6B AWS deal",
+    "AI agent adoption"
+   ],
+   "risks": [
+    "adj product GM 72.6% vs 76%",
+    "GAAP loss ~$1B TTM",
+    "high short interest",
+    "RPO +21% vs product rev +45%",
+    "$4.3B converts"
+   ]
+  },
+  "calendar": {
+   "next_earnings": "see technical/calendar section"
+  }
+ }
+}

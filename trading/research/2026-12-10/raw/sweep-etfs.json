@@ -1,0 +1,814 @@
+{
+ "retrieved": "2026-12-10 ~14:40-14:50Z",
+ "source_note": "Tauric MCP: get_security_research/thesis/technicals/history(1d from 2026-06-10)/calendar. Computed fields from history bars by research subagent; tauric_* fields copied from get_security_technicals (through 2026-12-09).",
+ "symbols": {
+  "SPY": {
+   "research": {
+    "stance_tauric_opinion": "neutral",
+    "data_session": "2026-12-09",
+    "prepared_for": "2026-12-10",
+    "note": "read by main session earlier today; not re-fetched"
+   },
+   "thesis": {
+    "revision": "rv_cf7f358ad36950bc",
+    "generated_at": "2026-12-08T08:33:44.112210Z",
+    "catalysts": [
+     [
+      "2026-12-09",
+      "upcoming",
+      "The Federal Reserve's next meeting scheduled for December 9, where Fed funds futures indicate a quarter-point rate hike "
+     ],
+     [
+      "2026-12-10",
+      "upcoming",
+      "The November CPI report scheduled for release on December 10."
+     ],
+     [
+      "2026-12-12",
+      "upcoming",
+      "A potential government shutdown beginning at 12:01 a.m. on Saturday, December 12, coincides with the Federal Reserve dec"
+     ]
+    ]
+   },
+   "calendar": {
+    "earnings": null,
+    "dividends": [],
+    "refreshed_at": "2026-12-10T01:07:30.855109Z"
+   },
+   "technicals": {
+    "symbol": "SPY",
+    "last_close": 724.75,
+    "date": "2026-12-09",
+    "bar_status": "unsettled",
+    "freshness_stale": false,
+    "settled_through": "2026-12-08",
+    "sma20": 730.7,
+    "sma50": 751.28,
+    "sma200_tauric": 733.06,
+    "sma50_tauric": 751.28,
+    "rsi14": 43.9,
+    "rsi14_tauric": 43.9,
+    "macd": -6.695,
+    "macd_signal": -7.676,
+    "macd_tauric": -6.695,
+    "macd_signal_tauric": -7.677,
+    "ret_1m": -3.71,
+    "ret_3m": -4.13,
+    "rs_1m_vs_spy": 0.0,
+    "rs_3m_vs_spy": 0.0,
+    "atr14": 12.47,
+    "atr14_tauric": 12.47,
+    "resistance": [
+     [
+      "2026-12-02",
+      741.32
+     ],
+     [
+      "2026-11-12",
+      763.04
+     ]
+    ],
+    "support": [
+     [
+      "2026-11-20",
+      686.75
+     ]
+    ],
+    "hi_6m": [
+     781.62,
+     "2026-10-06"
+    ],
+    "lo_20": [
+     686.75,
+     "2026-11-20"
+    ],
+    "hi_20": [
+     763.04,
+     "2026-11-12"
+    ],
+    "adx_tauric": 32.6,
+    "bb": [
+     698.62,
+     730.7,
+     762.78
+    ],
+    "tech_through": "2026-12-09",
+    "d1m_from": "2026-11-09",
+    "d3m_from": "2026-09-10"
+   }
+  },
+  "QQQ": {
+   "research": {
+    "stance_tauric_opinion": "neutral",
+    "data_session": "2026-12-09",
+    "prepared_for": "2026-12-10",
+    "note": "read by main session earlier today; not re-fetched"
+   },
+   "thesis": {
+    "revision": "rv_af96e3302227846d",
+    "generated_at": "2026-12-07T08:38:27.340668Z",
+    "catalysts": [
+     [
+      "2026-12-09",
+      "upcoming",
+      "The Federal Reserve's rate decision is scheduled for December 9, 2026."
+     ],
+     [
+      "2026-12-21",
+      "upcoming",
+      "Anthropic is expected to join the Nasdaq-100 at the open on December 21, 2026."
+     ],
+     [
+      "2026-12-08",
+      "upcoming",
+      "A SpaceX lockup period expires on December 8, potentially releasing an estimated 797.6 million shares to the market."
+     ],
+     [
+      null,
+      "undated",
+      "Nvidia's quarterly report filing is due within five days of December 4, 2026."
+     ]
+    ]
+   },
+   "calendar": {
+    "earnings": null,
+    "dividends": [],
+    "refreshed_at": "2026-12-10T00:55:01.805378Z"
+   },
+   "technicals": {
+    "symbol": "QQQ",
+    "last_close": 653.69,
+    "date": "2026-12-09",
+    "bar_status": "unsettled",
+    "freshness_stale": false,
+    "settled_through": "2026-12-08",
+    "sma20": 656.64,
+    "sma50": 692.87,
+    "sma200_tauric": 685.01,
+    "sma50_tauric": 692.87,
+    "rsi14": 45.9,
+    "rsi14_tauric": 45.9,
+    "macd": -9.665,
+    "macd_signal": -12.082,
+    "macd_tauric": -9.666,
+    "macd_signal_tauric": -12.084,
+    "ret_1m": -3.78,
+    "ret_3m": -7.66,
+    "rs_1m_vs_spy": -0.07,
+    "rs_3m_vs_spy": -3.54,
+    "atr14": 17.33,
+    "atr14_tauric": 17.33,
+    "resistance": [
+     [
+      "2026-12-03",
+      675.47
+     ],
+     [
+      "2026-11-19",
+      676.49
+     ]
+    ],
+    "support": [
+     [
+      "2026-11-05",
+      647.05
+     ],
+     [
+      "2026-11-20",
+      606.23
+     ]
+    ],
+    "hi_6m": [
+     762.86,
+     "2026-10-06"
+    ],
+    "lo_20": [
+     606.23,
+     "2026-11-20"
+    ],
+    "hi_20": [
+     695.57,
+     "2026-11-11"
+    ],
+    "adx_tauric": 19.4,
+    "bb": [
+     618.75,
+     656.64,
+     694.53
+    ],
+    "tech_through": "2026-12-09",
+    "d1m_from": "2026-11-09",
+    "d3m_from": "2026-09-10"
+   }
+  },
+  "IWM": {
+   "research": {
+    "stance_tauric_opinion": "neutral",
+    "data_session": "2026-12-09",
+    "prepared_for": "2026-12-10",
+    "note": "read by main session earlier today; not re-fetched"
+   },
+   "thesis": {
+    "revision": "rv_7cb954494e17970a",
+    "generated_at": "2026-12-01T08:29:08.666483Z",
+    "catalysts": [
+     [
+      null,
+      "undated",
+      "Federal Reserve decision on a potential rate hike in December, which markets currently price at a 94% probability."
+     ],
+     [
+      "2026-12-06",
+      "upcoming",
+      "Nasdaq plans to introduce an overnight trading session from 9 p.m. to 4 a.m. ET, enabling 23-hour trading."
+     ]
+    ]
+   },
+   "calendar": {
+    "earnings": null,
+    "dividends": [],
+    "refreshed_at": "2026-12-10T04:09:22.826527Z"
+   },
+   "technicals": {
+    "symbol": "IWM",
+    "last_close": 272.48,
+    "date": "2026-12-09",
+    "bar_status": "unsettled",
+    "freshness_stale": false,
+    "settled_through": "2026-12-08",
+    "sma20": 272.03,
+    "sma50": 275.56,
+    "sma200_tauric": 279.3,
+    "sma50_tauric": 275.56,
+    "rsi14": 48.3,
+    "rsi14_tauric": 48.3,
+    "macd": -0.929,
+    "macd_signal": -1.393,
+    "macd_tauric": -0.929,
+    "macd_signal_tauric": -1.393,
+    "ret_1m": -3.55,
+    "ret_3m": -5.04,
+    "rs_1m_vs_spy": 0.16,
+    "rs_3m_vs_spy": -0.92,
+    "atr14": 4.9,
+    "atr14_tauric": 4.9,
+    "resistance": [
+     [
+      "2026-12-04",
+      278.25
+     ],
+     [
+      "2026-10-06",
+      284.64
+     ]
+    ],
+    "support": [
+     [
+      "2026-11-06",
+      270.23
+     ],
+     [
+      "2026-10-16",
+      269.88
+     ]
+    ],
+    "hi_6m": [
+     304.385,
+     "2026-08-14"
+    ],
+    "lo_20": [
+     256.32,
+     "2026-11-20"
+    ],
+    "hi_20": [
+     283.72,
+     "2026-11-11"
+    ],
+    "adx_tauric": 21.4,
+    "bb": [
+     260.24,
+     272.03,
+     283.82
+    ],
+    "tech_through": "2026-12-09",
+    "d1m_from": "2026-11-09",
+    "d3m_from": "2026-09-10"
+   }
+  },
+  "XLK": {
+   "research": {
+    "stance_tauric_opinion": "neutral",
+    "data_session": "2026-12-09",
+    "prepared_for": "2026-12-10",
+    "generated_at": "2026-12-10T10:11:54.615670Z",
+    "freshness": {
+     "refreshed_at": "2026-12-10T10:11:54.615670Z",
+     "through": "2026-12-09"
+    },
+    "thesis_revision": {
+     "revision": "rv_f567ba2fc43f7215",
+     "generated_at": "2026-12-10T08:39:11.407683Z"
+    }
+   },
+   "thesis": {
+    "revision": "rv_f567ba2fc43f7215",
+    "generated_at": "2026-12-10T08:39:11.407683Z",
+    "catalysts": [
+     [
+      null,
+      "undated",
+      "The Federal Reserve's December rate decision, which markets currently price with a 94% probability of a hike."
+     ],
+     [
+      null,
+      "undated",
+      "NVIDIA's upcoming earnings call, which will be the first held without CEO Jensen Huang."
+     ],
+     [
+      "2026-11-10",
+      "past",
+      "October CPI data scheduled for release on Tuesday, November 10."
+     ],
+     [
+      "2026-11-17",
+      "past",
+      "NVIDIA fiscal third-quarter earnings report scheduled for November 17."
+     ]
+    ]
+   },
+   "calendar": {
+    "earnings": null,
+    "dividends": [],
+    "refreshed_at": "2026-12-10T01:32:33.196697Z"
+   },
+   "technicals": {
+    "symbol": "XLK",
+    "last_close": 160.84,
+    "date": "2026-12-09",
+    "bar_status": "unsettled",
+    "freshness_stale": false,
+    "settled_through": "2026-12-08",
+    "sma20": 162.62,
+    "sma50": 177.14,
+    "sma200_tauric": 172.28,
+    "sma50_tauric": 177.14,
+    "rsi14": 44.4,
+    "rsi14_tauric": 44.4,
+    "macd": -4.235,
+    "macd_signal": -5.061,
+    "macd_tauric": -4.235,
+    "macd_signal_tauric": -5.061,
+    "ret_1m": -5.88,
+    "ret_3m": -13.06,
+    "rs_1m_vs_spy": -2.16,
+    "rs_3m_vs_spy": -8.93,
+    "atr14": 5.71,
+    "atr14_tauric": 5.71,
+    "resistance": [
+     [
+      "2026-12-03",
+      168.36
+     ],
+     [
+      "2026-11-19",
+      169.31
+     ]
+    ],
+    "support": [
+     [
+      "2026-11-20",
+      148.09
+     ]
+    ],
+    "hi_6m": [
+     203.25,
+     "2026-10-06"
+    ],
+    "lo_20": [
+     148.09,
+     "2026-11-20"
+    ],
+    "hi_20": [
+     176.49,
+     "2026-11-11"
+    ],
+    "adx_tauric": 21.0,
+    "bb": [
+     150.69,
+     162.62,
+     174.54
+    ],
+    "tech_through": "2026-12-09",
+    "d1m_from": "2026-11-09",
+    "d3m_from": "2026-09-10"
+   }
+  },
+  "XLF": {
+   "research": {
+    "stance_tauric_opinion": "neutral",
+    "data_session": "2026-12-09",
+    "prepared_for": "2026-12-10",
+    "generated_at": "2026-12-10T10:12:56.935472Z",
+    "freshness": {
+     "refreshed_at": "2026-12-10T10:12:56.935472Z",
+     "through": "2026-12-09"
+    },
+    "thesis_revision": {
+     "revision": "rv_47c12c0637403045",
+     "generated_at": "2026-12-03T16:49:25.315003Z"
+    }
+   },
+   "thesis": {
+    "revision": "rv_47c12c0637403045",
+    "generated_at": "2026-12-03T16:49:25.315003Z",
+    "catalysts": []
+   },
+   "calendar": {
+    "earnings": null,
+    "dividends": [],
+    "refreshed_at": "2026-12-10T01:32:21.041670Z"
+   },
+   "technicals": {
+    "symbol": "XLF",
+    "last_close": 56.2,
+    "date": "2026-12-09",
+    "bar_status": "unsettled",
+    "freshness_stale": false,
+    "settled_through": "2026-12-08",
+    "sma20": 56.78,
+    "sma50": 56.15,
+    "sma200_tauric": 54.03,
+    "sma50_tauric": 56.15,
+    "rsi14": 46.7,
+    "rsi14_tauric": 46.7,
+    "macd": -0.067,
+    "macd_signal": 0.02,
+    "macd_tauric": -0.067,
+    "macd_signal_tauric": 0.02,
+    "ret_1m": -3.09,
+    "ret_3m": -0.83,
+    "rs_1m_vs_spy": 0.63,
+    "rs_3m_vs_spy": 3.3,
+    "atr14": 0.92,
+    "atr14_tauric": 0.92,
+    "resistance": [
+     [
+      "2026-10-22",
+      56.67
+     ],
+     [
+      "2026-12-02",
+      57.56
+     ]
+    ],
+    "support": [
+     [
+      "2026-10-27",
+      55.75
+     ],
+     [
+      "2026-09-16",
+      55.24
+     ]
+    ],
+    "hi_6m": [
+     60.04,
+     "2026-11-05"
+    ],
+    "lo_20": [
+     54.43,
+     "2026-11-20"
+    ],
+    "hi_20": [
+     59.08,
+     "2026-11-12"
+    ],
+    "adx_tauric": 3.9,
+    "bb": [
+     54.69,
+     56.78,
+     58.86
+    ],
+    "tech_through": "2026-12-09",
+    "d1m_from": "2026-11-09",
+    "d3m_from": "2026-09-10"
+   }
+  },
+  "XLE": {
+   "research": {
+    "stance_tauric_opinion": "neutral",
+    "data_session": "2026-12-09",
+    "prepared_for": "2026-12-10",
+    "generated_at": "2026-12-10T10:12:36.395172Z",
+    "freshness": {
+     "refreshed_at": "2026-12-10T10:12:36.395172Z",
+     "through": "2026-12-09"
+    },
+    "thesis_revision": {
+     "revision": "rv_82e08fe975f8ff32",
+     "generated_at": "2026-11-18T08:42:39.132873Z"
+    }
+   },
+   "thesis": {
+    "revision": "rv_82e08fe975f8ff32",
+    "generated_at": "2026-11-18T08:42:39.132873Z",
+    "catalysts": [
+     [
+      null,
+      "undated",
+      "ExxonMobil third-quarter revenue and earnings per share report"
+     ],
+     [
+      null,
+      "undated",
+      "Chevron third-quarter revenue report"
+     ],
+     [
+      null,
+      "undated",
+      "Occidental Petroleum third-quarter earnings per share report"
+     ],
+     [
+      null,
+      "undated",
+      "U.S. Energy Information Administration's 2027 crude oil price forecast"
+     ]
+    ]
+   },
+   "calendar": {
+    "earnings": null,
+    "dividends": [],
+    "refreshed_at": "2026-12-10T01:32:14.962850Z"
+   },
+   "technicals": {
+    "symbol": "XLE",
+    "last_close": 62.82,
+    "date": "2026-12-09",
+    "bar_status": "unsettled",
+    "freshness_stale": false,
+    "settled_through": "2026-12-08",
+    "sma20": 62.4,
+    "sma50": 64.44,
+    "sma200_tauric": 59.75,
+    "sma50_tauric": 64.44,
+    "rsi14": 48.7,
+    "rsi14_tauric": 48.7,
+    "macd": -0.441,
+    "macd_signal": -0.685,
+    "macd_tauric": -0.441,
+    "macd_signal_tauric": -0.685,
+    "ret_1m": 1.42,
+    "ret_3m": -2.67,
+    "rs_1m_vs_spy": 5.13,
+    "rs_3m_vs_spy": 1.45,
+    "atr14": 1.27,
+    "atr14_tauric": 1.27,
+    "resistance": [
+     [
+      "2026-12-02",
+      64.24
+     ],
+     [
+      "2026-11-13",
+      64.97
+     ]
+    ],
+    "support": [
+     [
+      "2026-09-22",
+      61.42
+     ],
+     [
+      "2026-09-29",
+      60.95
+     ]
+    ],
+    "hi_6m": [
+     70.15,
+     "2026-10-30"
+    ],
+    "lo_20": [
+     59.55,
+     "2026-11-24"
+    ],
+    "hi_20": [
+     64.97,
+     "2026-11-13"
+    ],
+    "adx_tauric": 10.3,
+    "bb": [
+     59.62,
+     62.4,
+     65.17
+    ],
+    "tech_through": "2026-12-09",
+    "d1m_from": "2026-11-09",
+    "d3m_from": "2026-09-10"
+   }
+  },
+  "XLV": {
+   "research": {
+    "stance_tauric_opinion": "neutral",
+    "data_session": "2026-12-09",
+    "prepared_for": "2026-12-10",
+    "generated_at": "2026-12-10T10:17:02.916869Z",
+    "freshness": {
+     "refreshed_at": "2026-12-10T10:17:02.916869Z",
+     "through": "2026-12-09"
+    },
+    "thesis_revision": {
+     "revision": "rv_810fd9fa51fa7660",
+     "generated_at": "2026-12-02T08:39:22.738440Z"
+    }
+   },
+   "thesis": {
+    "revision": "rv_810fd9fa51fa7660",
+    "generated_at": "2026-12-02T08:39:22.738440Z",
+    "catalysts": [
+     [
+      "2026-10-13",
+      "past",
+      "UnitedHealth Group reported third-quarter revenues of $112.7 billion and adjusted earnings of $4.69 per share on October"
+     ],
+     [
+      "2026-11-04",
+      "past",
+      "CVS announced a plan to split into two independent companies on Wednesday."
+     ],
+     [
+      "2026-11-16",
+      "past",
+      "The Centers for Medicare & Medicaid Services (CMS) proposed a new 'CRUSH' rule on Monday aimed at tightening oversight o"
+     ]
+    ]
+   },
+   "calendar": {
+    "earnings": null,
+    "dividends": [],
+    "refreshed_at": "2026-12-10T01:32:57.555977Z"
+   },
+   "technicals": {
+    "symbol": "XLV",
+    "last_close": 183.81,
+    "date": "2026-12-09",
+    "bar_status": "unsettled",
+    "freshness_stale": false,
+    "settled_through": "2026-12-08",
+    "sma20": 183.84,
+    "sma50": 179.93,
+    "sma200_tauric": 161.72,
+    "sma50_tauric": 179.93,
+    "rsi14": 52.1,
+    "rsi14_tauric": 52.1,
+    "macd": 0.871,
+    "macd_signal": 0.999,
+    "macd_tauric": 0.871,
+    "macd_signal_tauric": 0.999,
+    "ret_1m": -2.4,
+    "ret_3m": 11.38,
+    "rs_1m_vs_spy": 1.31,
+    "rs_3m_vs_spy": 15.51,
+    "atr14": 3.24,
+    "atr14_tauric": 3.24,
+    "resistance": [
+     [
+      "2026-11-25",
+      185.26
+     ],
+     [
+      "2026-11-16",
+      191.33
+     ]
+    ],
+    "support": [
+     [
+      "2026-11-06",
+      181.14
+     ],
+     [
+      "2026-12-01",
+      180.56
+     ]
+    ],
+    "hi_6m": [
+     192.32,
+     "2026-11-05"
+    ],
+    "lo_20": [
+     176.71,
+     "2026-11-20"
+    ],
+    "hi_20": [
+     191.33,
+     "2026-11-16"
+    ],
+    "adx_tauric": 15.7,
+    "bb": [
+     177.11,
+     183.84,
+     190.56
+    ],
+    "tech_through": "2026-12-09",
+    "d1m_from": "2026-11-09",
+    "d3m_from": "2026-09-10"
+   }
+  },
+  "XLI": {
+   "research": {
+    "stance_tauric_opinion": "neutral",
+    "data_session": "2026-12-09",
+    "prepared_for": "2026-12-10",
+    "generated_at": "2026-12-10T10:15:17.411149Z",
+    "freshness": {
+     "refreshed_at": "2026-12-10T10:15:17.411149Z",
+     "through": "2026-12-09"
+    },
+    "thesis_revision": {
+     "revision": "rv_e625d156663221a2",
+     "generated_at": "2026-11-30T08:41:31.285510Z"
+    }
+   },
+   "thesis": {
+    "revision": "rv_e625d156663221a2",
+    "generated_at": "2026-11-30T08:41:31.285510Z",
+    "catalysts": [
+     [
+      null,
+      "undated",
+      "RTX Corp Q3 2026 earnings report and full-year 2026 guidance raise."
+     ]
+    ]
+   },
+   "calendar": {
+    "earnings": null,
+    "dividends": [],
+    "refreshed_at": "2026-12-10T01:32:27.126842Z"
+   },
+   "technicals": {
+    "symbol": "XLI",
+    "last_close": 168.58,
+    "date": "2026-12-09",
+    "bar_status": "unsettled",
+    "freshness_stale": false,
+    "settled_through": "2026-12-08",
+    "sma20": 166.38,
+    "sma50": 167.36,
+    "sma200_tauric": 172.32,
+    "sma50_tauric": 167.36,
+    "rsi14": 52.7,
+    "rsi14_tauric": 52.7,
+    "macd": 0.419,
+    "macd_signal": -0.065,
+    "macd_tauric": 0.418,
+    "macd_signal_tauric": -0.065,
+    "ret_1m": -0.18,
+    "ret_3m": -0.89,
+    "rs_1m_vs_spy": 3.53,
+    "rs_3m_vs_spy": 3.24,
+    "atr14": 3.27,
+    "atr14_tauric": 3.27,
+    "resistance": [
+     [
+      "2026-10-16",
+      169.76
+     ],
+     [
+      "2026-09-17",
+      171.05
+     ]
+    ],
+    "support": [
+     [
+      "2026-09-16",
+      167.04
+     ],
+     [
+      "2026-10-30",
+      166.66
+     ]
+    ],
+    "hi_6m": [
+     187.6856,
+     "2026-08-05"
+    ],
+    "lo_20": [
+     155.7,
+     "2026-11-20"
+    ],
+    "hi_20": [
+     173.04,
+     "2026-12-03"
+    ],
+    "adx_tauric": 13.3,
+    "bb": [
+     158.3,
+     166.38,
+     174.47
+    ],
+    "tech_through": "2026-12-09",
+    "d1m_from": "2026-11-09",
+    "d3m_from": "2026-09-10"
+   }
+  }
+ }
+}
