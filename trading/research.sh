@@ -7,16 +7,26 @@ export TRADINGAGENTS_NO_UPDATE_CHECK=1
 export TRADINGAGENTS_SYNC=off
 MODEL="${TRADINGAGENTS_MODEL:-}"
 
+# Load local .env if present (e.g. TAURIC_API_KEY, TRADINGAGENTS_MODEL).
+if [ -f .env ]; then
+  set -a
+  # shellcheck disable=SC1091
+  source .env
+  set +a
+fi
+
 if ! command -v tradingagents >/dev/null 2>&1; then
   npm i -g @tauric/tradingagents@1.0.2 >/dev/null 2>&1 || { echo "install failed"; exit 1; }
 fi
-# The cloud environment injects the real Tauric key as a network secret on requests to api.tauric.ai,
-# so the CLI only needs a non-empty value here. Set TRADINGAGENTS_DISABLED=1 to skip the CLI entirely.
+# Set TRADINGAGENTS_DISABLED=1 to skip the CLI entirely.
 if [ -n "${TRADINGAGENTS_DISABLED:-}" ]; then
   echo "TradingAgents disabled for this environment." >&2
   exit 2
 fi
-export TAURIC_API_KEY="${TAURIC_API_KEY:-injected-by-network-secret}"
+if [ -z "${TAURIC_API_KEY:-}" ]; then
+  echo "TAURIC_API_KEY is not set. Export it or add it to .env in the repo root." >&2
+  exit 1
+fi
 
 DAY="$(TZ=America/New_York date +%F)"
 OUT="trading/research/$DAY"
