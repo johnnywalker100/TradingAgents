@@ -39,6 +39,12 @@ Optional variables can be exported or placed in `.env` at the repo root:
 - `CLAUDE_PERMISSION_MODE`: permission mode for unattended runs (default: `bypassPermissions`).
 - `FORCE_RUN=1`: allow running on Saturday/Sunday.
 - `TAURIC_API_KEY`: required only if using the standalone `trading/research.sh` script.
+- `NOTIFY_EMAIL`: address for the daily summary email. Step 6 of the skill sends it through the Gmail connector.
+  If a run crashes or writes no journal, `run-local.sh` sends a "RUN FAILED" alert instead. Keep this in `.env`
+  (gitignored), because the repo is public.
+
+Only this local `launchd` job runs the routine. The cloud routine "Robinhood swing trader (daily)" was disabled on
+2026-12-14 because it duplicated the local run.
 
 Research only, not financial advice. TradingAgents itself places no trades; orders go through the Robinhood connector.
 
