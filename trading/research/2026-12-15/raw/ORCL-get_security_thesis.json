@@ -1,0 +1,303 @@
+{
+ "point_in_time": {
+  "known_at": null,
+  "basis": {
+   "content": "current"
+  },
+  "since": null,
+  "recorded_since": null,
+  "complete": null,
+  "evidence": null,
+  "historical_vintages": null,
+  "segments": null,
+  "uncertain": null
+ },
+ "revision": "rv_fd4928da08081139",
+ "authorship": "tauric_ai",
+ "content": {
+  "risks": [
+   {
+    "text": "Oracle's five-year credit default swap spread reached a record high of 3.77% on November 25, 2026, representing a 73% increase over the previous three months and implying junk-territory ratings despite the company's investment-grade status.",
+    "claim_id": "r1",
+    "article_ids": [
+     "art_2lJl",
+     "art_2lQ2"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_3a62140ffaa64eb6",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Oracle reported negative free cash flow of $24.4 billion in fiscal Q2 2027 following $30.8 billion in capital expenditures, which more than doubled year-over-year as the company brought forward spending to deliver data center capacity early.",
+    "claim_id": "r2",
+    "article_ids": [
+     "art_2EdA",
+     "art_2DYd",
+     "art_2DVM"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_b6ba08029bff431f",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "A Wall Street Journal report indicated that OpenAI ended November with approximately $50 billion in annualized revenue, nearly 20% below its internal fourth-quarter target, with the shortfall attributed to a weak reception for its GPT-6.2 model.",
+    "claim_id": "r3",
+    "article_ids": [
+     "art_2t8V",
+     "art_2tDb",
+     "art_2tPB",
+     "art_2t9w"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_30fb9d81bb7d41bc",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Oracle's roughly $300 billion, five-year compute deal with OpenAI accounts for about 45% of its $664 billion in remaining performance obligations, with the contract averaging about $60 billion a year\u2014more than OpenAI's current revenue run rate.",
+    "claim_id": "r4",
+    "article_ids": [
+     "art_2tDb",
+     "art_2ta5",
+     "art_2tIc"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_30fb9d81bb7d41bc",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "A $2 billion lawsuit unsealed in Delaware Chancery Court on December 4 alleges that Oracle executives, including co-founder Larry Ellison, promoted the AI data center build-out while selling their own shares, with former CEO Safra Catz accused of selling $1.8 billion worth of shares.",
+    "claim_id": "r5",
+    "article_ids": [
+     "art_2w6p",
+     "art_2waB",
+     "art_2w3P"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_adb9c641a2734452",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Oracle executives testified to Congress that the company needs an additional $17 billion to complete the nationwide rollout of its troubled electronic health record system in veterans' hospitals, citing a scope change that extended the project timeline from 10 to 13 years.",
+    "claim_id": "r6",
+    "article_ids": [
+     "art_2d0i",
+     "art_2clb",
+     "art_2cv8"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_f05c246bb70a4fd5",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "drivers": [
+   {
+    "text": "Cloud infrastructure revenue surged 146% to $10 billion in the three months ended November 30, driving total cloud revenue up 80% to $14.3 billion, while total revenue rose 38% to $22.1 billion, exceeding the analyst estimate of $21.32 billion.",
+    "claim_id": "d1",
+    "article_ids": [
+     "art_2DYd",
+     "art_2E0N",
+     "art_2E53",
+     "art_2DVM"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_b6ba08029bff431f",
+      "item": 0
+     },
+     {
+      "digest": "dg_b6ba08029bff431f",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Oracle stated on November 20 that it has secured all necessary funding to fulfill its infrastructure contract with OpenAI, following a $20 billion capital raise consisting of approximately $10 billion in stock and $10 billion in debt.",
+    "claim_id": "d2",
+    "article_ids": [
+     "art_2eeD",
+     "art_2e0U",
+     "art_2e2w",
+     "art_2ef2"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_069b89ed02354f3a",
+      "item": 0
+     },
+     {
+      "digest": "dg_069b89ed02354f3a",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Oracle expects free cash flow to narrow to approximately negative $5 billion in the second half of fiscal 2027 before turning positive in the second half of fiscal 2028, and targets more than $30 billion in free cash flow in fiscal 2029.",
+    "claim_id": "d3",
+    "article_ids": [
+     "art_2DYd",
+     "art_2E0N",
+     "art_2E53",
+     "art_2eeD"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_b6ba08029bff431f",
+      "item": 4
+     },
+     {
+      "digest": "dg_069b89ed02354f3a",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Oracle completed its gigawatt-scale AI data center campus in Abilene, Texas, and its next gigawatt-scale campus in Shackelford County, Texas, is fully permitted, with the handover of Nvidia Vera Rubin racks on track to begin in the coming weeks.",
+    "claim_id": "d4",
+    "article_ids": [
+     "art_2DVM",
+     "art_2E53",
+     "art_2DYd",
+     "art_2eeD"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_b6ba08029bff431f",
+      "item": 1
+     },
+     {
+      "digest": "dg_069b89ed02354f3a",
+      "item": 6
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The U.S. Department of Veterans Affairs and the Department of War joined the Oracle Health Information Network on November 5, 2026, to expand nationwide health information exchange, providing a captive user base in high-switching-cost workflows.",
+    "claim_id": "d5",
+    "article_ids": [
+     "art_22R7",
+     "art_24Vz"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_5d391628decd409d",
+      "item": 6
+     },
+     {
+      "digest": "dg_8df528597e8e4e01",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Oracle was named as a partner in the UAE government's National Agentic AI Project, an initiative launched on November 27 to equip more than 80,000 federal employees with Agentic AI skills and transition 50% of operations to AI-supported models within two years.",
+    "claim_id": "d6",
+    "article_ids": [
+     "art_2kP3"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_3a62140ffaa64eb6",
+      "item": 7
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "catalysts": [
+   {
+    "date": null,
+    "text": "Oracle's fiscal third-quarter 2027 earnings report is scheduled for March 2027, with management guiding for revenue growth of 36% to 40%.",
+    "timing_stated": "fiscal third-quarter 2027",
+    "timing_status": "undated"
+   },
+   {
+    "date": "2026-12-09",
+    "text": "The Federal Reserve's expected interest rate decision is scheduled for December 9, which may impact Oracle's debt burden.",
+    "timing_stated": "December 9",
+    "timing_status": "past"
+   },
+   {
+    "date": "2026-12-08",
+    "text": "A vote on the El Paso Electric tie-in for Project Jupiter is scheduled for December 8.",
+    "timing_stated": "December 8",
+    "timing_status": "past"
+   },
+   {
+    "date": "2026-12-21",
+    "text": "Oracle is scheduled to turn over more than 4,000 safety reports to the House Veterans' Affairs Committee by December 21.",
+    "timing_stated": "Dec. 21",
+    "timing_status": "upcoming"
+   }
+  ],
+  "narrative": "Oracle reported fiscal second-quarter 2027 revenue of $22.1 billion, up 38%, with cloud infrastructure revenue surging 146% to $10 billion, exceeding analyst estimates. However, the company's capital expenditures more than doubled to $30.8 billion, resulting in negative free cash flow of $24.4 billion, and its contracted backlog declined to $638 billion due to new US licensing rules for advanced AI chips. Management guided for continued high growth and projected free cash flow to turn positive in the second half of fiscal 2028, while stating no intention to raise additional capital through fiscal 2030.",
+  "open_questions": [
+   "How will the new US rule requiring licenses for advanced AI chips supplied to overseas data centers serving major Chinese customers impact Oracle's contracted backlog and future deal flow?",
+   "Will Oracle's free cash flow narrow to approximately negative $5 billion in the second half of fiscal 2027 as projected, or will the pace of capital expenditures continue to outstrip operating cash flow?",
+   "How will the market and credit markets react to the outcome of the $2 billion lawsuit against Larry Ellison and Oracle executives in Delaware Chancery Court?",
+   "Will OpenAI's revenue shortfall impact its ability to fulfill its north of $750 billion in computing commitments through 2030, and how will this affect Oracle's $300 billion contract?"
+  ],
+  "instruments": []
+ },
+ "superseded": false,
+ "evidence": {
+  "digests": [
+   "dg_82208ea0c4b34ec9",
+   "dg_18a69de307f84ece",
+   "dg_5d391628decd409d",
+   "dg_902248cf312140bf",
+   "dg_8df528597e8e4e01",
+   "dg_01c6a18f67504ecb",
+   "dg_474b1d46cd554ae1",
+   "dg_bb18537dbe4542ad",
+   "dg_f05c246bb70a4fd5",
+   "dg_069b89ed02354f3a",
+   "dg_8895bbd1ee214554",
+   "dg_97975b1ea1034b5e",
+   "dg_b7fdbed7ae954d83",
+   "dg_3a62140ffaa64eb6",
+   "dg_f7b60f384bc5409f",
+   "dg_a8880e9e57494a15",
+   "dg_f6f60cba186d4091",
+   "dg_f730be63fdbe4eb7",
+   "dg_30fb9d81bb7d41bc",
+   "dg_adb9c641a2734452",
+   "dg_720152e647a54b96",
+   "dg_6aecc01788824028",
+   "dg_dec5185793224ad0",
+   "dg_dc804a1a0dd242e2",
+   "dg_b6ba08029bff431f"
+  ],
+  "cutoff_at": "2026-12-15T08:32:16.182862Z"
+ },
+ "generated_at": "2026-12-15T08:32:38.905067Z",
+ "field_states": {}
+}

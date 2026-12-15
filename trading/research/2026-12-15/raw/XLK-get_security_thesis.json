@@ -1,0 +1,223 @@
+{
+ "symbol": "XLK",
+ "revision": "rv_f567ba2fc43f7215",
+ "generated_at": "2026-12-10T08:39:11.407683Z",
+ "superseded": false,
+ "content": {
+  "risks": [
+   {
+    "text": "The S&P 500 information technology sector fell more than 6% in a single session twice in November, dropping 7.3% on Nov. 5 and 7.1% on Nov. 20.",
+    "claim_id": "r1",
+    "article_ids": [
+     "art_2rl8"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_a00eff59a2aa433e",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Nvidia, a top XLK holding, has experienced significant volatility, including a 14% drop on Friday and a 9% decline on Thursday, contributing to its worst stretch of weekly performance since 2008.",
+    "claim_id": "r2",
+    "article_ids": [
+     "art_2dTa",
+     "art_2dvb",
+     "art_1Sj2"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_1b800422a1574c7c",
+      "item": 1
+     },
+     {
+      "digest": "dg_593eaf2fe2174d7a",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Morgan Stanley reported the biggest defensive rotation in U.S. equities in 25 years, with the Nasdaq-100 down 13% since October 1, while defensive sectors like Consumer Staples, Healthcare, and Utilities gained 13%.",
+    "claim_id": "r3",
+    "article_ids": [
+     "art_27Hw"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_2ee5c892890944ba",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Markets now price a 94% probability of a Federal Reserve rate hike in December, while core PCE inflation rose 3.3% year-over-year in October, adding macro pressure to the tech selloff.",
+    "claim_id": "r4",
+    "article_ids": [
+     "art_2m2m"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_4b96c2101c2642ae",
+      "item": 4
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "S&P Global placed Nvidia's AA credit rating on CreditWatch Negative, citing governance issues and reliance on CEO Jensen Huang, which adds uncertainty to a key XLK holding.",
+    "claim_id": "r5",
+    "article_ids": [
+     "art_2m2m"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_4b96c2101c2642ae",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The S&P 500 Technology sector has erased an entire year of gains, returning to its starting level from the beginning of the year, and has lost a quarter of its value from its peak on October 6.",
+    "claim_id": "r6",
+    "article_ids": [
+     "art_2gsF"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_7824c23cff6543a1",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "drivers": [
+   {
+    "text": "XLK offers ultra-low-cost technology exposure with an expense ratio of 0.08%, providing broad access to the sector.",
+    "claim_id": "d1",
+    "article_ids": [
+     "art_1ZJj"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_14ae4e1aebeb45d2",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "XLK's forward-looking price-to-earnings ratio of just above 20 suggests the recent volatility represents a reset to more reasonable valuation levels rather than a structural decline in the AI industry.",
+    "claim_id": "d2",
+    "article_ids": [
+     "art_22QU",
+     "art_22FO"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_1916e6c1d7e24712",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Broad gains in semiconductor stocks, including AMD and Micron, lifted the tech sector and XLK during the Black Friday session.",
+    "claim_id": "d3",
+    "article_ids": [
+     "art_2l66"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_4b96c2101c2642ae",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Truist Wealth chief investment officer Keith Lerner noted that at the current valuation, the market is already pricing in a lot of bad news and suggested that a slowdown in data-center building could ease the cash drain on the biggest AI spenders, potentially elongating the cycle.",
+    "claim_id": "d4",
+    "article_ids": [
+     "art_1Ua1"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_ab9a04fb31e442e6",
+      "item": 5
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Historical data shows that after six similar 6% drops near record highs since 1989, tech stocks typically hit new records within two to seven months, except for the April 2000 dot-com crash.",
+    "claim_id": "d5",
+    "article_ids": [
+     "art_2rl8"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_a00eff59a2aa433e",
+      "item": 4
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The Technology Select Sector SPDR ETF was up 84% one year after the 2020 drops and 39% one year after the 2025 drops.",
+    "claim_id": "d6",
+    "article_ids": [
+     "art_2rl8"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_a00eff59a2aa433e",
+      "item": 5
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "catalysts": [
+   {
+    "date": null,
+    "text": "The Federal Reserve's December rate decision, which markets currently price with a 94% probability of a hike.",
+    "timing_stated": "December",
+    "timing_status": "undated"
+   },
+   {
+    "date": null,
+    "text": "NVIDIA's upcoming earnings call, which will be the first held without CEO Jensen Huang.",
+    "timing_stated": "upcoming",
+    "timing_status": "undated"
+   },
+   {
+    "date": "2026-11-10",
+    "text": "October CPI data scheduled for release on Tuesday, November 10.",
+    "timing_stated": "Tuesday, November 10",
+    "timing_status": "past"
+   },
+   {
+    "date": "2026-11-17",
+    "text": "NVIDIA fiscal third-quarter earnings report scheduled for November 17.",
+    "timing_stated": "November 17",
+    "timing_status": "past"
+   }
+  ],
+  "narrative": "XLK has experienced a sharp de-rating in late 2026, with the S&P 500 information technology sector falling more than 6% in single sessions on November 5 and November 20. The November 5 decline followed midterm election results where Democrats won both houses and candidates pledging to rein in AI data center construction won, while the November 20 drop followed Nvidia co-founder Jensen Huang's resignation as CEO on November 12 and reports of regulatory probes into the company's accounting and financial disclosures. Historical data indicates that after similar 6% drops near record highs since 1989, tech stocks typically hit new records within two to seven months, except for the April 2000 dot-com crash.",
+  "open_questions": [
+   "Whether tech stocks hit new records within two to seven months following the November 6% drops, consistent with historical patterns since 1989.",
+   "The outcome of the regulatory probes into Nvidia's accounting and financial disclosures.",
+   "The Federal Reserve's decision on a potential December interest rate hike.",
+   "The impact of Nvidia's halted chip exports to Southeast Asia on the broader semiconductor sector."
+  ],
+  "instruments": []
+ },
+ "field_states": {},
+ "evidence_cutoff_at": "2026-12-10T08:38:55.034098Z"
+}

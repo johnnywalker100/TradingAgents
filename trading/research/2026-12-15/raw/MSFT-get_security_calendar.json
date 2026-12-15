@@ -1,0 +1,29 @@
+{
+ "earnings": {
+  "field_states": {},
+  "earnings_date": "2027-01-27",
+  "currency": "USD",
+  "eps_estimate": 4.8528,
+  "revenue_estimate": 96690198770
+ },
+ "earnings_status": {
+  "dataset": "earnings",
+  "complete": true,
+  "complete_reason": null,
+  "field_states": {}
+ },
+ "dividends": [
+  {
+   "field_states": {},
+   "ex_date": "2027-02-18",
+   "amount": null
+  }
+ ],
+ "dividends_status": {
+  "dataset": "dividends",
+  "complete": true,
+  "complete_reason": null,
+  "field_states": {}
+ },
+ "field_states": {}
+}

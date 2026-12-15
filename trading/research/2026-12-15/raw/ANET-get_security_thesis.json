@@ -1,0 +1,298 @@
+{
+ "point_in_time": {
+  "known_at": null,
+  "basis": {
+   "content": "current"
+  },
+  "since": null,
+  "recorded_since": null,
+  "complete": null,
+  "evidence": null,
+  "historical_vintages": null,
+  "segments": null,
+  "uncertain": null
+ },
+ "revision": "rv_09b68751eadcbec9",
+ "authorship": "tauric_ai",
+ "content": {
+  "risks": [
+   {
+    "text": "Two customers accounted for 26% and 16% of Arista Networks' 2025 revenue, respectively, creating significant concentration risk, though management expects at least one more customer to represent 10% of 2026 sales.",
+    "claim_id": "r1",
+    "article_ids": [
+     "art_2zK6",
+     "art_2rw6"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_590a9a7604c342cb",
+      "item": 4
+     },
+     {
+      "digest": "dg_9206c40c037f4853",
+      "item": 5
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Arista Networks relies heavily on Broadcom Inc. for silicon components, a dependency noted in comparative analyses of the company's risk profile.",
+    "claim_id": "r2",
+    "article_ids": [
+     "art_2cjp"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_79bb8a4ddd5e4173",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Arista Networks shares declined 11.57% on Friday, November 20, contributing to the Nasdaq 100's 5.61% drop and a 10.43% weekly loss, which marked the index's worst performance since March 2020, amid a broader AI infrastructure selloff.",
+    "claim_id": "r3",
+    "article_ids": [
+     "art_2dYX"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_045f397586ae481d",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Rising 10-year Treasury yields above 5.1% are increasing financing costs for data center buildouts, a macro headwind cited in market commentary regarding the AI trade reset.",
+    "claim_id": "r4",
+    "article_ids": [
+     "art_2dE9"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_045f397586ae481d",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "CEO Jayshree Ullal sold 460,374 shares on October 6th at an average price of $212.09, totaling $97,640,721.66, under a pre-arranged Rule 10b5-1 trading plan.",
+    "claim_id": "r5",
+    "article_ids": [
+     "art_21SS"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_c59b073693b94196",
+      "item": 5
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "drivers": [
+   {
+    "text": "Arista Networks reported Q3 2026 revenue of $3.66 billion, up 58.45% year over year, which the company described as its highest revenue growth rate since its IPO, with record profits of $1.6 billion and a 42.7% net profit margin.",
+    "claim_id": "d1",
+    "article_ids": [
+     "art_2BGv",
+     "art_2B3A",
+     "art_2B0n",
+     "art_22wU"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_0b8ae679c8244ad5",
+      "item": 0
+     },
+     {
+      "digest": "dg_c59b073693b94196",
+      "item": 0
+     },
+     {
+      "digest": "dg_c59b073693b94196",
+      "item": 2
+     },
+     {
+      "digest": "dg_590a9a7604c342cb",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Management raised full-year 2026 revenue guidance to $13.3 billion, representing 48% growth, and set an initial 2027 revenue target of approximately $18.5 billion, while guiding for fourth-quarter revenue between $3.90 billion and $4.00 billion; management also expects AI revenue to double in 2027 to reach $7 billion.",
+    "claim_id": "d2",
+    "article_ids": [
+     "art_2B3A",
+     "art_2B0n",
+     "art_2BGv",
+     "art_2zK6"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_0b8ae679c8244ad5",
+      "item": 1
+     },
+     {
+      "digest": "dg_590a9a7604c342cb",
+      "item": 1
+     },
+     {
+      "digest": "dg_292f12d10ad140a5",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Arista Networks announced a strategic shift to the front-end network for distributed AI inference at SC26, launching new Etherlink R4 routing platforms and a pluggable optical line system, claiming its new silicon delivers up to 60% lower power consumption than competing 7-nanometer and 16-nanometer platforms.",
+    "claim_id": "d3",
+    "article_ids": [
+     "art_28tD"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_fa25f499f2ce4729",
+      "item": 0
+     },
+     {
+      "digest": "dg_fa25f499f2ce4729",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Dell'Oro Group reported that Arista Networks gained two percentage points of market share to rank third in Ethernet AI back-end switch sales for the third quarter of 2026, as Ethernet switch sales in AI back-end networks more than doubled during the quarter.",
+    "claim_id": "d4",
+    "article_ids": [
+     "art_2BH2",
+     "art_2iS4"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_0b8ae679c8244ad5",
+      "item": 2
+     },
+     {
+      "digest": "dg_e0fb2123c1af47c5",
+      "item": 0
+     },
+     {
+      "digest": "dg_e0fb2123c1af47c5",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Arista Networks ended the quarter with approximately $14.4 billion in cash and marketable securities and no debt, with interest income rising 37.6% year over year to $137.3 million, and its operating margin reached approximately 45% in the last quarter, up from approximately 42% a year earlier.",
+    "claim_id": "d5",
+    "article_ids": [
+     "art_2B3A",
+     "art_2B0n",
+     "art_2zK6",
+     "art_2qlT"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_0b8ae679c8244ad5",
+      "item": 4
+     },
+     {
+      "digest": "dg_590a9a7604c342cb",
+      "item": 2
+     },
+     {
+      "digest": "dg_1397059f65ca4a76",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "CEO Jayshree Ullal stated on the Nov. 3 earnings call that Arista Networks has surpassed 100 Etherlink customers in 2026 and expects its networks to be deployed across more than 10 gigawatts of AI data center capacity by the end of 2027.",
+    "claim_id": "d6",
+    "article_ids": [
+     "art_2B3A",
+     "art_2B0n",
+     "art_2rw6"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_0b8ae679c8244ad5",
+      "item": 4
+     },
+     {
+      "digest": "dg_9206c40c037f4853",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "catalysts": [
+   {
+    "date": null,
+    "text": "Arista Networks' fourth-quarter revenue results against the $3.90 billion to $4.00 billion guidance range.",
+    "timing_stated": "fourth-quarter",
+    "timing_status": "undated"
+   },
+   {
+    "date": "2026-11-17",
+    "text": "Nvidia's earnings report scheduled for Tuesday, Nov. 17, under interim CEO Colette Kress.",
+    "timing_stated": "Tuesday, Nov. 17",
+    "timing_status": "past"
+   },
+   {
+    "date": null,
+    "text": "Arista Networks' progress toward its target of deploying networks across more than 10 gigawatts of AI data center capacity by the end of 2027.",
+    "timing_stated": "by the end of 2027",
+    "timing_status": "undated"
+   },
+   {
+    "date": null,
+    "text": "Arista Networks' 2027 AI revenue performance against the $7 billion target.",
+    "timing_stated": "2027",
+    "timing_status": "undated"
+   }
+  ],
+  "narrative": "Arista Networks is executing a rapid expansion into AI data-center networking, reporting record 58.45% year-over-year revenue growth in Q3 2026 and raising full-year 2026 guidance to $13.3 billion while setting an initial 2027 revenue target of approximately $18.5 billion. The company has launched new Etherlink R4 platforms targeting distributed AI inference and claims its silicon delivers up to 60% lower power consumption than competing platforms. While management projects AI revenue to double to $7 billion in 2027 and expects networks deployed across more than 10 gigawatts of AI data center capacity by the end of 2027, the stock has experienced significant volatility, including an 11.57% weekly decline in late November amid a broader AI infrastructure selloff. The business model relies heavily on a small number of large customers and Broadcom for silicon, creating concentration risks that analysts frequently cite alongside the company's high profitability and strong cash position.",
+  "open_questions": [
+   "How will Arista Networks' customer concentration evolve as management expects at least one more customer to represent 10% of 2026 sales?",
+   "What is the impact of the Federal Reserve's Dec. 9 rate hike on Arista Networks' interest income from its $14.4 billion cash position?",
+   "How will the 118 basis point widening in data-center project bond yields over the past three months affect Arista Networks' data center buildout financing costs?"
+  ],
+  "instruments": []
+ },
+ "superseded": false,
+ "evidence": {
+  "digests": [
+   "dg_c59b073693b94196",
+   "dg_a12872df6be24787",
+   "dg_d11acf54bbba4b24",
+   "dg_fa25f499f2ce4729",
+   "dg_84288557165b4232",
+   "dg_79bb8a4ddd5e4173",
+   "dg_045f397586ae481d",
+   "dg_55a6b08ca2124cc9",
+   "dg_bb440b28982c460d",
+   "dg_e0fb2123c1af47c5",
+   "dg_833a9bd34c274bd8",
+   "dg_827adb8d78a44bd8",
+   "dg_1397059f65ca4a76",
+   "dg_9206c40c037f4853",
+   "dg_49b70594a5f14a79",
+   "dg_5736c603db754178",
+   "dg_292f12d10ad140a5",
+   "dg_590a9a7604c342cb",
+   "dg_0b8ae679c8244ad5"
+  ],
+  "cutoff_at": "2026-12-14T08:21:20.840202Z"
+ },
+ "generated_at": "2026-12-14T08:21:44.862345Z",
+ "field_states": {}
+}

@@ -1,0 +1,48 @@
+{
+ "price_basis": "split_dividend_adjusted",
+ "through": "2026-12-14",
+ "last_value": {
+  "value": 428.19,
+  "date": "2026-12-14"
+ },
+ "window": {
+  "bars": 500,
+  "missing": [],
+  "settled_through": "2026-12-11"
+ },
+ "volume_available": true,
+ "rsi": 29.1246,
+ "macd": -19.7834,
+ "macd_signal": -15.4302,
+ "macd_histogram": -4.3533,
+ "stochastic_k": 10.0701,
+ "stochastic_d": 15.733,
+ "cci": -139.3837,
+ "roc": -2.6642,
+ "sma_50": 508.5776,
+ "sma_200": 447.3138,
+ "ema_10": 456.0041,
+ "ema_50": 491.2882,
+ "bb_upper": 526.3631,
+ "bb_middle": 477.1573,
+ "bb_lower": 427.9514,
+ "atr": 15.8663,
+ "atr_5": 15.7734,
+ "z_score_75": -3.024,
+ "pvo": -1.2542,
+ "mfi": 17.1483,
+ "adx": 36.5279,
+ "vwma": 477.7226,
+ "ichimoku": {
+  "conversion_line": 453.085,
+  "base_line": 487.5865,
+  "span_a": 531.0292,
+  "span_b": 520.7191,
+  "cloud_top": 531.0292,
+  "cloud_bottom": 520.7191
+ },
+ "sma50_vs_sma200": "above",
+ "price_vs_sma50": "below",
+ "price_vs_sma200": "below",
+ "field_states": {}
+}

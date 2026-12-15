@@ -1,0 +1,212 @@
+{
+ "symbol": "IWM",
+ "revision": "rv_a48ba07a463e147f",
+ "generated_at": "2026-12-15T08:28:36.423497Z",
+ "superseded": false,
+ "content": {
+  "risks": [
+   {
+    "text": "Tudor Investment holds put options on the iShares Russell 2000 ETF covering $8.75 billion of shares, which is the firm's largest bearish position, though analysts suggest these are likely hedges.",
+    "claim_id": "r1",
+    "article_ids": [
+     "art_2ii0"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_77e6ba2dc97e4a64",
+      "item": 0
+     },
+     {
+      "digest": "dg_77e6ba2dc97e4a64",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Higher interest rates pose a risk to small companies, although State Street research suggests the risk is currently manageable as most analysts agree with the Federal Reserve's expectation that interest rates will fall slightly over the next couple of years.",
+    "claim_id": "r2",
+    "article_ids": [
+     "art_2cd7"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_f7611526c98e4dec",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The Federal Reserve raised its benchmark rate by a quarter point to a 4.00% to 4.25% range on December 9 and signaled two more hikes coming in 2027, a move that increases interest expenses for small-cap companies that often carry floating-rate bank debt.",
+    "claim_id": "r3",
+    "article_ids": [
+     "art_2Dri"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_dcfe1dc2fcc84e1e",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The iShares Russell 2000 ETF slid 2.67% over the past month, illustrating that plain index funds still fall with the market during periods of volatility.",
+    "claim_id": "r4",
+    "article_ids": [
+     "art_2n8n"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_a42a2890fad9431c",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Proposed new tariffs on China could raise levies to 40% if talks fail, which could impact broader market sentiment and small-cap performance.",
+    "claim_id": "r5",
+    "article_ids": [
+     "art_2m2m"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_fd6fd09802dc487a",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The VIX closed at about 26 on December 10 after jumping 5.5 points in a single session, indicating elevated volatility that typically leads investors to cut small-cap holdings.",
+    "claim_id": "r6",
+    "article_ids": [
+     "art_2Dri"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_dcfe1dc2fcc84e1e",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "drivers": [
+   {
+    "text": "Market rotation is spreading leadership beyond the AI sector to include energy, value, and small-cap stocks, allowing other market segments to play catch up as the AI-driven trade winds down.",
+    "claim_id": "d1",
+    "article_ids": [
+     "art_1RMN"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_2def4a4bd9424232",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Vanguard research suggests that U.S. value stocks and small caps will outperform growth and large caps over the next 10 and 30 years in the base case scenario where AI gains are widely shared.",
+    "claim_id": "d2",
+    "article_ids": [
+     "art_1Z5d"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_32944668251b4a5a",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "AllianceBernstein analysts forecast that Russell 2000 earnings growth will outpace S&P 500 profits through the second half of 2026 and 2027, with small-cap earnings growth expected to see stronger increases later in the year.",
+    "claim_id": "d3",
+    "article_ids": [
+     "art_2cd7"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_f7611526c98e4dec",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Small-cap stocks are favored over large-cap technology stocks because their sector profile includes nearly half in industrials, consumer cyclicals, and financials, which analysts say transcends AI themes.",
+    "claim_id": "d4",
+    "article_ids": [
+     "art_2cd7"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_f7611526c98e4dec",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "JPMorgan Chase's small and mid-cap strategy has delivered alpha year-to-date, with analysts stating they see little reason to change their relative views on small and mid-caps versus large caps at this juncture.",
+    "claim_id": "d5",
+    "article_ids": [
+     "art_2cd7"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_f7611526c98e4dec",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Institutional investors including PNC Financial Services Group Inc. and Fifth Third Bancorp expanded their IWM holdings in the first quarter, with PNC raising holdings by 6.6% and Fifth Third growing holdings by 61.6%.",
+    "claim_id": "d6",
+    "article_ids": [
+     "art_1Q6T"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_ce7da9fd980d4e29",
+      "item": 1
+     },
+     {
+      "digest": "dg_ce7da9fd980d4e29",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2026-12-14",
+    "text": "The G20 Leaders' Summit in Miami runs December 14 to 15, with markets watching for news on a U.S.-China trade truce, AI chips, and critical minerals.",
+    "timing_stated": "December 14 to 15",
+    "timing_status": "past"
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Oracle is scheduled to report earnings after the close on December 14, which will test the AI spending narrative.",
+    "timing_stated": "after the close on December 14",
+    "timing_status": "past"
+   }
+  ],
+  "narrative": "IWM, the iShares Russell 2000 ETF, is trading near $265 after a 4% decline over the past week, with premarket gains on December 14 ahead of the G20 Leaders' Summit and Oracle earnings. The fund's near-term trajectory is heavily influenced by the Federal Reserve's December 9 decision to raise rates to a 4.00% to 4.25% range and signal two more hikes in 2027, a move that increases interest expenses for small-cap companies. Elevated volatility, with the VIX closing at about 26 on December 10, continues to pressure small-cap holdings, while market attention shifts to the G20 Summit for potential U.S.-China trade developments and Oracle's earnings to test the AI spending narrative.",
+  "open_questions": [
+   "Whether Tudor Investment's $8.75 billion put position on IWM represents a hedge or an outright bearish bet.",
+   "How the Federal Reserve's signaled two more rate hikes in 2027 will impact small-cap valuations and borrowing costs.",
+   "Whether the current market rotation away from AI and large-cap tech will persist or reverse in the coming quarters.",
+   "The impact of proposed new tariffs on China on broader market sentiment and small-cap earnings."
+  ],
+  "instruments": []
+ },
+ "field_states": {},
+ "evidence_cutoff_at": "2026-12-15T08:28:15.820011Z"
+}

@@ -1,0 +1,341 @@
+{
+ "point_in_time": {
+  "known_at": null,
+  "basis": {
+   "content": "current"
+  },
+  "since": null,
+  "recorded_since": null,
+  "complete": null,
+  "evidence": null,
+  "historical_vintages": null,
+  "segments": null,
+  "uncertain": null
+ },
+ "revision": "rv_70d617b9ec137a3a",
+ "authorship": "tauric_ai",
+ "content": {
+  "risks": [
+   {
+    "text": "A 24-hour global outage on November 12-13 disrupted Outlook, Teams, and Copilot across 74 countries, which Microsoft attributed to a latent software defect and which is estimated to cost the company nearly $500 million in lost revenue.",
+    "claim_id": "r1",
+    "article_ids": [
+     "art_22Ps",
+     "art_22Yq",
+     "art_25wi",
+     "art_2ou3"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_1abc3384d906401a",
+      "item": 0
+     },
+     {
+      "digest": "dg_7c0499e688b04c9b",
+      "item": 0
+     },
+     {
+      "digest": "dg_b8740cb5becf4a43",
+      "item": 0
+     },
+     {
+      "digest": "dg_be6b6c3910aa403f",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The European Commission designated Microsoft Azure as a 'gatekeeper' under the Digital Markets Act on December 8, subjecting the cloud service to stricter competition rules and a six-month compliance deadline.",
+    "claim_id": "r2",
+    "article_ids": [
+     "art_2wvS",
+     "art_2wIn",
+     "art_2xpe",
+     "art_2xSA"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_52d1c45e65424eb5",
+      "item": 1
+     },
+     {
+      "digest": "dg_b719dd9d2fee40b0",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "U.S. authorities are examining Microsoft and Amazon Web Services for potentially enabling Chinese access to advanced AI chips and models, a scrutiny that emerged alongside a $2.5 billion technology diversion scheme indictment.",
+    "claim_id": "r3",
+    "article_ids": [
+     "art_2yHJ"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_b719dd9d2fee40b0",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Microsoft's free cash flow dropped approximately 27% year over year to $18.6 billion in the fiscal first quarter due to rising capital expenditures, which are expected to exceed $50 billion in the December quarter.",
+    "claim_id": "r4",
+    "article_ids": [
+     "art_2oK1",
+     "art_2oc7",
+     "art_25xU"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_b8740cb5becf4a43",
+      "item": 6
+     },
+     {
+      "digest": "dg_7c0499e688b04c9b",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The Federal Reserve's Financial Stability Report identified Microsoft as one of seven companies carrying more than $1 trillion in data-center leases not yet started, contributing to a total of roughly $3 trillion in obligations beyond conventional debt counts.",
+    "claim_id": "r5",
+    "article_ids": [
+     "art_25Cr"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_7c0499e688b04c9b",
+      "item": 4
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Microsoft was barred from a key green-card sponsorship program while federal officials probe its practices, with 598 labor certification applications placed on hold following an October suspension from the Permanent Labor Certification program.",
+    "claim_id": "r6",
+    "article_ids": [
+     "art_2o2h",
+     "art_2ouv",
+     "art_2l55"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_b8740cb5becf4a43",
+      "item": 3
+     },
+     {
+      "digest": "dg_4114cc9858e045ab",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "drivers": [
+   {
+    "text": "Fiscal Q1 2027 revenue reached $92.3 billion, up 19% year-over-year, with Azure revenue growing 48% to $33.2 billion and commercial remaining performance obligations surging 73% to $677 billion.",
+    "claim_id": "d1",
+    "article_ids": [
+     "art_201D",
+     "art_2fLx",
+     "art_2mq8",
+     "art_2mR3"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_dc01dd28f1da4d22",
+      "item": 3
+     },
+     {
+      "digest": "dg_a143b06619f545ab",
+      "item": 3
+     },
+     {
+      "digest": "dg_22c4f85c974c4fea",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Microsoft committed $1 billion to Anthropic's private placement and maintains non-cancelable cloud computing agreements with the AI lab worth between $47.2 billion and $49.2 billion extending into 2033.",
+    "claim_id": "d2",
+    "article_ids": [
+     "art_2cb4",
+     "art_2bS1",
+     "art_2bzn",
+     "art_2bW7"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_eb7b6c7876f04a8a",
+      "item": 0
+     },
+     {
+      "digest": "dg_eb7b6c7876f04a8a",
+      "item": 1
+     },
+     {
+      "digest": "dg_056f11b360584cb2",
+      "item": 4
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Microsoft signed a multi-year agreement with Intel to secure Xeon processor supply and became the first company to publicly commit to using Intel's EMIB advanced packaging technology for its in-house Azure silicon.",
+    "claim_id": "d3",
+    "article_ids": [
+     "art_2bVS",
+     "art_2bYx",
+     "art_2fO3",
+     "art_2fim"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_eb7b6c7876f04a8a",
+      "item": 2
+     },
+     {
+      "digest": "dg_a143b06619f545ab",
+      "item": 1
+     },
+     {
+      "digest": "dg_056f11b360584cb2",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The Trump administration is expected to designate Microsoft as an AI 'national champion,' a move intended to provide expedited export license approvals and federal financing to help the company compete with Chinese rivals.",
+    "claim_id": "d4",
+    "article_ids": [
+     "art_25fY",
+     "art_26gZ",
+     "art_25zw",
+     "art_25xk"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_f29f2ad3dcc24dab",
+      "item": 2
+     },
+     {
+      "digest": "dg_7c0499e688b04c9b",
+      "item": 2
+     },
+     {
+      "digest": "dg_2b663e257b244925",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Microsoft announced a $17.5 billion investment in India between 2026 and 2029, covering cloud infrastructure, AI, and workforce training, as part of its global cloud infrastructure strategy.",
+    "claim_id": "d5",
+    "article_ids": [
+     "art_2vlJ"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_d1542186558e4ccd",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Snowflake announced an expanded multi-year collaboration with Microsoft, making a multi-billion dollar infrastructure commitment to Microsoft Azure over approximately five years, increasing its previous $1 billion commitment.",
+    "claim_id": "d6",
+    "article_ids": [
+     "art_2qzn",
+     "art_2sK9"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_b27c1a235632435a",
+      "item": 2
+     },
+     {
+      "digest": "dg_18e0d163942641ed",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2026-12-09",
+    "text": "The December 9 opt-in deadline for Microsoft's voluntary exit offer covering approximately 60,000 employees.",
+    "timing_stated": "December 9",
+    "timing_status": "past"
+   },
+   {
+    "date": "2026-12-09",
+    "text": "The Federal Reserve's final two-day meeting of the year, where a benchmark interest rate hike is expected.",
+    "timing_stated": "Wednesday",
+    "timing_status": "past"
+   },
+   {
+    "date": "2027-01-12",
+    "text": "The EU Data Act ban on switching-related egress fees arriving in Europe.",
+    "timing_stated": "January 12, 2027",
+    "timing_status": "upcoming"
+   },
+   {
+    "date": "2027-06-08",
+    "text": "Microsoft's compliance deadline for the EU Digital Markets Act 'gatekeeper' obligations.",
+    "timing_stated": "June 8, 2027",
+    "timing_status": "upcoming"
+   }
+  ],
+  "narrative": "Microsoft is navigating a period of intense volatility driven by a severe global service outage, aggressive AI infrastructure spending, and escalating regulatory scrutiny. The company's fiscal Q1 2027 results showed strong Azure growth and a massive surge in commercial backlog, but these gains are being offset by a 24-hour outage that triggered a 'Code Red' internal overhaul and an estimated $500 million in lost revenue. Simultaneously, Microsoft is deepening its ties to the AI ecosystem through a $1 billion investment in Anthropic and a long-term Intel partnership, while facing new regulatory headwinds including an EU 'gatekeeper' designation and U.S. scrutiny over AI chip access. Recent market action saw shares hit their lowest close since July following a hawkish Federal Reserve decision and continued fallout from the Azure outage. New evidence highlights a critical security vulnerability in Microsoft's IIS software exploited by AI-assisted hackers to breach over 80 U.S. government agencies, alongside a confirmed wind-down of a large cloud contract with Oracle.",
+  "open_questions": [
+   "How will the 'Code Red' internal overhaul and the one-hour incident resolution target impact future service reliability and customer trust?",
+   "What will be the specific financial impact of the EU 'gatekeeper' designation on Microsoft's European cloud revenue and operational costs?",
+   "Will the U.S. authorities' scrutiny of AI chip access result in new export restrictions or legal penalties for Microsoft?",
+   "How will the shift from per-seat subscriptions to consumption-based billing for Copilot affect Microsoft's long-term revenue growth and margins?"
+  ],
+  "instruments": []
+ },
+ "superseded": false,
+ "evidence": {
+  "digests": [
+   "dg_6745816aca684d19",
+   "dg_dc01dd28f1da4d22",
+   "dg_1abc3384d906401a",
+   "dg_9242a62724ed4b33",
+   "dg_f29f2ad3dcc24dab",
+   "dg_7c0499e688b04c9b",
+   "dg_2b663e257b244925",
+   "dg_9a44dabdc11c4cd8",
+   "dg_eb7b6c7876f04a8a",
+   "dg_96e906290c594b54",
+   "dg_a143b06619f545ab",
+   "dg_056f11b360584cb2",
+   "dg_9f7f5b34b334489b",
+   "dg_4114cc9858e045ab",
+   "dg_22c4f85c974c4fea",
+   "dg_b8740cb5becf4a43",
+   "dg_b27c1a235632435a",
+   "dg_be6b6c3910aa403f",
+   "dg_18e0d163942641ed",
+   "dg_d1542186558e4ccd",
+   "dg_52d1c45e65424eb5",
+   "dg_b719dd9d2fee40b0",
+   "dg_c04062f406cd40d2",
+   "dg_e9b687e350fb4cdb",
+   "dg_5674d2e918a44306"
+  ],
+  "cutoff_at": "2026-12-15T08:30:42.846273Z"
+ },
+ "generated_at": "2026-12-15T08:31:07.436038Z",
+ "field_states": {}
+}

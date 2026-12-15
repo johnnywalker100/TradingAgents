@@ -1,0 +1,288 @@
+{
+ "point_in_time": {
+  "known_at": null,
+  "basis": {
+   "content": "current"
+  },
+  "since": null,
+  "recorded_since": null,
+  "complete": null,
+  "evidence": null,
+  "historical_vintages": null,
+  "segments": null,
+  "uncertain": null
+ },
+ "revision": "rv_b3948e471689cef6",
+ "authorship": "tauric_ai",
+ "content": {
+  "risks": [
+   {
+    "text": "Nvidia faces multiple investigations by the SEC, Justice Department, Commerce Department, and California Attorney General regarding potential export control violations, accounting issues, and whether the company misled investors about CEO Jensen Huang's relationship with a suspected Chinese spy.",
+    "claim_id": "r1",
+    "article_ids": [
+     "art_2b3X",
+     "art_29II",
+     "art_2cUl",
+     "art_2cML"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_37c7d34037d54989",
+      "item": 4
+     },
+     {
+      "digest": "dg_da2c93070cfd4c28",
+      "item": 1
+     },
+     {
+      "digest": "dg_f4941ddbb7c9408f",
+      "item": 1
+     },
+     {
+      "digest": "dg_13aec047ff5b496f",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The company disclosed 'material weaknesses' in its internal controls over financial reporting and stated that fines and penalties related to an investigation into Taiwan shipments of controlled products are 'reasonably possible and could be material.'",
+    "claim_id": "r2",
+    "article_ids": [
+     "art_2z5N",
+     "art_2z17",
+     "art_2yON",
+     "art_2zgT"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_13aec047ff5b496f",
+      "item": 0
+     },
+     {
+      "digest": "dg_5192764249bf4a83",
+      "item": 4
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Nvidia has stopped shipping H200 chips to China and suspended shipments of four other AI chips to Chinese customers, with current guidance excluding any such products, raising doubts about the future of the special licensing agreement between Washington and Beijing.",
+    "claim_id": "r3",
+    "article_ids": [
+     "art_2b3X",
+     "art_29PT",
+     "art_2EiW"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_37c7d34037d54989",
+      "item": 2
+     },
+     {
+      "digest": "dg_c5493efae6a64d75",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "S&P Global Ratings placed Nvidia on 'CreditWatch with negative implications,' warning that deficiencies in its management and governance framework could lead to a downgrade from its current AA rating to AA-minus within 90 days.",
+    "claim_id": "r4",
+    "article_ids": [
+     "art_2kaP"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_f6aa93302e824fbc",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Investor Rob Jennis filed a lawsuit in Delaware Chancery Court alleging that Nvidia's board breached its fiduciary duties by reinstating CEO Jensen Huang 11 days after his resignation, before an outside investigation into his dealings was completed.",
+    "claim_id": "r5",
+    "article_ids": [
+     "art_2vS3",
+     "art_2w7t"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_bc6c2923f7374e8d",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The U.S. Department of Justice unsealed a superseding indictment charging Shuwei 'Sam' Shao with conspiring to divert approximately $2.5 billion worth of servers containing Nvidia B200 and H200 GPUs to China for military applications, working with Singapore-based Megaspeed.",
+    "claim_id": "r6",
+    "article_ids": [
+     "art_2x28",
+     "art_2xdf",
+     "art_2xmx",
+     "art_2xP0"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_5879549569754051",
+      "item": 0
+     },
+     {
+      "digest": "dg_5879549569754051",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "drivers": [
+   {
+    "text": "Nvidia reported record third-quarter revenue of $115.8 billion, a 103% year-on-year increase, with data center segment revenue more than doubling to $107.6 billion, and projected fourth-quarter revenue between $127.4 billion and $132.6 billion.",
+    "claim_id": "d1",
+    "article_ids": [
+     "art_28X2",
+     "art_28Br",
+     "art_28Gl",
+     "art_28Gt"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_94342345527941d7",
+      "item": 0
+     },
+     {
+      "digest": "dg_94342345527941d7",
+      "item": 1
+     },
+     {
+      "digest": "dg_37c7d34037d54989",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The company raised its fiscal 2028 growth outlook to about 75 percent, citing demand that continues to exceed supply, and expects gross margin to recover to 72-73% in fiscal 2028.",
+    "claim_id": "d2",
+    "article_ids": [
+     "art_2b3X"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_37c7d34037d54989",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Nvidia announced expanded supply chain commitments with partners including Amkor Technology, Foxconn, Kinsus, Samsung Electro-Mechanics, SPIL, and TSMC to support long-term growth in AI infrastructure, including a 3.5x expansion of Kinsus's substrate capacity.",
+    "claim_id": "d3",
+    "article_ids": [
+     "art_299S"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_94342345527941d7",
+      "item": 6
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Nvidia announced a 'massive' build-out of AI infrastructure in Israel, committing more than 200,000 Blackwell and Rubin GPUs to AI factories that will come online in phases through 2030.",
+    "claim_id": "d4",
+    "article_ids": [
+     "art_2mYK"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_9ebefc7564a648c2",
+      "item": 4
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Nvidia announced Kyber Galaxy, a computing system for AI data centers in space, scheduled to launch next year on SpaceX's solar-powered Starmind satellites.",
+    "claim_id": "d5",
+    "article_ids": [
+     "art_2sJw"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_8039bb3131114166",
+      "item": 7
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Nvidia is participating in a $26 billion private placement deal alongside Google and Advanced Micro Devices to support Anthropic.",
+    "claim_id": "d6",
+    "article_ids": [
+     "art_2bKt"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_da2c93070cfd4c28",
+      "item": 5
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2026-12-17",
+    "text": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate Banking Committee to face questions regarding his agency's role in allowing China access to Nvidia's advanced AI chips.",
+    "timing_stated": "Thursday, Dec 17",
+    "timing_status": "upcoming"
+   },
+   {
+    "date": null,
+    "text": "Jensen Huang is scheduled to appear before the House Intelligence Committee in a closed-door, classified hearing regarding national security concerns and his relationship with Alice Huang.",
+    "timing_stated": "this month",
+    "timing_status": "undated"
+   }
+  ],
+  "narrative": "Nvidia's equity story is dominated by a severe governance and regulatory crisis that has overshadowed its record-setting financial performance. Following the resignation and subsequent reinstatement of CEO Jensen Huang amid allegations of a relationship with a suspected Chinese spy, the company faces intense congressional scrutiny, multiple federal and state investigations, and a shareholder lawsuit. While the business continues to report explosive growth in data center revenue and has implemented new compliance measures, the stock has lost nearly half its value from its October peak due to fears over export control violations, material weaknesses in internal controls, and potential financial penalties.",
+  "open_questions": [
+   "What will be the outcome of the ongoing investigations by the SEC, Justice Department, and Commerce Department into Megaspeed and Nvidia's export control compliance?",
+   "What is the potential financial impact of fines and penalties related to the probe into shipments to a customer in Taiwan?",
+   "How will the implementation of Nvidia's new chip rental model for overseas cloud providers affect its revenue and compliance posture?"
+  ],
+  "instruments": []
+ },
+ "superseded": false,
+ "evidence": {
+  "digests": [
+   "dg_f1397d309bfd44db",
+   "dg_a1ab6c5d43c24a53",
+   "dg_94342345527941d7",
+   "dg_37c7d34037d54989",
+   "dg_da2c93070cfd4c28",
+   "dg_f4941ddbb7c9408f",
+   "dg_93cc398eb8834134",
+   "dg_1279ddc8bf694ec6",
+   "dg_f6aa93302e824fbc",
+   "dg_4bd4ee0f01c448f5",
+   "dg_9ebefc7564a648c2",
+   "dg_88a44c34735e49d1",
+   "dg_203df747de124605",
+   "dg_dcd7940fb2b5480d",
+   "dg_8039bb3131114166",
+   "dg_bc6c2923f7374e8d",
+   "dg_5879549569754051",
+   "dg_13aec047ff5b496f",
+   "dg_5192764249bf4a83",
+   "dg_e9da0069630e4a42",
+   "dg_c5493efae6a64d75"
+  ],
+  "cutoff_at": "2026-12-15T08:31:41.993363Z"
+ },
+ "generated_at": "2026-12-15T08:32:09.122445Z",
+ "field_states": {}
+}

@@ -1,0 +1,342 @@
+{
+ "point_in_time": {
+  "known_at": null,
+  "basis": {
+   "content": "current"
+  },
+  "since": null,
+  "recorded_since": null,
+  "complete": null,
+  "evidence": null,
+  "historical_vintages": null,
+  "segments": null,
+  "uncertain": null
+ },
+ "revision": "rv_fdb53fa5d2b6fb4f",
+ "authorship": "tauric_ai",
+ "content": {
+  "risks": [
+   {
+    "text": "Apple's gross margin is expected to decline to 45% to 46% in the current quarter from 47.9% a year earlier due to an 'unprecedented' memory chip shortage, which has also led to a $100 price increase for the iPhone 18 Pro Series.",
+    "claim_id": "r1",
+    "article_ids": [
+     "art_2cwA",
+     "art_2yoI",
+     "art_2BZ2"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_7ae8736e0b8f48ca",
+      "item": 1
+     },
+     {
+      "digest": "dg_c8f17a7a07134123",
+      "item": 1
+     },
+     {
+      "digest": "dg_bb03650fd1fb450f",
+      "item": 5
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Apple is involved in a legal dispute with OpenAI, having filed an amended lawsuit alleging the theft of at least 481 trade secrets, while OpenAI has filed 12 counterclaims accusing Apple of unfair employment practices and supplier interference.",
+    "claim_id": "r2",
+    "article_ids": [
+     "art_2nhJ",
+     "art_2npL",
+     "art_2oDm",
+     "art_2nBE"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_2f3ef758d5d64c33",
+      "item": 0
+     },
+     {
+      "digest": "dg_18725b1c6f4b4970",
+      "item": 0
+     },
+     {
+      "digest": "dg_825400b1546644b4",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The Supreme Court has scheduled oral arguments for January 11, 2027, to address the legal standard for holding Apple in contempt regarding App Store payment rules, following a friend-of-the-court brief from 32 states and the District of Columbia.",
+    "claim_id": "r3",
+    "article_ids": [
+     "art_2jPY"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_1078179edef648a8",
+      "item": 1
+     },
+     {
+      "digest": "dg_1078179edef648a8",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Apple's stock trades at approximately 40 times earnings, well above its five-year median of about 31, with Bank of America strategists identifying it as a 'Cloud 9 haven' and a prime candidate for shorting if recession risks materialize.",
+    "claim_id": "r4",
+    "article_ids": [
+     "art_24Nf",
+     "art_2B4q",
+     "art_2B59"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_963a303b42fa4c2a",
+      "item": 5
+     },
+     {
+      "digest": "dg_bb03650fd1fb450f",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Apple's smart glasses are delayed to the end of 2027 with fewer styles and a weaker voice assistant, following the launch of Gemini smart glasses by Google and Samsung that match Meta's Ray-Ban lineup feature-for-feature.",
+    "claim_id": "r5",
+    "article_ids": [
+     "art_2BTq",
+     "art_24Pr",
+     "art_24TP"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_bb03650fd1fb450f",
+      "item": 4
+     },
+     {
+      "digest": "dg_963a303b42fa4c2a",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Apple's smartwatch shipments declined 10% year-over-year in Q3 2026 due to the absence of a new Apple Watch SE, although the company maintained starting prices for its latest models.",
+    "claim_id": "r6",
+    "article_ids": [
+     "art_2qL7",
+     "art_2D0z"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_62b231b835c847a1",
+      "item": 6
+     },
+     {
+      "digest": "dg_864df254d07b4139",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "drivers": [
+   {
+    "text": "Apple is the world's most valuable company with a market capitalization of approximately $5.08 trillion, having outperformed other 'Magnificent Seven' stocks in 2026 by avoiding the AI infrastructure spending arms race.",
+    "claim_id": "d1",
+    "article_ids": [
+     "art_2dH5",
+     "art_2dE9",
+     "art_2iwr",
+     "art_2lwv"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_f5814ed6e23447f9",
+      "item": 1
+     },
+     {
+      "digest": "dg_0e9d8456ef624344",
+      "item": 0
+     },
+     {
+      "digest": "dg_ef3a305b562647b9",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Apple's fiscal 2026 fourth quarter revenue increased 12% year-over-year to $478.8 billion for the full year, driven by a 17% rise in iPhone sales and a record $31.6 billion in Services revenue.",
+    "claim_id": "d2",
+    "article_ids": [
+     "art_2rzV",
+     "art_2uMW",
+     "art_2ubm",
+     "art_2mAu"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_62b231b835c847a1",
+      "item": 3
+     },
+     {
+      "digest": "dg_f64f0d50d197451a",
+      "item": 5
+     },
+     {
+      "digest": "dg_2f3ef758d5d64c33",
+      "item": 6
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Apple's first foldable iPhone, the iPhone Duo, sold out on its launch day in October, with shipments backed up through January and all 269 U.S. storefront locations now fully stocked.",
+    "claim_id": "d3",
+    "article_ids": [
+     "art_2rzV",
+     "art_2Bhy"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_62b231b835c847a1",
+      "item": 5
+     },
+     {
+      "digest": "dg_bb03650fd1fb450f",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Apple generated $136 billion in free cash flow in fiscal 2026, an increase of nearly 38% from the previous year, and returned $28 billion to shareholders in the fiscal 2026 fourth quarter.",
+    "claim_id": "d4",
+    "article_ids": [
+     "art_2uMW",
+     "art_2ubm",
+     "art_2mAu"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_f64f0d50d197451a",
+      "item": 5
+     },
+     {
+      "digest": "dg_2f3ef758d5d64c33",
+      "item": 6
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Apple is developing an autonomous AI agent capable of writing code, browsing the web, and controlling applications, potentially by the end of next year, putting it in direct competition with Anthropic, OpenAI, and Meta.",
+    "claim_id": "d5",
+    "article_ids": [
+     "art_2d0G",
+     "art_2dtO",
+     "art_2dsO",
+     "art_2dlx"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_7ae8736e0b8f48ca",
+      "item": 0
+     },
+     {
+      "digest": "dg_f5814ed6e23447f9",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Apple is the first customer for TSMC's fifth fabrication plant in Arizona, which is slated to produce the company's first 1.4-nanometer chips, with the Phoenix complex producing more than 100 million advanced chips for Apple in 2026.",
+    "claim_id": "d6",
+    "article_ids": [
+     "art_2utK",
+     "art_2tXd",
+     "art_2AbY"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_f64f0d50d197451a",
+      "item": 0
+     },
+     {
+      "digest": "dg_b4dd95574a734003",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "catalysts": [
+   {
+    "date": null,
+    "text": "Apple's next earnings report is expected in late January for holiday-quarter sales, with the company guiding for 7% to 10% revenue growth and a gross margin of 45% to 46%.",
+    "timing_stated": "late January",
+    "timing_status": "undated"
+   },
+   {
+    "date": "2027-01-11",
+    "text": "The Supreme Court has scheduled oral arguments for January 11, 2027, to address the legal standard for holding Apple in contempt regarding App Store payment rules.",
+    "timing_stated": "January 11, 2027",
+    "timing_status": "upcoming"
+   },
+   {
+    "date": "2026-12-18",
+    "text": "Apple's answer to OpenAI's counterclaims is due December 18, 2026, in the trade secrets dispute.",
+    "timing_stated": "December 18, 2026",
+    "timing_status": "upcoming"
+   },
+   {
+    "date": "2027-07-19",
+    "text": "The jury trial for Apple Inc. v. Liu and counterclaims is scheduled to begin July 19, 2027.",
+    "timing_stated": "July 19, 2027",
+    "timing_status": "upcoming"
+   }
+  ],
+  "narrative": "Apple is the world's most valuable company at a market capitalization of approximately $5.08 trillion, having outperformed other 'Magnificent Seven' stocks in 2026 by avoiding the AI infrastructure spending arms race. The company is navigating a significant margin squeeze driven by an 'unprecedented' memory chip shortage, which has led to price increases on its latest hardware and a guided gross margin decline to 45%-46% for the current quarter. While strong iPhone demand and a record $5.18 trillion market value support the stock, it faces mounting legal challenges, including a trade secrets dispute with OpenAI and a Supreme Court appeal regarding App Store payment rules, alongside a crowded valuation that has drawn bearish commentary from prominent investors.",
+  "open_questions": [
+   "How will the 'unprecedented' memory chip shortage impact Apple's gross margins and product pricing in the coming quarters, and will the long-term supply agreement with Samsung mitigate these costs?",
+   "What will be the outcome of the Supreme Court appeal regarding the civil contempt ruling on App Store payment rules, and how will it affect Apple's commission structure on external purchases?",
+   "Will Apple's autonomous AI agent, potentially launching by the end of next year, successfully compete with established AI firms like Anthropic and OpenAI, and how will it integrate with the Siri AI ecosystem?",
+   "How will the delayed launch of Apple's smart glasses to the end of 2027 affect its competitive position against Google, Samsung, and Meta in the wearable AI market?"
+  ],
+  "instruments": []
+ },
+ "superseded": false,
+ "evidence": {
+  "digests": [
+   "dg_963a303b42fa4c2a",
+   "dg_1bb5631a32db4677",
+   "dg_9f2631dff0744321",
+   "dg_c9d7c655e0f34c90",
+   "dg_7ae8736e0b8f48ca",
+   "dg_f5814ed6e23447f9",
+   "dg_a953c1746aeb4474",
+   "dg_0e9d8456ef624344",
+   "dg_1078179edef648a8",
+   "dg_ef3a305b562647b9",
+   "dg_2f3ef758d5d64c33",
+   "dg_18725b1c6f4b4970",
+   "dg_825400b1546644b4",
+   "dg_62b231b835c847a1",
+   "dg_f64f0d50d197451a",
+   "dg_1c69044dd3174edf",
+   "dg_9275a041bb524695",
+   "dg_c8f17a7a07134123",
+   "dg_b4dd95574a734003",
+   "dg_bb03650fd1fb450f",
+   "dg_864df254d07b4139"
+  ],
+  "cutoff_at": "2026-12-15T08:20:25.149539Z"
+ },
+ "generated_at": "2026-12-15T08:20:55.066788Z",
+ "field_states": {}
+}

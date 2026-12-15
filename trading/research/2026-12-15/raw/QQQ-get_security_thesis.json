@@ -1,0 +1,226 @@
+{
+ "symbol": "QQQ",
+ "revision": "rv_d7da59b8dd3f0bb3",
+ "generated_at": "2026-12-15T08:33:20.878240Z",
+ "superseded": false,
+ "content": {
+  "risks": [
+   {
+    "text": "Short interest in the Invesco QQQ Trust has doubled in less than a year to reach 11% of outstanding shares, the highest level since 2023 and within three points of the 2022 bear market peak.",
+    "claim_id": "r1",
+    "article_ids": [
+     "art_2vcO",
+     "art_2dvF"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_b324712e12cf4b86",
+      "item": 0
+     },
+     {
+      "digest": "dg_c5224ad8bbfb4dc2",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Chip stocks accounted for roughly 12 points of the fund's 14-point decline, with Nvidia's stock falling 42% since the fund's record close and contributing approximately a quarter of QQQ's total loss.",
+    "claim_id": "r2",
+    "article_ids": [
+     "art_2vcO"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_b324712e12cf4b86",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The Federal Reserve voted 12-0 on December 9 to raise its target range by a quarter point to 4% to 4.25%, a move driven by November consumer prices rising 3.7% year-over-year.",
+    "claim_id": "r3",
+    "article_ids": [
+     "art_2Bet",
+     "art_2Cm3"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_a6c26f38fa144fda",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Fed Governor Christopher Waller is discussing a possible 50-basis-point rate hike in December, while the 10-year Treasury yield remains elevated at around 5.1%.",
+    "claim_id": "r4",
+    "article_ids": [
+     "art_2aiF"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_3b68e61f16bf480f",
+      "item": 4
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Nvidia disclosed material weaknesses in financial reporting controls and requested an additional five days to file its quarterly report following Friday's close.",
+    "claim_id": "r5",
+    "article_ids": [
+     "art_2vcO"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_b324712e12cf4b86",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The Invesco QQQ Trust is considered riskier than the SPDR S&P 500 ETF Trust because its top holdings\u2014NVIDIA, Apple, and Micron\u2014are more exposed to AI and interest-rate pressures.",
+    "claim_id": "r6",
+    "article_ids": [
+     "art_2l6B"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_bd7247bdf4534679",
+      "item": 5
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "drivers": [
+   {
+    "text": "The fund's forward price-to-earnings ratio has compressed to approximately 17.4, a valuation level unseen since March 2020, following a 14% decline from its October 6, 2026 record close.",
+    "claim_id": "d1",
+    "article_ids": [
+     "art_2Bx7",
+     "art_2B5l"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_a6c26f38fa144fda",
+      "item": 3
+     },
+     {
+      "digest": "dg_a6c26f38fa144fda",
+      "item": 5
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Greg Newman of Newman Group, ScotiaMcLeod, identified the Invesco QQQ Trust as a top pick, citing projected Nasdaq earnings-per-share growth of 44% in 2026 and 26% in 2027 against a valuation of approximately 15 times earnings.",
+    "claim_id": "d2",
+    "article_ids": [
+     "art_2huv"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_984a7901b26c4735",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The Invesco QQQ Trust absorbed $19.0 billion in inflows from November 2 to November 25, 2025, marking its largest monthly inflow in records dating back to 2010.",
+    "claim_id": "d3",
+    "article_ids": [
+     "art_2ook"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_401748a3557f4a0c",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The Invesco QQQ Trust has delivered annualized returns of about 13% for the past five years and 20.3% for the past 10 years as of October 31, 2026.",
+    "claim_id": "d4",
+    "article_ids": [
+     "art_2gkH"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_b9684f05b11c4fec",
+      "item": 4
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Anthropic is expected to join the Nasdaq-100 at the open on December 21, adding the company to the Invesco QQQ Trust with an expected starting weight of under 1%.",
+    "claim_id": "d5",
+    "article_ids": [
+     "art_2lJP"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_bd7247bdf4534679",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "J.P. Morgan estimates that funds tracking the Nasdaq-100 will need to buy approximately $12.7 billion of Anthropic stock to accommodate the addition, with Anthropic shares closing at $121.04 on Dec. 3 and the company valued at approximately $1.6 trillion.",
+    "claim_id": "d6",
+    "article_ids": [
+     "art_2AvI"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_90bc348745a14497",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2026-12-09",
+    "text": "The Federal Reserve's rate decision is scheduled for December 9, 2026.",
+    "timing_stated": "December 9",
+    "timing_status": "past"
+   },
+   {
+    "date": "2026-12-21",
+    "text": "Anthropic is expected to join the Nasdaq-100 at the open on December 21, 2026.",
+    "timing_stated": "December 21",
+    "timing_status": "upcoming"
+   },
+   {
+    "date": "2026-12-08",
+    "text": "A SpaceX lockup period expires on December 8, potentially releasing an estimated 797.6 million shares to the market.",
+    "timing_stated": "December 8",
+    "timing_status": "past"
+   },
+   {
+    "date": null,
+    "text": "Nvidia's quarterly report filing is due within five days of December 4, 2026.",
+    "timing_stated": "within five days of Dec. 4",
+    "timing_status": "undated"
+   }
+  ],
+  "narrative": "The Invesco QQQ Trust has declined approximately 14% from its October 6, 2026 record close of $759.66, with the fund falling 3.23% to $632.60 on December 10 following the Federal Reserve's unanimous decision to raise rates to 4% to 4.25%. The fund's forward price-to-earnings ratio has compressed to approximately 17.4, a level unseen since March 2020, while short interest has doubled to 11% of outstanding shares. Recent volatility has been punctuated by a record 7.81% opening jump following the reinstatement of Nvidia's CEO, though the fund remains pressured by hawkish Federal Reserve signals and emerging concerns over AI project financing.",
+  "open_questions": [
+   "Whether the current 15% drawdown follows the historical pattern of full recovery within two years, as seen in four of the last five similar drops since 2000.",
+   "The sustainability of the Nasdaq 100 rebound, with interest rate and credit market distress considered more concerning than tech valuations or AI spending.",
+   "The impact of the SpaceX lockup expiration on the fund's 2.7% allocation to SpaceX and broader Nasdaq-100 ETF weights."
+  ],
+  "instruments": []
+ },
+ "field_states": {},
+ "evidence_cutoff_at": "2026-12-15T08:33:02.596572Z"
+}

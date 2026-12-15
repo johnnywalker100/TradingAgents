@@ -1,0 +1,94 @@
+{
+ "symbol": "XLF",
+ "revision": "rv_47c12c0637403045",
+ "generated_at": "2026-12-03T16:49:25.315003Z",
+ "superseded": false,
+ "content": {
+  "risks": [
+   {
+    "text": "Bank stocks like Bank of America and Wells Fargo have seen only modest gains due to tepid loan demand.",
+    "claim_id": "r1",
+    "article_ids": [
+     "art_22QU",
+     "art_22FO"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_a12c3ad9c5a94c7d",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "A survey by IntraFi indicates that 83% of bank executives expect the economy to remain the same or worsen over the next 12 months, creating uncertainty for loan demand and potential losses.",
+    "claim_id": "r2",
+    "article_ids": [
+     "art_22QU",
+     "art_22FO"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_a12c3ad9c5a94c7d",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Market volatility in the tech sector, including a near-6% slide in NVIDIA shares and a 17% drop in Analog Devices, creates a mixed backdrop for the financial sector's exposure to corporate earnings and credit conditions.",
+    "claim_id": "r3",
+    "article_ids": [
+     "art_2jAo"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_776d1a77f5274e23",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "drivers": [
+   {
+    "text": "Insurance stocks within XLF are benefiting from higher interest rates, driving the ETF's nearly 10% gain from 2025's closing price.",
+    "claim_id": "d1",
+    "article_ids": [
+     "art_22QU",
+     "art_22FO"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_a12c3ad9c5a94c7d",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "US stocks rallied following a Democratic sweep of both chambers of Congress, with the Dow Jones Industrial Average rising 3% for its best single-day performance since April 2025.",
+    "claim_id": "d2",
+    "article_ids": [
+     "art_1QXP"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_dbd7b9c31da94eff",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "catalysts": [],
+  "narrative": "XLF has gained nearly 10% from its 2025 closing price, driven primarily by insurance stocks benefiting from higher interest rates, while bank stocks have seen only modest gains due to tepid loan demand. The ETF's performance is set against a backdrop of a recent broad market rally following a Democratic sweep of Congress, but faces headwinds from bank executive pessimism regarding the economy and ongoing volatility in the tech sector.",
+  "open_questions": [
+   "How will the expectation of a stagnant or worsening economy, held by 83% of bank executives, impact loan demand and potential losses for bank stocks within XLF over the next 12 months?",
+   "Will the current AI trade represent a dip or a cycle end, and how will this affect broader market sentiment and financial sector stability?"
+  ],
+  "instruments": []
+ },
+ "field_states": {},
+ "evidence_cutoff_at": "2026-12-03T16:49:15.395626Z"
+}

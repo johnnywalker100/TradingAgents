@@ -1,0 +1,201 @@
+{
+ "symbol": "XLV",
+ "revision": "rv_3b64249f5bcc9f8f",
+ "generated_at": "2026-12-15T08:37:10.408359Z",
+ "superseded": false,
+ "content": {
+  "risks": [
+   {
+    "text": "Recent U.S. midterm elections resulted in a shift toward Democrats, raising concerns about increased regulatory scrutiny of pharmaceutical and insurance companies within the healthcare sector.",
+    "claim_id": "r1",
+    "article_ids": [
+     "art_2myh"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_24278f3b0acd49e7",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The proposed Break Up Big Medicine Act would prohibit health insurers, pharmacy benefit managers, and wholesale drug distributors from owning or controlling health care providers, directly targeting UnitedHealth's vertically integrated model.",
+    "claim_id": "r2",
+    "article_ids": [
+     "art_27Xu"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_8c3cbf41aa504b78",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The Centers for Medicare & Medicaid Services (CMS) proposed a new 'CRUSH' rule on Monday aimed at tightening oversight of Medicare Advantage plans and targeting fraud, waste, and abuse.",
+    "claim_id": "r3",
+    "article_ids": [
+     "art_27Xu"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_8c3cbf41aa504b78",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "UnitedHealth's fourth-quarter 2025 report showed GAAP EPS of $0.01, impacted by a $2.88 billion pre-tax charge that included $799 million in cyberattack recovery costs, while full-year 2025 adjusted medical care ratio rose to 88.9% due to CMS funding cuts and rising medical costs.",
+    "claim_id": "r4",
+    "article_ids": [
+     "art_27Xu"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_8c3cbf41aa504b78",
+      "item": 4
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Medicare Advantage membership has shrunk by 935,000 since year-end 2025, posing a continued challenge for the insurer.",
+    "claim_id": "r5",
+    "article_ids": [
+     "art_27Xu"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_8c3cbf41aa504b78",
+      "item": 5
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "drivers": [
+   {
+    "text": "XLV is up 19% year-to-date in 2026, nearly tripling the return of the S&P 500 as investors rotate away from AI and technology stocks.",
+    "claim_id": "d1",
+    "article_ids": [
+     "art_2myh"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_24278f3b0acd49e7",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "XLV has outperformed the S&P 500 in four bear markets since its 1998 launch and has outperformed the S&P 500 over the past three months, a performance attributed to resilient healthcare demand.",
+    "claim_id": "d2",
+    "article_ids": [
+     "art_2C5D"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_76934cfd933d4d2b",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Healthcare stocks have outperformed the S&P 500's information-technology sector by roughly 25 percentage points over the past three months, with XLV holding up significantly better than the Nasdaq Composite Index and the S&P 500, which are barely in positive territory year to date.",
+    "claim_id": "d3",
+    "article_ids": [
+     "art_2Dfc"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_c1dc0da75db24035",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "XLV is up 19% year to date in 2026, exhibiting a current volatility of 22.7%, which is lower than the S&P 500's 26.6% volatility.",
+    "claim_id": "d4",
+    "article_ids": [
+     "art_2o28"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_5c6595b5d3ad4239",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Major healthcare holdings including Eli Lilly, Johnson & Johnson, AbbVie, and Merck have posted double-digit gains in 2026, with year-to-date increases of 31%, 33%, 32%, and 34%, respectively.",
+    "claim_id": "d5",
+    "article_ids": [
+     "art_2o28"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_5c6595b5d3ad4239",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Healthcare stocks are characterized as a defensive play against recession that offers growth potential driven by revenue from new blockbuster drugs.",
+    "claim_id": "d6",
+    "article_ids": [
+     "art_2o28"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_5c6595b5d3ad4239",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "catalysts": [
+   {
+    "date": null,
+    "text": "Progress of the Break Up Big Medicine Act introduced by Sen. Elizabeth Warren and Sen. Josh Hawley",
+    "timing_stated": "Progress of the Break Up Big Medicine Act introduced by Sen. Elizabeth Warren and Sen. Josh Hawley",
+    "timing_status": "undated"
+   },
+   {
+    "date": null,
+    "text": "Implementation details of the CMS 'CRUSH' rule for Medicare Advantage oversight",
+    "timing_stated": "Implementation details of the CMS 'CRUSH' rule for Medicare Advantage oversight",
+    "timing_status": "undated"
+   },
+   {
+    "date": null,
+    "text": "UnitedHealth's Medicare Advantage membership trends following the 935,000 decline since year-end 2025",
+    "timing_stated": "UnitedHealth's Medicare Advantage membership trends following the 935,000 decline since year-end 2025",
+    "timing_status": "undated"
+   },
+   {
+    "date": null,
+    "text": "Monitor potential regulatory developments affecting pharmaceutical and insurance companies following the shift toward Democrats in the U.S. midterm elections.",
+    "timing_stated": "Monitor potential regulatory developments affecting pharmaceutical and insurance companies following the shift toward Democrats in the U.S. midterm elections.",
+    "timing_status": "undated"
+   }
+  ],
+  "narrative": "XLV has delivered strong year-to-date gains in 2026, outperforming the S&P 500 and holding up better than the Nasdaq Composite during a recent correction. The fund's relative strength is attributed to resilient healthcare demand, a defensive profile, and a favorable historical December performance pattern. However, the sector faces headwinds from a shift toward Democrats in the U.S. midterm elections, which has raised concerns about increased regulatory scrutiny of pharmaceutical and insurance companies, alongside specific legislative proposals targeting health care conglomerates.",
+  "open_questions": [
+   "How will the shift toward Democrats in the U.S. midterm elections impact regulatory scrutiny of pharmaceutical and insurance companies?",
+   "What are the implementation details of the CMS 'CRUSH' rule for Medicare Advantage oversight?",
+   "How will UnitedHealth's Medicare Advantage membership trends evolve following the 935,000 decline since year-end 2025?"
+  ],
+  "instruments": []
+ },
+ "field_states": {},
+ "evidence_cutoff_at": "2026-12-15T08:36:48.204525Z"
+}

@@ -1,0 +1,337 @@
+{
+ "point_in_time": {
+  "known_at": null,
+  "basis": {
+   "content": "current"
+  },
+  "since": null,
+  "recorded_since": null,
+  "complete": null,
+  "evidence": null,
+  "historical_vintages": null,
+  "segments": null,
+  "uncertain": null
+ },
+ "revision": "rv_d380bdd32544f6d0",
+ "authorship": "tauric_ai",
+ "content": {
+  "risks": [
+   {
+    "text": "Hunterbrook Media published a short-seller report alleging that SoftBank artificially boosts Arm's revenue through related-party transactions, claiming SoftBank-related sales accounted for 61% of Arm's revenue growth in fiscal 2026 and 14% of total revenue.",
+    "claim_id": "r1",
+    "article_ids": [
+     "art_2uFV",
+     "art_2tyB"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_aec42336686c4167",
+      "item": 0
+     },
+     {
+      "digest": "dg_aec42336686c4167",
+      "item": 1
+     },
+     {
+      "digest": "dg_aec42336686c4167",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Arm's royalty revenue grew only 8% to $670 million, with smartphone royalty revenue remaining roughly flat due to a slow market and higher memory prices, while revenue from Arm China slipped to $208.9 million from $243.1 million.",
+    "claim_id": "r2",
+    "article_ids": [
+     "art_1TYk",
+     "art_1U89",
+     "art_27PW",
+     "art_2cxr"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_29751f82a67e4bbb",
+      "item": 2
+     },
+     {
+      "digest": "dg_f97856b3b5e44393",
+      "item": 3
+     },
+     {
+      "digest": "dg_95b8eb2fdc60459d",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Arm's valuation remains elevated, trading at 76 to 77.5 times forward earnings, which analysts have cited as a reason for caution and a factor in the stock's underperformance during the AI sector sell-off.",
+    "claim_id": "r3",
+    "article_ids": [
+     "art_26iM",
+     "art_26m6",
+     "art_2mSV"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_1d55a8bc7bd44a52",
+      "item": 1
+     },
+     {
+      "digest": "dg_d7ad2a6283c94edf",
+      "item": 4
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "First-generation AGI CPU gross margins are expected to be in the high 30s to low 40% range, posing a risk to overall profitability as the company transitions from a pure IP licensing model to selling its own silicon.",
+    "claim_id": "r4",
+    "article_ids": [
+     "art_27PW"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_f97856b3b5e44393",
+      "item": 6
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Arm's GAAP EPS of $0.12 missed consensus by 74.77% due to $46.6 million in fair-value losses on equity investments and $4.9 million in expected credit losses tied to Arm China.",
+    "claim_id": "r5",
+    "article_ids": [
+     "art_27PW",
+     "art_2cxr"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_f97856b3b5e44393",
+      "item": 0
+     },
+     {
+      "digest": "dg_95b8eb2fdc60459d",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Stock-based compensation accounted for roughly 69% of Arm's operating cash flow.",
+    "claim_id": "r6",
+    "article_ids": [
+     "art_2xqp"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_d02dfa5b17644291",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "drivers": [
+   {
+    "text": "Fiscal Q2 2027 revenue of $1.44 billion beat the $1.38 billion consensus, with adjusted EPS of $0.52 exceeding the $0.48 estimate, driven by a 50% increase in license revenue to $773 million and a doubling of data center royalty revenue.",
+    "claim_id": "d1",
+    "article_ids": [
+     "art_1TYk",
+     "art_1Ujb",
+     "art_1UI7",
+     "art_1UHL"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_29751f82a67e4bbb",
+      "item": 1
+     },
+     {
+      "digest": "dg_29751f82a67e4bbb",
+      "item": 3
+     },
+     {
+      "digest": "dg_ca9f677046ce4881",
+      "item": 0
+     },
+     {
+      "digest": "dg_ca9f677046ce4881",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Management raised its revenue guidance for the Arm AGI CPU through fiscal 2028 from $1 billion to $2 billion, with a long-term target of $15 billion in annual revenue by fiscal 2031, and expects server share at top hyperscalers to exceed 60% by the end of 2026.",
+    "claim_id": "d2",
+    "article_ids": [
+     "art_1TYk",
+     "art_1Ujb",
+     "art_27PW",
+     "art_2iFI"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_29751f82a67e4bbb",
+      "item": 4
+     },
+     {
+      "digest": "dg_f97856b3b5e44393",
+      "item": 2
+     },
+     {
+      "digest": "dg_f2c3c16b92f64164",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "CEO Rene Haas extended his contract through 2033 and will assume the role of vice chairman of SoftBank Group effective December 1, a move that ended speculation about his departure to Nvidia and was accompanied by a potential payout of up to $800 million if he turns the company into a $2 trillion firm.",
+    "claim_id": "d3",
+    "article_ids": [
+     "art_2ft8",
+     "art_2fsQ",
+     "art_2fva",
+     "art_2fwq"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_0a9e6dc86af744d5",
+      "item": 0
+     },
+     {
+      "digest": "dg_0a9e6dc86af744d5",
+      "item": 1
+     },
+     {
+      "digest": "dg_0a9e6dc86af744d5",
+      "item": 3
+     },
+     {
+      "digest": "dg_aea47a16ecf64056",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Arm's low-power processor designs are increasingly utilized in data center chips as the semiconductor industry pursues power efficiency, with data center electricity demand projected to reach approximately 950 terawatt-hours by 2030.",
+    "claim_id": "d4",
+    "article_ids": [
+     "art_2qBI"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_9fbd94a035954fe3",
+      "item": 0
+     },
+     {
+      "digest": "dg_9fbd94a035954fe3",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Arm made a strategic investment in Nuvacore, a chip startup valued at $2.2 billion, which plans to develop a new central processor chip for AI data centers based on Arm's architecture.",
+    "claim_id": "d5",
+    "article_ids": [
+     "art_2mxe"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_d7ad2a6283c94edf",
+      "item": 0
+     },
+     {
+      "digest": "dg_d7ad2a6283c94edf",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Arm's server share at top hyperscalers increased from 15% in 2024 to more than 50% in 2025, with expectations of over 60% by year-end, while the company currently has more demand for its first CPU than it can supply.",
+    "claim_id": "d6",
+    "article_ids": [
+     "art_2vF8",
+     "art_2wec"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_9bf8196148d04bda",
+      "item": 5
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2026-12-08",
+    "text": "The Federal Reserve's interest rate decision is scheduled for December 8-9.",
+    "timing_stated": "December 8-9",
+    "timing_status": "past"
+   },
+   {
+    "date": "2026-12-10",
+    "text": "Nvidia CEO Jensen Huang is scheduled to testify before the House Intelligence Committee on December 10.",
+    "timing_stated": "December 10",
+    "timing_status": "same_day"
+   },
+   {
+    "date": null,
+    "text": "First deliveries of Arm's AGI server CPU are due in the quarter ending March 2027.",
+    "timing_stated": "quarter ending March 2027",
+    "timing_status": "undated"
+   },
+   {
+    "date": null,
+    "text": "Arm's fiscal Q3 revenue is guided at approximately $1.54 billion, plus or minus $50 million.",
+    "timing_stated": "fiscal Q3",
+    "timing_status": "undated"
+   }
+  ],
+  "narrative": "Arm Holdings is navigating a period of intense volatility driven by a sharp AI-sector correction, a high-profile leadership scare involving CEO Rene Haas, and a new short-seller attack on its revenue quality. The company recently delivered a record fiscal Q2 with strong licensing and data-center royalty growth, and it has outlined an ambitious multi-year roadmap for its new Arm AGI CPU. However, the stock has retreated significantly from its 52-week high, pressured by elevated valuations, slowing smartphone royalty growth, and concerns over related-party transactions with its majority owner, SoftBank.",
+  "open_questions": [
+   "How will Arm respond to the Hunterbrook Media short-seller report and its allegations regarding SoftBank-related revenue?",
+   "Will Arm's server share at top hyperscalers reach the projected 60% by the end of 2026?",
+   "What will be the outcome of the shareholder vote on Rene Haas's retention pay package?",
+   "How will the transition to selling its own AGI CPU chips impact Arm's overall gross margins and its relationship with existing customers?"
+  ],
+  "instruments": []
+ },
+ "superseded": false,
+ "evidence": {
+  "digests": [
+   "dg_29751f82a67e4bbb",
+   "dg_ca9f677046ce4881",
+   "dg_94d65cb3c4f64cd5",
+   "dg_d633d500714e4660",
+   "dg_31eec9e02bb24a0f",
+   "dg_9b6727b9de65404b",
+   "dg_1d55a8bc7bd44a52",
+   "dg_f97856b3b5e44393",
+   "dg_d22149ec7e784daa",
+   "dg_95b8eb2fdc60459d",
+   "dg_9f4cb2f3dd804698",
+   "dg_0a9e6dc86af744d5",
+   "dg_82d99504a4fb4957",
+   "dg_f2c3c16b92f64164",
+   "dg_ec09d9ca05b24959",
+   "dg_d7ad2a6283c94edf",
+   "dg_3a1e8f9f39f44806",
+   "dg_9fbd94a035954fe3",
+   "dg_aea47a16ecf64056",
+   "dg_aec42336686c4167",
+   "dg_9bf8196148d04bda",
+   "dg_d02dfa5b17644291",
+   "dg_46f1481396f549f6"
+  ],
+  "cutoff_at": "2026-12-10T08:21:51.078550Z"
+ },
+ "generated_at": "2026-12-10T08:22:12.903519Z",
+ "field_states": {}
+}
