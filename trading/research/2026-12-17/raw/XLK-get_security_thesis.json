@@ -1,0 +1,572 @@
+{
+ "instrument": {
+  "key": "security:XLK",
+  "name": "State Street Technology Select Sector SPDR ETF",
+  "currency": "USD",
+  "price_scale": 1,
+  "price_precision": 4,
+  "classification": {
+   "object_kind": "tradable",
+   "asset_class": "equity",
+   "instrument_type": "etf",
+   "underlying_asset_class": "equity",
+   "asset_subclass": null,
+   "registered": true
+  },
+  "venue": "ARCX",
+  "exchange_name": "NYSE Arca",
+  "continuous": null,
+  "listing": {
+   "id": "lst_1q",
+   "state": "listed",
+   "last_listed_date": null,
+   "delisting_reason": null
+  },
+  "field_states": {}
+ },
+ "point_in_time": {
+  "known_at": null,
+  "basis": {
+   "content": "current"
+  },
+  "since": null,
+  "recorded_since": null,
+  "complete": null,
+  "evidence": null,
+  "historical_vintages": null,
+  "segments": null,
+  "uncertain": null
+ },
+ "revision": "rv_4b2488579a9f51f8",
+ "authorship": "tauric_ai",
+ "content": {
+  "risks": [
+   {
+    "text": "The S&P 500 information technology sector fell more than 6% in a single session twice in November, dropping 7.3% on Nov. 5 and 7.1% on Nov. 20.",
+    "claim_id": "r1",
+    "article_ids": [
+     "art_2rl8"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_a00eff59a2aa433e",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Nvidia, a top XLK holding, has experienced significant volatility, including a 14% drop on Friday and a 9% decline on Thursday, contributing to its worst stretch of weekly performance since 2008.",
+    "claim_id": "r2",
+    "article_ids": [
+     "art_2dTa",
+     "art_2dvb",
+     "art_1Sj2"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_1b800422a1574c7c",
+      "item": 1
+     },
+     {
+      "digest": "dg_593eaf2fe2174d7a",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Morgan Stanley reported the biggest defensive rotation in U.S. equities in 25 years, with the Nasdaq-100 down 13% since October 1, while defensive sectors like Consumer Staples, Healthcare, and Utilities gained 13%.",
+    "claim_id": "r3",
+    "article_ids": [
+     "art_27Hw"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_2ee5c892890944ba",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Markets now price a 94% probability of a Federal Reserve rate hike in December, while core PCE inflation rose 3.3% year-over-year in October, adding macro pressure to the tech selloff.",
+    "claim_id": "r4",
+    "article_ids": [
+     "art_2m2m"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_4b96c2101c2642ae",
+      "item": 4
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "S&P Global placed Nvidia's AA credit rating on CreditWatch Negative, citing governance issues and reliance on CEO Jensen Huang, which adds uncertainty to a key XLK holding.",
+    "claim_id": "r5",
+    "article_ids": [
+     "art_2m2m"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_4b96c2101c2642ae",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The S&P 500 Technology sector has erased an entire year of gains, returning to its starting level from the beginning of the year, and has lost a quarter of its value from its peak on October 6.",
+    "claim_id": "r6",
+    "article_ids": [
+     "art_2gsF"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_7824c23cff6543a1",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "drivers": [
+   {
+    "text": "XLK offers ultra-low-cost technology exposure with an expense ratio of 0.08%, providing broad access to the sector.",
+    "claim_id": "d1",
+    "article_ids": [
+     "art_1ZJj"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_14ae4e1aebeb45d2",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "XLK's forward-looking price-to-earnings ratio of just above 20 suggests the recent volatility represents a reset to more reasonable valuation levels rather than a structural decline in the AI industry.",
+    "claim_id": "d2",
+    "article_ids": [
+     "art_22QU",
+     "art_22FO"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_1916e6c1d7e24712",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Broad gains in semiconductor stocks, including AMD and Micron, lifted the tech sector and XLK during the Black Friday session.",
+    "claim_id": "d3",
+    "article_ids": [
+     "art_2l66"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_4b96c2101c2642ae",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Truist Wealth chief investment officer Keith Lerner noted that at the current valuation, the market is already pricing in a lot of bad news and suggested that a slowdown in data-center building could ease the cash drain on the biggest AI spenders, potentially elongating the cycle.",
+    "claim_id": "d4",
+    "article_ids": [
+     "art_1Ua1"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_ab9a04fb31e442e6",
+      "item": 5
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Historical data shows that after six similar 6% drops near record highs since 1989, tech stocks typically hit new records within two to seven months, except for the April 2000 dot-com crash.",
+    "claim_id": "d5",
+    "article_ids": [
+     "art_2rl8"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_a00eff59a2aa433e",
+      "item": 4
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The Technology Select Sector SPDR ETF was up 84% one year after the 2020 drops and 39% one year after the 2025 drops.",
+    "claim_id": "d6",
+    "article_ids": [
+     "art_2rl8"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_a00eff59a2aa433e",
+      "item": 5
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "catalysts": [
+   {
+    "date": null,
+    "text": "The Federal Reserve's December rate decision, which markets currently price with a 94% probability of a hike.",
+    "timing_stated": "December",
+    "timing_status": "undated"
+   },
+   {
+    "date": null,
+    "text": "NVIDIA's upcoming earnings call, which will be the first held without CEO Jensen Huang.",
+    "timing_stated": "upcoming",
+    "timing_status": "undated"
+   },
+   {
+    "date": "2026-11-10",
+    "text": "October CPI data scheduled for release on Tuesday, November 10.",
+    "timing_stated": "Tuesday, November 10",
+    "timing_status": "past"
+   },
+   {
+    "date": "2026-11-17",
+    "text": "NVIDIA fiscal third-quarter earnings report scheduled for November 17.",
+    "timing_stated": "November 17",
+    "timing_status": "past"
+   }
+  ],
+  "narrative": "XLK closed down 1.85% on Monday, December 14, following a sector-wide selloff driven by AI sentiment and chip stock declines. NVIDIA, which accounted for 10.78% of the fund as of December 11, 2026, fell 3.07% to a 52-week low of $123.62, significantly impacting the ETF due to its large market-cap weighting. The fund continues to experience volatility amid broader tech sector de-rating and macro pressures.",
+  "open_questions": [
+   "Whether tech stocks hit new records within two to seven months following the November 6% drops, consistent with historical patterns since 1989.",
+   "The outcome of the regulatory probes into Nvidia's accounting and financial disclosures.",
+   "The Federal Reserve's decision on a potential December interest rate hike.",
+   "The impact of Nvidia's halted chip exports to Southeast Asia on the broader semiconductor sector."
+  ],
+  "instruments": []
+ },
+ "superseded": false,
+ "evidence": {
+  "digests": [
+   "dg_d9a370c85fe1478d",
+   "dg_3d5ece27123f4803",
+   "dg_593eaf2fe2174d7a",
+   "dg_f8ba43871a984570",
+   "dg_ab9a04fb31e442e6",
+   "dg_14ae4e1aebeb45d2",
+   "dg_1916e6c1d7e24712",
+   "dg_2ee5c892890944ba",
+   "dg_1b800422a1574c7c",
+   "dg_7824c23cff6543a1",
+   "dg_269a07cb8c8f4d43",
+   "dg_93aabd3910aa4fc2",
+   "dg_4b96c2101c2642ae",
+   "dg_a00eff59a2aa433e",
+   "dg_623f3a7ed2284672",
+   "dg_cccf0dbf85344258"
+  ],
+  "cutoff_at": "2026-12-16T08:38:15.497141Z"
+ },
+ "articles": [
+  {
+   "id": "art_2rl8",
+   "title": "The Technology Sector Did Something Witnessed Only 8 Times in 10 Years -- and History Is Crystal Clear About What Happens Next",
+   "publisher": "fool.com",
+   "url": "https://www.fool.com/investing/2026/12/03/the-technology-sector-did-something-witnessed-only-8-times-in-10-years-and-history-is-crystal-clear-about-what-happens-next/?source=iedfolrf0000001",
+   "published_at": "2026-12-03T14:02:01.000000Z",
+   "listed_at": "2026-12-03T15:45:00.000000Z",
+   "available_at": "2026-12-03T16:43:15.903255Z",
+   "article_time": "2026-12-03T14:02:01.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2dTa",
+   "title": "Why Anthropic's day-one valuation wasn't built to last in this market",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/20/anthropic-ipo-ai-stock-market-selloff.html",
+   "published_at": "2026-11-20T21:13:03.000000Z",
+   "listed_at": "2026-11-20T23:15:00.000000Z",
+   "available_at": "2026-11-20T21:30:34.593284Z",
+   "article_time": "2026-11-20T21:13:03.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2dvb",
+   "title": "Chip stocks lead tech lower, Anthropic stock drops: AlphaCheck",
+   "publisher": "aol.com",
+   "url": "https://www.aol.com/articles/chip-stocks-lead-tech-lower-150915000.html",
+   "published_at": "2026-11-20T15:09:15.000000Z",
+   "listed_at": "2026-11-20T15:45:00.000000Z",
+   "available_at": "2026-11-20T15:46:48.995445Z",
+   "article_time": "2026-11-20T15:09:15.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_1Sj2",
+   "title": "Magnificent 7 loses $1 trillion. The most eye-popping stats from Thursday's tech stock plunge",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/05/stock-market-selloff-ai-fears.html",
+   "published_at": "2026-11-05T22:16:39.000000Z",
+   "listed_at": "2026-11-05T22:30:00.000000Z",
+   "available_at": "2026-11-05T22:30:22.264875Z",
+   "article_time": "2026-11-05T22:16:39.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_27Hw",
+   "title": "Anthropic IPO Said to Price at Top of Range or Above",
+   "publisher": "247wallst.com",
+   "url": "https://247wallst.com/cards/xpost-01m7mx0q8gvq0sev9mdwwgtgk5",
+   "published_at": "2026-11-17T13:59:10.000000Z",
+   "listed_at": "2026-11-17T14:45:00.000000Z",
+   "available_at": "2026-11-17T15:54:55.466235Z",
+   "article_time": "2026-11-17T13:59:10.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2m2m",
+   "title": "AI Bubble Burst Is The Headline, But Not In The Fundamentals",
+   "publisher": "zerohedge.com",
+   "url": "http://www.zerohedge.com/markets/ai-bubble-burst-headline-not-fundamentals",
+   "published_at": "2026-11-29T15:55:00.000000Z",
+   "listed_at": "2026-11-29T18:15:00.000000Z",
+   "available_at": "2026-11-29T18:59:34.607865Z",
+   "article_time": "2026-11-29T15:55:00.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2gsF",
+   "title": "US stocks closed higher; Technology leads, Energy lags",
+   "publisher": "247wallst.com",
+   "url": "https://247wallst.com/cards/us-stocks-closed-higher-technology-leads-energy-lags-spy-market-explainer-01m85742bppar8tprhzw3ykef4",
+   "published_at": "2026-11-23T22:00:18.000000Z",
+   "listed_at": "2026-11-23T23:00:00.000000Z",
+   "available_at": "2026-11-23T23:15:57.056622Z",
+   "article_time": "2026-11-23T22:00:18.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_1ZJj",
+   "title": "Better Tech ETF for 2027: State Street's XLK vs. Fidelity's FTEC",
+   "publisher": "fool.com",
+   "url": "https://www.fool.com/coverage/etfs/2026/11/12/better-tech-etf-for-2027-state-street-s-xlk-vs-fidelity-s-ftec/?source=iedfolrf0000001",
+   "published_at": "2026-11-12T08:16:51.000000Z",
+   "listed_at": "2026-11-12T09:00:00.000000Z",
+   "available_at": "2026-11-12T09:13:11.416010Z",
+   "article_time": "2026-11-12T08:16:51.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_22QU",
+   "title": "Where These 4 Sector ETFs Stand Heading Into Year-End",
+   "publisher": "fool.com",
+   "url": "https://www.fool.com/investing/2026/11/13/where-these-4-sector-etfs-stand-heading-into-year/",
+   "published_at": "2026-11-13T15:43:00.000000Z",
+   "listed_at": "2026-11-13T18:45:00.000000Z",
+   "available_at": "2026-11-13T22:55:57.565594Z",
+   "article_time": "2026-11-13T15:43:00.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_22FO",
+   "title": "Where These 4 Sector ETFs Stand Heading Into Year-End",
+   "publisher": "aol.com",
+   "url": "https://www.aol.com/articles/where-4-sector-etfs-stand-160300000.html",
+   "published_at": "2026-11-13T16:03:00.000000Z",
+   "listed_at": "2026-11-13T16:45:00.000000Z",
+   "available_at": "2026-11-13T20:28:45.180890Z",
+   "article_time": "2026-11-13T16:03:00.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2l66",
+   "title": "Chip stocks lead a Black Friday rally, but Nvidia misses out: AlphaCheck",
+   "publisher": "aol.com",
+   "url": "https://www.aol.com/articles/chip-stocks-lead-black-friday-145727000.html",
+   "published_at": "2026-11-27T14:57:27.000000Z",
+   "listed_at": "2026-11-27T16:30:00.000000Z",
+   "available_at": "2026-11-27T17:30:15.359533Z",
+   "article_time": "2026-11-27T14:57:27.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_1Ua1",
+   "title": "Tech stocks are now cheaper than the S&P 500 for the first time since 2017 \u2014 here's what history says comes next: Chart of the Day",
+   "publisher": "aol.com",
+   "url": "https://www.aol.com/articles/tech-stocks-now-cheaper-p-130131000.html",
+   "published_at": "2026-11-07T13:01:31.000000Z",
+   "listed_at": "2026-11-07T13:45:00.000000Z",
+   "available_at": "2026-11-07T14:33:08.091188Z",
+   "article_time": "2026-11-07T13:01:31.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  }
+ ],
+ "digest_items": [
+  {
+   "digest": "dg_a00eff59a2aa433e",
+   "item": 1,
+   "text": "The S&P 500 information technology sector fell more than 6% in a single session twice in November, dropping 7.3% on Nov. 5 and 7.1% on Nov. 20.",
+   "digest_date": "2026-12-04",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLK"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_1b800422a1574c7c",
+   "item": 1,
+   "text": "Nvidia (NVDA) shares fell 14% on Friday, contributing to its worst stretch of weekly performance since 2008, after being on pace for its 7th straight day of declines.",
+   "digest_date": "2026-11-23",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLK"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_593eaf2fe2174d7a",
+   "item": 2,
+   "text": "The 'Magnificent Seven' lost more than $1 trillion in aggregate market cap, with Nvidia leading the decline at a loss of more than $440 billion as its shares fell more than 9% and turned negative on the year with a year-to-date decline of 2.6%.",
+   "digest_date": "2026-11-05",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLK"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_2ee5c892890944ba",
+   "item": 1,
+   "text": "Morgan Stanley reported the biggest defensive rotation in U.S. equities in 25 years, with the average return of Consumer Staples, Healthcare, and Utilities sectors at +13% since October 1, while the Nasdaq-100 is down 13% over the same period.",
+   "digest_date": "2026-11-18",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLK"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_4b96c2101c2642ae",
+   "item": 4,
+   "text": "Markets now price a 94% probability of a Federal Reserve rate hike in December, while core PCE inflation rose 3.3% year-over-year in October.",
+   "digest_date": "2026-11-30",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLK"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_4b96c2101c2642ae",
+   "item": 3,
+   "text": "S&P Global placed Nvidia's AA credit rating on CreditWatch Negative, citing governance issues and reliance on CEO Jensen Huang.",
+   "digest_date": "2026-11-30",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLK"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_7824c23cff6543a1",
+   "item": 0,
+   "text": "The S&P 500 Technology sector has erased an entire year of gains, returning to its starting level from the beginning of the year, and has lost a quarter of its value from its peak on October 6.",
+   "digest_date": "2026-11-24",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLK"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_14ae4e1aebeb45d2",
+   "item": 0,
+   "text": "State Street Technology Select Sector SPDR ETF (XLK) and Fidelity MSCI Information Technology Index ETF (FTEC) both offer ultra-low-cost technology exposure with an identical expense ratio of 0.08%.",
+   "digest_date": "2026-11-12",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLK"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_1916e6c1d7e24712",
+   "item": 1,
+   "text": "XLK's forward-looking price-to-earnings ratio of just above 20 suggests the recent volatility represents a reset to more reasonable valuation levels rather than a structural decline in the AI industry.",
+   "digest_date": "2026-11-13",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLK"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_4b96c2101c2642ae",
+   "item": 1,
+   "text": "Broad gains in semiconductor stocks, including AMD and Micron, lifted the tech sector and the State Street Technology Select Sector SPDR ETF (XLK) during the Black Friday session.",
+   "digest_date": "2026-11-30",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLK"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_ab9a04fb31e442e6",
+   "item": 5,
+   "text": "Truist Wealth chief investment officer Keith Lerner noted that at the current valuation, the market is already pricing in a lot of bad news and suggested that a slowdown in data-center building could ease the cash drain on the biggest AI spenders, potentially elongating the cycle.",
+   "digest_date": "2026-11-07",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLK"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_a00eff59a2aa433e",
+   "item": 4,
+   "text": "Historical data shows that after six similar 6% drops near record highs since 1989, tech stocks typically hit new records within two to seven months, except for the April 2000 dot-com crash.",
+   "digest_date": "2026-12-04",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLK"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_a00eff59a2aa433e",
+   "item": 5,
+   "text": "The Technology Select Sector SPDR ETF was up 84% one year after the 2020 drops and 39% one year after the 2025 drops.",
+   "digest_date": "2026-12-04",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLK"
+   },
+   "field_states": {}
+  }
+ ],
+ "generated_at": "2026-12-16T08:38:31.717352Z",
+ "field_states": {}
+}

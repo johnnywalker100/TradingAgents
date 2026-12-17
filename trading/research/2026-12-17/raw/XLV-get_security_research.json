@@ -1,0 +1,140 @@
+{
+ "object": "research.shared_report",
+ "instrument": {
+  "key": "security:XLV",
+  "name": "State Street Health Care Select Sector SPDR ETF",
+  "currency": "USD",
+  "price_scale": 1,
+  "price_precision": 4,
+  "classification": {
+   "object_kind": "tradable",
+   "asset_class": "equity",
+   "instrument_type": "etf",
+   "underlying_asset_class": "equity",
+   "asset_subclass": null,
+   "registered": true
+  },
+  "venue": "ARCX",
+  "exchange_name": "NYSE Arca",
+  "continuous": null,
+  "listing": {
+   "id": "lst_1u",
+   "state": "listed",
+   "last_listed_date": null,
+   "delisting_reason": null
+  },
+  "field_states": {}
+ },
+ "authorship": "tauric_ai",
+ "data_session": "2026-12-16",
+ "prepared_for": "2026-12-17",
+ "generated_at": "2026-12-17T10:17:59.938421Z",
+ "known_at": "2026-12-17T10:10:01.291017Z",
+ "stance": "neutral",
+ "report": "## Fundamentals\n\n**Fundamental data for XLV is absent from the supplied input, so this section records what cannot be assessed rather than inferring company-level financial health.**\n\n- No financial statements are available for this ETF security. *Supporting evidence: \"No SEC financial data is available for this security.\"* `Sources: Fundamentals, no period provided`\n- No SEC filings are available to test balance-sheet, cash-flow, or earnings-quality claims. *Supporting evidence: \"No SEC filings are available for this security.\"* `Sources: SEC filings, no period provided`\n- Because the statements are absent, balance-sheet strength, income performance, and cash-flow dynamics are unavailable. *Supporting evidence: \"No SEC financial data is available for this security.\"* `Sources: Fundamentals, no period provided`\n- Profitability metrics, return on equity, and earnings-quality assessments are likewise unavailable for this security. *Supporting evidence: \"No SEC financial data is available for this security.\"* `Sources: Fundamentals, no period provided`\n\n| Category | Availability | Supporting quote | Source |\n|---|---|---|---|\n| Financial statements | Not available | \"No SEC financial data is available for this security.\" | Fundamentals, no period provided |\n| SEC filings | Not available | \"No SEC filings are available for this security.\" | SEC filings, no period provided |\n| Balance sheet, income statement, cash flow | Not assessable | \"No SEC financial data is available for this security.\" | Fundamentals, no period provided |\n| Profitability and earnings quality | Not assessable | \"No SEC financial data is available for this security.\" | Fundamentals, no period provided |\n\n**The fundamental record cannot support or refute the bull case; the thesis therefore must rest on market data, news, sentiment availability, macro conditions, dividends, and risk evidence.**\n\n## Technical\n\n**Technical analysis uses only the supplied price history and indicator values through 2026-12-16 to assess trend, momentum, volume, and near-term support.**\n\n- The long-term trend remains constructive because the close is above the 200-session average, while the shorter trend is weaker because the close is below the 50-session average. *Supporting evidence: \"200-session average close: 162.26; the close is +8.7% against it\" and \"50-session average close: 181.02; the close is -2.6% against it.\"* `Sources: Market data, 2026-12-16`\n- Price has pulled back from the 52-week high and is near the lower Bollinger band. *Supporting evidence: \"52-week closing low 141.67 (2026-04-29) and closing high 189.66 (2026-11-04); the close is -7.0% against the closing high and +24.5% against the closing low.\"* `Sources: Market data, 2026-12-16`\n- The close is close to the lower Bollinger band, which is a low-within-recent-range signal rather than a confirmed reversal. *Supporting evidence: \"2026-12-16: 174.982.\"* `Sources: Market data, 2026-12-16`\n- KDJ %D shows deteriorating short-term momentum over the two-week sample. *Supporting evidence: \"Change: down from 48.384 on 2026-12-02 to 27.801 on 2026-12-16; the last session down from 32.978.\"* `Sources: Market data, 2026-12-16`\n- Volume momentum is modestly positive on the last day but weak relative to early December. *Supporting evidence: \"Change: down from 3.654 on 2026-12-02 to 1.097 on 2026-12-16; the last session up from 0.008.\"* `Sources: Market data, 2026-12-16`\n- The 5-session rate of change in the high is negative, indicating lower recent highs. *Supporting evidence: \"2026-12-16: -4.431\" and \"Change: down from -0.086 on 2026-12-02 to -4.431 on 2026-12-16; the last session down from -3.73.\"* `Sources: Market data, 2026-12-16`\n- The 200-day average itself is rising, supporting a higher baseline even after the pullback. *Supporting evidence: \"Change: up from 160.999 on 2026-12-02 to 162.261 on 2026-12-16; the last session up from 162.154.\"* `Sources: Market data, 2026-12-16`\n\n| Indicator | 2026-12-16 value | Earlier comparison | Interpretation |\n|---|---:|---:|---|\n| Close | 176.34 | 50-session average: 181.02 | -2.6% below short-term average |\n| 200-session average | 162.26 | Close: 176.34 | +8.7% above long-term average |\n| 52-week high | 189.66 | Close: 176.34 | -7.0% below high |\n| KDJ %D | 27.801 | 48.384 on 2026-12-02 | Falling momentum |\n| PVO | 1.097 | 3.654 on 2026-12-02 | Weaker volume momentum |\n| 5-session ROC of high | -4.431 | -0.086 on 2026-12-02 | Lower recent highs |\n| Bollinger lower band | 174.982 | Close: 176.34 | Near lower band |\n\n**Technically, XLV has a positive long-term positioning but a corrective short-term pattern, with the close near the lower Bollinger band and KDJ %D falling toward the lower part of the scale.**\n\n## News & Sentiment\n\n**News and sentiment evidence is mixed: reported outperformance and defensive appeal are strong, but analyst coverage is absent and regulatory news introduces a specific downside channel.**\n\n- XLV's 2026 performance is the central bull argument. *Supporting evidence: \"The State Street Health Care Select Sector SPDR ETF (XLV) is up 19% year-to-date, nearly tripling the return of the S&P 500.\"* `Sources: fool.com, 2026-11-30`\n- The fund has shown relative resilience in the recent tech-led correction. *Supporting evidence: \"Healthcare stocks, represented by the State Street Health Care Select Sector SPDR ETF (XLV), declined by only about 6% and are currently just 3% below their all-time high.\"* `Sources: fool.com, 2026-12-13`\n- Major healthcare names have contributed materially to the ETF's strength. *Supporting evidence: \"Major healthcare stocks including Eli Lilly, Johnson & Johnson, AbbVie, and Merck have posted double-digit gains in 2026, with year-to-date increases of 31%, 33%, 32%, and 34%, respectively.\"* `Sources: aol.com, 2026-12-01`\n- Sector rotation favors healthcare over technology over the latest three-month window. *Supporting evidence: \"Healthcare stocks have outperformed the S&P 500's information-technology sector by roughly 25 percentage points over the past three months.\"* `Sources: fool.com, 2026-12-14`\n- Regulatory and legislative risk is specific to health insurers and integrated providers. *Supporting evidence: \"The proposed legislation would prohibit health insurers, pharmacy benefit managers, and wholesale drug distributors from owning or controlling health care providers, directly targeting UnitedHealth's vertically integrated model.\"* `Sources: 247wallst.com, 2026-11-17`\n- Sell-side sentiment is not available, and insider activity cannot be assessed. *Supporting evidence: \"No analyst coverage was published as of 2026-12-17.\" and \"Insider transactions: not available for this security.\"* `Sources: Sentiment, 2026-12-17`\n\n| Item | Reported evidence | Direction |\n|---|---|---|\n| XLV 2026 return | Up 19% year-to-date | Positive |\n| Correction resilience | XLV down about 6% vs Nasdaq down nearly 18% | Positive |\n| Major holdings | LLY, JNJ, ABBV, MRK up 31%-34% YTD | Positive |\n| Sector rotation | Healthcare outperformed IT by roughly 25pp over 3 months | Positive |\n| Regulatory risk | Proposed prohibition on insurer/PBM ownership of providers | Negative |\n| Analyst/insider data | No analyst coverage; insider transactions unavailable | Unavailable |\n\n**Sentiment is broadly constructive around healthcare's 2026 outperformance, but the absence of analyst coverage and the specific UnitedHealth-related regulatory risk prevent a clean positive read.**\n\n## Macro\n\n**The macro data through late December 2026 describe a strong but not low-rate environment, which supports healthcare demand while also keeping duration-sensitive valuations under pressure.**\n\n- Real GDP growth is strong. *Supporting evidence: \"GDP Growth % (us.gdp.real_growth_rate.sa; quarterly) | 2026-Q3 (quarter) | 4.3 | Percent Change from Preceding Period.\"* `Sources: Macroeconomic indicators, 2026-Q3`\n- Labor market stress indicators are low. *Supporting evidence: \"Unemployment (us.unemployment_rate.u3.sa; monthly) | 2026-11 (month) | 4 | Percent\" and \"Initial Claims (us.jobless_claims.initial.sa; weekly) | week ending 2026-12-05 | 193,000 | Number.\"* `Sources: Macroeconomic indicators, 2026-11 and week ending 2026-12-05`\n- Inflation expectations remain low, even though long-term yields are high. *Supporting evidence: \"10Y Breakeven Inflation (us.inflation.breakeven.10y; daily) | 2026-12-16 (day) | 2.09 | Percent\" and \"10-Year Treasury (us.treasury.cmt_yield.10y; daily) | 2026-12-15 (day) | 4.84 | Percent.\"* `Sources: Macroeconomic indicators, 2026-12-15/16`\n- Financial conditions are looser than average and stress is below average. *Supporting evidence: \"Financial Conditions (us.financial_conditions.nfci; weekly) | week ending 2026-12-11 | -0.433 | Index | reading: 0 is average conditions; negative is looser than average, positive tighter\" and \"Financial Stress (us.financial_stress.stlfsi4; weekly) | week ending 2026-12-11 | -0.2243 | Index | reading: 0 is average stress; negative is below-average stress, positive above.\"* `Sources: Macroeconomic indicators, week ending 2026-12-11`\n- Consumer spending data are large and current, supporting healthcare utilization and demand. *Supporting evidence: \"Retail Sales (us.retail_sales.total.sa; monthly) | 2026-11 (month) | 748,738 | Millions of Dollars.\"* `Sources: Macroeconomic indicators, 2026-11`\n- The yield curve is positively sloped, which is less contractionary than an inverted curve. *Supporting evidence: \"10Y-2Y Spread (us.treasury.spread.10y_2y; daily) | 2026-12-16 (day) | 0.19 | Percent | reading: the 10-year yield minus the 2-year; negative is an inverted curve.\"* `Sources: Macroeconomic indicators, 2026-12-16`\n\n| Indicator | Value | Period | Read |\n|---|---:|---|---|\n| Real GDP growth | 4.3% | 2026-Q3 | Strong growth |\n| Unemployment | 4% | 2026-11 | Tight labor market |\n| Initial claims | 193,000 | week ending 2026-12-05 | Low labor stress |\n| 10-year Treasury yield | 4.84% | 2026-12-15 | High long-term rate |\n| 10-year breakeven | 2.09% | 2026-12-16 | Low inflation expectation |\n| NFIC financial conditions | -0.433 | week ending 2026-12-11 | Looser than average |\n| Financial stress | -0.2243 | week ending 2026-12-11 | Below-average stress |\n| 10Y-2Y spread | 0.19% | 2026-12-16 | Positively sloped curve |\n\n**The macro backdrop is supportive of healthcare demand and financial stability, but high long-term rates and a strong economy also argue against assuming easy multiple expansion.**\n\n## Dividends\n\n**Dividend income is modest for XLV and is not the main return driver, but it provides a small, observable contribution to 12-month total return.**\n\n- The trailing 12-month cash dividend is 2.55 per share. *Supporting evidence: \"Cash dividends per share with an ex-date in the 12 months to 2026-12-16 (any special dividend included): 0.657 (2025-12-22), 0.595 (2026-03-23), 0.656 (2026-06-22), 0.642 (2026-09-21); 2.55 in all, 1.45% of this close.\"* `Sources: Market data, 2026-12-16`\n- The dividend yield is about 1.45% of the 2026-12-16 close. *Supporting evidence: \"2.55 in all, 1.45% of this close.\"* `Sources: Market data, 2026-12-16`\n- The fund pays quarterly, with four ex-dates shown in the 12-month window. *Supporting evidence: \"0.657 (2025-12-22), 0.595 (2026-03-23), 0.656 (2026-06-22), 0.642 (2026-09-21).\"* `Sources: Market data, 2026-12-16`\n- The income level is well below the short-term Treasury yield cited in news for a comparable income ETF. *Supporting evidence: \"The State Street SPDR Bloomberg 1-3 Month T-Bill ETF (BIL) offers capital preservation and a current yield of around 4.2% but does not participate in market recoveries.\"* `Sources: fool.com, 2026-12-12`\n- Payout sustainability cannot be independently verified from the supplied fundamentals. *Supporting evidence: \"No SEC financial data is available for this security.\"* `Sources: Fundamentals, no period provided`\n\n| Ex-date | Dividend per share |\n|---|---:|\n| 2025-12-22 | 0.657 |\n| 2026-03-23 | 0.595 |\n| 2026-06-22 | 0.656 |\n| 2026-09-21 | 0.642 |\n| 12-month total | 2.55 |\n\n**The dividend supports total return by about 1.45% of price over the trailing 12-month window, but it is too small to carry the investment case by itself.**\n\n## Risk Assessment\n\n**Risk assessment identifies the evidence that could impair XLV: regulatory action against integrated healthcare, concentration in top holdings, valuation premium, technical weakness, and macro-rate sensitivity.**\n\n- Political and regulatory risk is the most specific negative narrative. *Supporting evidence: \"Recent U.S. midterm elections resulted in a shift toward Democrats, raising concerns about increased regulatory scrutiny of pharmaceutical and insurance companies within the healthcare sector.\"* `Sources: News thesis, 2026-12-15; fool.com, 2026-11-30`\n- UnitedHealth provides a concentrated earnings and regulatory vulnerability. *Supporting evidence: \"UnitedHealth Group shares fell 3.54% to $397.44 on Tuesday, hitting a session low of $389.04, while the Health Care Select Sector SPDR Fund (XLV) dropped 0.98%.\"* `Sources: 247wallst.com, 2026-11-17`\n- UnitedHealth's reported earnings charge and Medicare Advantage membership decline add operational stress. *Supporting evidence: \"UnitedHealth's fourth-quarter 2025 report showed GAAP EPS of $0.01, impacted by a $2.88 billion pre-tax charge that included $799 million in cyberattack recovery costs, while full-year 2025 adjusted medical care ratio rose to 88.9% due to CMS funding cuts and rising medical costs.\" and \"Medicare Advantage membership has shrunk by 935,000 since year-end 2025, posing a continued challenge for the insurer.\"* `Sources: News thesis, 2026-12-15; 247wallst.com, 2026-11-17`\n- The ETF's top five holdings are material, making single-name shocks more relevant. *Supporting evidence: \"The top five holdings\u2014Eli Lilly, Johnson & Johnson, AbbVie, Merck, and UnitedHealth Group\u2014account for roughly 44.5% of the ETF.\"* `Sources: fool.com, 2026-11-30`\n- Healthcare trades at a higher forward multiple than technology, which may cap upside if rotation reverses. *Supporting evidence: \"The S&P 500 information technology sector trades at 15.7x expected earnings, while the healthcare sector's forward earnings multiple is 19x.\"* `Sources: fool.com, 2026-12-14`\n- Technicals show a pullback that could become a deeper de-rating if the short-term average breaks lower. *Supporting evidence: \"50-session average close: 181.02; the close is -2.6% against it\" and \"2026-12-16: 27.801.\"* `Sources: Market data, 2026-12-16`\n\n| Risk factor | Supporting evidence | Potential impact |\n|---|---|---|\n| Regulatory/political risk | Democrat shift and proposed break-up legislation | Negative for insurers and integrated providers |\n| UnitedHealth-specific stress | $0.01 GAAP EPS, $2.88 billion charge, 935,000 MA membership decline | Negative for a top holding |\n| Concentration | Top five holdings account for roughly 44.5% | Amplifies single-name shocks |\n| Valuation premium | Healthcare forward multiple 19x vs IT 15.7x | Limits upside if rotation reverses |\n| Technical weakness | Close below 50-session average; KDJ %D at 27.801 | Near-term price pressure |\n| Macro-rate sensitivity | 10-year Treasury at 4.84%; 30-year at 5.24% | Pressure on longer-duration growth valuations |\n\n**The bear case is not broad-based economic weakness; it is concentrated in regulation, UnitedHealth-specific stress, valuation premium, and short-term technical deterioration.**\n\n## Conclusion\n\n**The evidence supports a neutral 12-month total-return stance, with the potential for positive returns if healthcare outperformance persists but meaningful limitations from valuation, technicals, and regulatory risk.**\n\n- Our view, in words, is that the expected 12-month total return is more likely to fall within the -10% to +10% band than to clearly exceed +10%, because XLV has strong reported relative performance but also material limiting factors. *Supporting evidence: \"The State Street Health Care Select Sector SPDR ETF (XLV) is up 19% year-to-date, nearly tripling the return of the S&P 500.\"* `Sources: fool.com, 2026-11-30`\n- The dominant positive drivers are healthcare's relative outperformance and a supportive macro backdrop. *Supporting evidence: \"Healthcare stocks have outperformed the S&P 500's information-technology sector by roughly 25 percentage points over the past three months.\" and \"GDP Growth % (us.gdp.real_growth_rate.sa; quarterly) | 2026-Q3 (quarter) | 4.3 | Percent Change from Preceding Period.\"* `Sources: fool.com, 2026-12-14; Macroeconomic indicators, 2026-Q3`\n- The dominant limiting factors are the higher healthcare forward multiple, the short-term technical pullback, and the absence of fundamental verification. *Supporting evidence: \"The S&P 500 information technology sector trades at 15.7x expected earnings, while the healthcare sector's forward earnings multiple is 19x.\" and \"50-session average close: 181.02; the close is -2.6% against it.\"* `Sources: fool.com, 2026-12-14; Market data, 2026-12-16`\n- The single most important risk that would change the view is legislative or CMS action that materially harms UnitedHealth or other integrated health-care holdings, because the top five names account for roughly 44.5% of the ETF. *Supporting evidence: \"The top five holdings\u2014Eli Lilly, Johnson & Johnson, AbbVie, Merck, and UnitedHealth Group\u2014account for roughly 44.5% of the ETF.\"* `Sources: fool.com, 2026-11-30`\n\n**Net assessment: XLV is a relatively strong 2026 healthcare proxy, but the supplied evidence does not establish a clear >10% 12-month total-return case once valuation, technicals, and regulatory risk are weighed.**",
+ "inputs": {
+  "sources": [
+   {
+    "key": "macro",
+    "state": "read",
+    "as_of": "2026-12-17T10:10:01.291017Z",
+    "coverage": null
+   },
+   {
+    "key": "filings",
+    "state": "absent",
+    "as_of": null,
+    "coverage": null
+   },
+   {
+    "key": "insider",
+    "state": "absent",
+    "as_of": null,
+    "coverage": null
+   },
+   {
+    "key": "analyst",
+    "state": "absent",
+    "as_of": null,
+    "coverage": null
+   },
+   {
+    "key": "financials",
+    "state": "absent",
+    "as_of": null,
+    "coverage": null
+   },
+   {
+    "key": "technicals",
+    "state": "read",
+    "as_of": "2026-12-16",
+    "coverage": null
+   },
+   {
+    "key": "news",
+    "state": "read",
+    "as_of": "2026-12-17T10:10:01.291017Z",
+    "coverage": {
+     "window_days": 30,
+     "items": 6,
+     "read": 6
+    }
+   }
+  ],
+  "thesis": {
+   "revision": "rv_3b64249f5bcc9f8f",
+   "generated_at": "2026-12-15T08:37:10.408359Z"
+  }
+ },
+ "evidence": {
+  "article_ids": [
+   "art_2Dfc",
+   "art_2CFe",
+   "art_2CBA"
+  ],
+  "thesis_revision": "rv_3b64249f5bcc9f8f",
+  "articles": [
+   {
+    "id": "art_2Dfc",
+    "title": "Healthcare Stocks Are Crushing the Market in 2026. History Says December Could Bring More Gains",
+    "publisher": "fool.com",
+    "url": "https://www.fool.com/investing/2026/12/14/healthcare-stocks-are-crushing-the-market-in-2026-history-says-december-could-bring-more-gains/?source=iedfolrf0000001",
+    "published_at": "2026-12-14T10:06:02.000000Z",
+    "listed_at": "2026-12-14T12:15:00.000000Z",
+    "available_at": "2026-12-14T12:25:53.735571Z",
+    "article_time": "2026-12-14T10:06:02.000000Z",
+    "article_time_kind": "published",
+    "field_states": {}
+   },
+   {
+    "id": "art_2CFe",
+    "title": "The Nasdaq Is in Correction. Is Now the Time to Rotate to Healthcare?",
+    "publisher": "aol.com",
+    "url": "https://www.aol.com/articles/nasdaq-correction-now-time-rotate-133902000.html",
+    "published_at": "2026-12-13T13:39:02.000000Z",
+    "listed_at": "2026-12-13T15:45:00.000000Z",
+    "available_at": "2026-12-13T16:32:08.769501Z",
+    "article_time": "2026-12-13T13:39:02.000000Z",
+    "article_time_kind": "published",
+    "field_states": {}
+   },
+   {
+    "id": "art_2CBA",
+    "title": "The Nasdaq Is in Correction. Is Now the Time to Rotate to Healthcare?",
+    "publisher": "fool.com",
+    "url": "https://www.fool.com/investing/2026/12/13/the-nasdaq-is-in-correction-history-says-healthcare-stocks-do-this-next/?source=iedfolrf0000001",
+    "published_at": "2026-12-13T13:19:02.000000Z",
+    "listed_at": "2026-12-13T13:45:00.000000Z",
+    "available_at": "2026-12-13T14:01:09.407031Z",
+    "article_time": "2026-12-13T13:19:02.000000Z",
+    "article_time_kind": "published",
+    "field_states": {}
+   }
+  ],
+  "articles_total": 7
+ },
+ "method": {
+  "model": "tauric",
+  "input_id": "4b7b3b170ad3c14bacbf517f02687e8d18c72e41e4304e717e5d7c8911baf5dd"
+ }
+}

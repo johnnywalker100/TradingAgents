@@ -1,0 +1,73 @@
+{
+ "instrument": {
+  "key": "security:SPY",
+  "name": "State Street SPDR S&P 500 ETF Trust",
+  "currency": "USD",
+  "price_scale": 1,
+  "price_precision": 4,
+  "classification": {
+   "object_kind": "tradable",
+   "asset_class": "equity",
+   "instrument_type": "etf",
+   "underlying_asset_class": "equity",
+   "asset_subclass": null,
+   "registered": true
+  },
+  "venue": "ARCX",
+  "exchange_name": "NYSE Arca",
+  "continuous": null,
+  "listing": {
+   "id": "lst_19",
+   "state": "listed",
+   "last_listed_date": null,
+   "delisting_reason": null
+  },
+  "field_states": {}
+ },
+ "price_basis": "split_dividend_adjusted",
+ "through": "2026-12-16",
+ "last_value": {
+  "value": 696.15,
+  "date": "2026-12-16"
+ },
+ "window": {
+  "bars": 501,
+  "missing": [],
+  "settled_through": "2026-12-15"
+ },
+ "volume_available": true,
+ "rsi": 36.1249,
+ "macd": -12.5192,
+ "macd_signal": -9.8905,
+ "macd_histogram": -2.6287,
+ "stochastic_k": 14.6017,
+ "stochastic_d": 25.1364,
+ "cci": -128.838,
+ "roc": 1.1008,
+ "sma_50": 744.0908,
+ "sma_200": 733.4676,
+ "ema_10": 708.3913,
+ "ema_50": 735.5101,
+ "bb_upper": 750.3786,
+ "bb_middle": 718.0625,
+ "bb_lower": 685.7464,
+ "atr": 12.9223,
+ "atr_5": 12.613,
+ "z_score_75": -2.3307,
+ "pvo": 1.8859,
+ "mfi": 38.6409,
+ "adx": 47.149,
+ "vwma": 713.9059,
+ "ichimoku": {
+  "conversion_line": 711.985,
+  "base_line": 724.895,
+  "span_a": 755.67,
+  "span_b": 757.165,
+  "cloud_top": 757.165,
+  "cloud_bottom": 755.67
+ },
+ "sma50_vs_sma200": "above",
+ "price_vs_sma50": "below",
+ "price_vs_sma200": "below",
+ "field_states": {}
+}

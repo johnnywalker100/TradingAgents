@@ -1,0 +1,518 @@
+{
+ "instrument": {
+  "key": "security:IWM",
+  "name": "iShares Russell 2000 ETF",
+  "currency": "USD",
+  "price_scale": 1,
+  "price_precision": 4,
+  "classification": {
+   "object_kind": "tradable",
+   "asset_class": "equity",
+   "instrument_type": "etf",
+   "underlying_asset_class": "equity",
+   "asset_subclass": null,
+   "registered": true
+  },
+  "venue": "ARCX",
+  "exchange_name": "NYSE Arca",
+  "continuous": null,
+  "listing": {
+   "id": "lst_B",
+   "state": "listed",
+   "last_listed_date": null,
+   "delisting_reason": null
+  },
+  "field_states": {}
+ },
+ "point_in_time": {
+  "known_at": null,
+  "basis": {
+   "content": "current"
+  },
+  "since": null,
+  "recorded_since": null,
+  "complete": null,
+  "evidence": null,
+  "historical_vintages": null,
+  "segments": null,
+  "uncertain": null
+ },
+ "revision": "rv_76733d291c7c24c0",
+ "authorship": "tauric_ai",
+ "content": {
+  "risks": [
+   {
+    "text": "Tudor Investment holds put options on the iShares Russell 2000 ETF covering $8.75 billion of shares, which is the firm's largest bearish position, though analysts suggest these are likely hedges.",
+    "claim_id": "r1",
+    "article_ids": [
+     "art_2ii0"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_77e6ba2dc97e4a64",
+      "item": 0
+     },
+     {
+      "digest": "dg_77e6ba2dc97e4a64",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Higher interest rates pose a risk to small companies, although State Street research suggests the risk is currently manageable as most analysts agree with the Federal Reserve's expectation that interest rates will fall slightly over the next couple of years.",
+    "claim_id": "r2",
+    "article_ids": [
+     "art_2cd7"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_f7611526c98e4dec",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The Federal Reserve raised its benchmark rate by a quarter point to a 4.00% to 4.25% range on December 9 and signaled two more hikes coming in 2027, a move that increases interest expenses for small-cap companies that often carry floating-rate bank debt.",
+    "claim_id": "r3",
+    "article_ids": [
+     "art_2Dri"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_dcfe1dc2fcc84e1e",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The iShares Russell 2000 ETF slid 2.67% over the past month, illustrating that plain index funds still fall with the market during periods of volatility.",
+    "claim_id": "r4",
+    "article_ids": [
+     "art_2n8n"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_a42a2890fad9431c",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Proposed new tariffs on China could raise levies to 40% if talks fail, which could impact broader market sentiment and small-cap performance.",
+    "claim_id": "r5",
+    "article_ids": [
+     "art_2m2m"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_fd6fd09802dc487a",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The VIX closed at about 26 on December 10 after jumping 5.5 points in a single session, indicating elevated volatility that typically leads investors to cut small-cap holdings.",
+    "claim_id": "r6",
+    "article_ids": [
+     "art_2Dri"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_dcfe1dc2fcc84e1e",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "drivers": [
+   {
+    "text": "Market rotation is spreading leadership beyond the AI sector to include energy, value, and small-cap stocks, allowing other market segments to play catch up as the AI-driven trade winds down.",
+    "claim_id": "d1",
+    "article_ids": [
+     "art_1RMN"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_2def4a4bd9424232",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Vanguard research suggests that U.S. value stocks and small caps will outperform growth and large caps over the next 10 and 30 years in the base case scenario where AI gains are widely shared.",
+    "claim_id": "d2",
+    "article_ids": [
+     "art_1Z5d"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_32944668251b4a5a",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "AllianceBernstein analysts forecast that Russell 2000 earnings growth will outpace S&P 500 profits through the second half of 2026 and 2027, with small-cap earnings growth expected to see stronger increases later in the year.",
+    "claim_id": "d3",
+    "article_ids": [
+     "art_2cd7"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_f7611526c98e4dec",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Small-cap stocks are favored over large-cap technology stocks because their sector profile includes nearly half in industrials, consumer cyclicals, and financials, which analysts say transcends AI themes.",
+    "claim_id": "d4",
+    "article_ids": [
+     "art_2cd7"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_f7611526c98e4dec",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "JPMorgan Chase's small and mid-cap strategy has delivered alpha year-to-date, with analysts stating they see little reason to change their relative views on small and mid-caps versus large caps at this juncture.",
+    "claim_id": "d5",
+    "article_ids": [
+     "art_2cd7"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_f7611526c98e4dec",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Institutional investors including PNC Financial Services Group Inc. and Fifth Third Bancorp expanded their IWM holdings in the first quarter, with PNC raising holdings by 6.6% and Fifth Third growing holdings by 61.6%.",
+    "claim_id": "d6",
+    "article_ids": [
+     "art_1Q6T"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_ce7da9fd980d4e29",
+      "item": 1
+     },
+     {
+      "digest": "dg_ce7da9fd980d4e29",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2026-12-14",
+    "text": "The G20 Leaders' Summit in Miami runs December 14 to 15, with markets watching for news on a U.S.-China trade truce, AI chips, and critical minerals.",
+    "timing_stated": "December 14 to 15",
+    "timing_status": "past"
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Oracle is scheduled to report earnings after the close on December 14, which will test the AI spending narrative.",
+    "timing_stated": "after the close on December 14",
+    "timing_status": "past"
+   }
+  ],
+  "narrative": "IWM, the iShares Russell 2000 ETF, rose 1% on Wednesday, closing near the day's highs after an early dip, while the Invesco QQQ Trust (QQQ) led the broader rebound with a 2.3% gain. The rally was driven largely by big technology names, specifically chip stocks, following a memory deal between Micron Technology and Apple, while the 10-year yield rose to about 4.89% despite a survey of business activity falling to a nine-month low. Market breadth remained weak at approximately 51% positive, with new lows expanding to nearly 700 names from 625 on Tuesday, despite the index-level recovery. The fund's near-term trajectory remains influenced by the Federal Reserve's December 9 decision to raise rates to a 4.00% to 4.25% range and signal two more hikes in 2027, a move that increases interest expenses for small-cap companies.",
+  "open_questions": [
+   "Whether Tudor Investment's $8.75 billion put position on IWM represents a hedge or an outright bearish bet.",
+   "How the Federal Reserve's signaled two more rate hikes in 2027 will impact small-cap valuations and borrowing costs.",
+   "Whether the current market rotation away from AI and large-cap tech will persist or reverse in the coming quarters.",
+   "The impact of proposed new tariffs on China on broader market sentiment and small-cap earnings."
+  ],
+  "instruments": []
+ },
+ "superseded": false,
+ "evidence": {
+  "digests": [
+   "dg_ce7da9fd980d4e29",
+   "dg_2def4a4bd9424232",
+   "dg_32944668251b4a5a",
+   "dg_94fb25aae93e4fd2",
+   "dg_f7611526c98e4dec",
+   "dg_77e6ba2dc97e4a64",
+   "dg_fd6fd09802dc487a",
+   "dg_a42a2890fad9431c",
+   "dg_dcfe1dc2fcc84e1e",
+   "dg_5acfb279e70f48d6"
+  ],
+  "cutoff_at": "2026-12-17T08:28:29.818276Z"
+ },
+ "articles": [
+  {
+   "id": "art_2ii0",
+   "title": "These Billionaire Investors Made Big Bets Against Tech Stocks. Should You Worry?",
+   "publisher": "fool.com",
+   "url": "https://www.fool.com/investing/2026/11/24/these-billionaire-investors-made-big-bets-against-tech-stocks-should-you-worry/?source=iedfolrf0000001",
+   "published_at": "2026-11-25T00:48:26.000000Z",
+   "listed_at": "2026-11-25T02:00:00.000000Z",
+   "available_at": "2026-11-25T02:25:59.592768Z",
+   "article_time": "2026-11-25T00:48:26.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2cd7",
+   "title": "If You Have $1,000 to Invest Right Now, Here's the 1 ETF I'd Buy Without a Second Thought",
+   "publisher": "fool.com",
+   "url": "https://www.fool.com/investing/2026/11/19/if-you-have-1000-to-invest-right-now-heres-the-1-etf-id-buy-without-a-second-thought/?source=iedfolrf0000001",
+   "published_at": "2026-11-19T16:53:02.000000Z",
+   "listed_at": "2026-11-19T17:45:00.000000Z",
+   "available_at": "2026-11-19T18:12:02.216168Z",
+   "article_time": "2026-11-19T16:53:02.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2Dri",
+   "title": "Russell 2000 Today: What Small-Cap Investors Need to Know Before the Opening Bell",
+   "publisher": "247wallst.com",
+   "url": "https://247wallst.com/investing/2026/12/14/russell-2000-today-what-small-cap-investors-need-to-know-before-the-opening-bell-3/",
+   "published_at": "2026-12-14T14:17:56.000000Z",
+   "listed_at": "2026-12-14T15:15:00.000000Z",
+   "available_at": "2026-12-14T15:42:31.923972Z",
+   "article_time": "2026-12-14T14:17:56.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2n8n",
+   "title": "Bought a Fund at 65 Without Realizing It Was Leveraged? These 3 ETFs Give You the Same Market Without the Daily Reset",
+   "publisher": "247wallst.com",
+   "url": "https://247wallst.com/investing/etf/2026/11/30/bought-a-fund-at-65-without-realizing-it-was-leveraged-these-3-etfs-give-you-the-same-market-without-the-daily-reset/",
+   "published_at": "2026-11-30T22:43:37.000000Z",
+   "listed_at": "2026-11-30T23:15:00.000000Z",
+   "available_at": "2026-11-30T23:59:29.494783Z",
+   "article_time": "2026-11-30T22:43:37.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2m2m",
+   "title": "AI Bubble Burst Is The Headline, But Not In The Fundamentals",
+   "publisher": "zerohedge.com",
+   "url": "http://www.zerohedge.com/markets/ai-bubble-burst-headline-not-fundamentals",
+   "published_at": "2026-11-29T15:55:00.000000Z",
+   "listed_at": "2026-11-29T18:15:00.000000Z",
+   "available_at": "2026-11-29T18:59:34.607865Z",
+   "article_time": "2026-11-29T15:55:00.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_1RMN",
+   "title": "Liz Ann Sonders Says \"Rotation Is the New Momentum Trade.\" Here's Where Money Could Move Next",
+   "publisher": "247wallst.com",
+   "url": "https://247wallst.com/investing/2026/11/05/liz-ann-sonders-says-rotation-is-the-new-momentum-trade-heres-where-money-could-move-next/",
+   "published_at": "2026-11-05T14:19:49.000000Z",
+   "listed_at": "2026-11-05T14:45:00.000000Z",
+   "available_at": "2026-11-05T15:46:17.901673Z",
+   "article_time": "2026-11-05T14:19:49.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_1Z5d",
+   "title": "3 Possible Paths Forward for AI Stocks (Bull Case, Bear Case, Base Case) -- and How to Invest for Each",
+   "publisher": "fool.com",
+   "url": "https://www.fool.com/investing/2026/11/11/3-possible-paths-forward-for-ai-stocks-bull-case-b/?source=iedfolrf0000001",
+   "published_at": "2026-11-11T19:04:09.000000Z",
+   "listed_at": "2026-11-11T20:30:00.000000Z",
+   "available_at": "2026-11-11T20:56:14.981572Z",
+   "article_time": "2026-11-11T19:04:09.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_1Q6T",
+   "title": "4,963 Shares in iShares Russell 2000 ETF $IWM Purchased by First Nebraska Trust Co",
+   "publisher": "tickerreport.com",
+   "url": "https://www.tickerreport.com/banking-finance/13648690/4963-shares-in-ishares-russell-2000-etf-iwm-purchased-by-first-nebraska-trust-co.html",
+   "published_at": "2026-11-04T05:43:36.000000Z",
+   "listed_at": "2026-11-04T10:00:00.000000Z",
+   "available_at": "2026-11-04T10:04:46.851874Z",
+   "article_time": "2026-11-04T05:43:36.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  }
+ ],
+ "digest_items": [
+  {
+   "digest": "dg_77e6ba2dc97e4a64",
+   "item": 0,
+   "text": "Tudor Investment's put options on the iShares Russell 2000 ETF cover $8.75 billion of shares, making it the firm's largest bearish position.",
+   "digest_date": "2026-11-25",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:IWM"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_77e6ba2dc97e4a64",
+   "item": 2,
+   "text": "Analysts suggest these positions are likely hedges rather than outright bets against tech, and the data is nearly two months old.",
+   "digest_date": "2026-11-25",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:IWM"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_f7611526c98e4dec",
+   "item": 3,
+   "text": "State Street research suggests that while higher interest rates pose a risk to small companies, the risk is currently manageable, as most analysts agree with the Federal Reserve's expectation that interest rates will fall slightly over the next couple of years.",
+   "digest_date": "2026-11-20",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:IWM"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_dcfe1dc2fcc84e1e",
+   "item": 1,
+   "text": "The Federal Reserve raised its benchmark rate by a quarter point to a 4.00% to 4.25% range on December 9 and signaled two more hikes coming in 2027, a move that increases interest expenses for small-cap companies that often carry floating-rate bank debt.",
+   "digest_date": "2026-12-15",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:IWM"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_a42a2890fad9431c",
+   "item": 2,
+   "text": "The iShares Russell 2000 ETF (IWM) slid 2.67% over the past month, illustrating that plain index funds still fall with the market.",
+   "digest_date": "2026-12-01",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:IWM"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_fd6fd09802dc487a",
+   "item": 3,
+   "text": "Markets now price a 94% probability of a Federal Reserve rate hike in December, with the 10-year Treasury yield finishing near 4.93% and the dollar index pushing to 104.02.",
+   "digest_date": "2026-11-30",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:IWM"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_dcfe1dc2fcc84e1e",
+   "item": 2,
+   "text": "The VIX closed at about 26 on December 10 after jumping 5.5 points in a single session, indicating elevated volatility that typically leads investors to cut small-cap holdings.",
+   "digest_date": "2026-12-15",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:IWM"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_2def4a4bd9424232",
+   "item": 0,
+   "text": "Liz Ann Sonders argues that market rotation is the new momentum trade, with leadership spreading beyond the AI sector to include energy, value, and small-cap stocks, noting that enough improvement in breadth allows other market segments to play catch up even as the AI-driven trade winds down.",
+   "digest_date": "2026-11-05",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:IWM"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_32944668251b4a5a",
+   "item": 0,
+   "text": "Vanguard research suggests that U.S. value stocks and small caps will outperform growth and large caps over the next 10 and 30 years as AI gains are widely shared, a scenario described as the base case for AI stocks.",
+   "digest_date": "2026-11-11",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:IWM"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_f7611526c98e4dec",
+   "item": 0,
+   "text": "AllianceBernstein analysts forecast that Russell 2000 earnings growth will outpace S&P 500 profits through the second half of 2026 and 2027, noting that small-cap earnings growth is expected to trail larger-caps in 2026 but see stronger increases later in the year.",
+   "digest_date": "2026-11-20",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:IWM"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_f7611526c98e4dec",
+   "item": 2,
+   "text": "Small-cap stocks are favored over large-cap technology stocks because their sector profile includes nearly half in industrials, consumer cyclicals, and financials, which analysts say transcends AI themes.",
+   "digest_date": "2026-11-20",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:IWM"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_f7611526c98e4dec",
+   "item": 1,
+   "text": "JPMorgan Chase's small and mid-cap strategy has delivered alpha year-to-date, with analysts stating they see little reason to change their relative views on small and mid-caps versus large caps at this juncture.",
+   "digest_date": "2026-11-20",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:IWM"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_ce7da9fd980d4e29",
+   "item": 1,
+   "text": "PNC Financial Services Group Inc. raised its IWM holdings by 6.6% in the first quarter to 3,187,467 shares, a position valued at $790,492,000.",
+   "digest_date": "2026-11-04",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:IWM"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_ce7da9fd980d4e29",
+   "item": 2,
+   "text": "Fifth Third Bancorp grew its IWM holdings by 61.6% in the first quarter to 957,068 shares, valued at $237,353,000.",
+   "digest_date": "2026-11-04",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:IWM"
+   },
+   "field_states": {}
+  }
+ ],
+ "generated_at": "2026-12-17T08:28:48.828222Z",
+ "field_states": {}
+}

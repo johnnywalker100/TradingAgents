@@ -1,0 +1,73 @@
+{
+ "instrument": {
+  "key": "security:XLK",
+  "name": "State Street Technology Select Sector SPDR ETF",
+  "currency": "USD",
+  "price_scale": 1,
+  "price_precision": 4,
+  "classification": {
+   "object_kind": "tradable",
+   "asset_class": "equity",
+   "instrument_type": "etf",
+   "underlying_asset_class": "equity",
+   "asset_subclass": null,
+   "registered": true
+  },
+  "venue": "ARCX",
+  "exchange_name": "NYSE Arca",
+  "continuous": null,
+  "listing": {
+   "id": "lst_1q",
+   "state": "listed",
+   "last_listed_date": null,
+   "delisting_reason": null
+  },
+  "field_states": {}
+ },
+ "price_basis": "split_dividend_adjusted",
+ "through": "2026-12-16",
+ "last_value": {
+  "value": 156.53,
+  "date": "2026-12-16"
+ },
+ "window": {
+  "bars": 501,
+  "missing": [],
+  "settled_through": "2026-12-15"
+ },
+ "volume_available": true,
+ "rsi": 43.5455,
+ "macd": -4.6578,
+ "macd_signal": -4.8174,
+ "macd_histogram": 0.1596,
+ "stochastic_k": 22.7688,
+ "stochastic_d": 26.4742,
+ "cci": -75.4365,
+ "roc": 2.9803,
+ "sma_50": 172.6548,
+ "sma_200": 172.6557,
+ "ema_10": 156.9619,
+ "ema_50": 168.8462,
+ "bb_upper": 168.3552,
+ "bb_middle": 158.896,
+ "bb_lower": 149.4368,
+ "atr": 5.5644,
+ "atr_5": 5.0277,
+ "z_score_75": -1.4681,
+ "pvo": -2.8193,
+ "mfi": 47.3411,
+ "adx": 20.1073,
+ "vwma": 158.1963,
+ "ichimoku": {
+  "conversion_line": 157.46,
+  "base_line": 162.29,
+  "span_a": 179.77,
+  "span_b": 182.695,
+  "cloud_top": 182.695,
+  "cloud_bottom": 179.77
+ },
+ "sma50_vs_sma200": "below",
+ "price_vs_sma50": "below",
+ "price_vs_sma200": "below",
+ "field_states": {}
+}

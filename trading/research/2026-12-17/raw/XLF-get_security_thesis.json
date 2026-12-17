@@ -1,0 +1,235 @@
+{
+ "instrument": {
+  "key": "security:XLF",
+  "name": "State Street Financial Select Sector SPDR ETF",
+  "currency": "USD",
+  "price_scale": 1,
+  "price_precision": 4,
+  "classification": {
+   "object_kind": "tradable",
+   "asset_class": "equity",
+   "instrument_type": "etf",
+   "underlying_asset_class": "equity",
+   "asset_subclass": null,
+   "registered": true
+  },
+  "venue": "ARCX",
+  "exchange_name": "NYSE Arca",
+  "continuous": null,
+  "listing": {
+   "id": "lst_1o",
+   "state": "listed",
+   "last_listed_date": null,
+   "delisting_reason": null
+  },
+  "field_states": {}
+ },
+ "point_in_time": {
+  "known_at": null,
+  "basis": {
+   "content": "current"
+  },
+  "since": null,
+  "recorded_since": null,
+  "complete": null,
+  "evidence": null,
+  "historical_vintages": null,
+  "segments": null,
+  "uncertain": null
+ },
+ "revision": "rv_47c12c0637403045",
+ "authorship": "tauric_ai",
+ "content": {
+  "risks": [
+   {
+    "text": "Bank stocks like Bank of America and Wells Fargo have seen only modest gains due to tepid loan demand.",
+    "claim_id": "r1",
+    "article_ids": [
+     "art_22QU",
+     "art_22FO"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_a12c3ad9c5a94c7d",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "A survey by IntraFi indicates that 83% of bank executives expect the economy to remain the same or worsen over the next 12 months, creating uncertainty for loan demand and potential losses.",
+    "claim_id": "r2",
+    "article_ids": [
+     "art_22QU",
+     "art_22FO"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_a12c3ad9c5a94c7d",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Market volatility in the tech sector, including a near-6% slide in NVIDIA shares and a 17% drop in Analog Devices, creates a mixed backdrop for the financial sector's exposure to corporate earnings and credit conditions.",
+    "claim_id": "r3",
+    "article_ids": [
+     "art_2jAo"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_776d1a77f5274e23",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "drivers": [
+   {
+    "text": "Insurance stocks within XLF are benefiting from higher interest rates, driving the ETF's nearly 10% gain from 2025's closing price.",
+    "claim_id": "d1",
+    "article_ids": [
+     "art_22QU",
+     "art_22FO"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_a12c3ad9c5a94c7d",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "US stocks rallied following a Democratic sweep of both chambers of Congress, with the Dow Jones Industrial Average rising 3% for its best single-day performance since April 2025.",
+    "claim_id": "d2",
+    "article_ids": [
+     "art_1QXP"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_dbd7b9c31da94eff",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "catalysts": [],
+  "narrative": "XLF has gained nearly 10% from its 2025 closing price, driven primarily by insurance stocks benefiting from higher interest rates, while bank stocks have seen only modest gains due to tepid loan demand. The ETF's performance is set against a backdrop of a recent broad market rally following a Democratic sweep of Congress, but faces headwinds from bank executive pessimism regarding the economy and ongoing volatility in the tech sector.",
+  "open_questions": [
+   "How will the expectation of a stagnant or worsening economy, held by 83% of bank executives, impact loan demand and potential losses for bank stocks within XLF over the next 12 months?",
+   "Will the current AI trade represent a dip or a cycle end, and how will this affect broader market sentiment and financial sector stability?"
+  ],
+  "instruments": []
+ },
+ "superseded": false,
+ "evidence": {
+  "digests": [
+   "dg_dbd7b9c31da94eff",
+   "dg_a12c3ad9c5a94c7d",
+   "dg_776d1a77f5274e23"
+  ],
+  "cutoff_at": "2026-12-03T16:49:15.395626Z"
+ },
+ "articles": [
+  {
+   "id": "art_22QU",
+   "title": "Where These 4 Sector ETFs Stand Heading Into Year-End",
+   "publisher": "fool.com",
+   "url": "https://www.fool.com/investing/2026/11/13/where-these-4-sector-etfs-stand-heading-into-year/",
+   "published_at": "2026-11-13T15:43:00.000000Z",
+   "listed_at": "2026-11-13T18:45:00.000000Z",
+   "available_at": "2026-11-13T22:55:57.565594Z",
+   "article_time": "2026-11-13T15:43:00.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_22FO",
+   "title": "Where These 4 Sector ETFs Stand Heading Into Year-End",
+   "publisher": "aol.com",
+   "url": "https://www.aol.com/articles/where-4-sector-etfs-stand-160300000.html",
+   "published_at": "2026-11-13T16:03:00.000000Z",
+   "listed_at": "2026-11-13T16:45:00.000000Z",
+   "available_at": "2026-11-13T20:28:45.180890Z",
+   "article_time": "2026-11-13T16:03:00.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2jAo",
+   "title": "Anthropic rises 6.1% after-hours as AI sector rallies",
+   "publisher": "247wallst.com",
+   "url": "https://247wallst.com/cards/anthropic-ant-enriched-price-move-01m8aafsfb7yjs7nsx7vgrznpt",
+   "published_at": "2026-11-25T21:40:14.000000Z",
+   "listed_at": "2026-11-25T22:45:00.000000Z",
+   "available_at": "2026-11-25T22:44:52.170783Z",
+   "article_time": "2026-11-25T21:40:14.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_1QXP",
+   "title": "Stock market today: Dow rallies 1,500 points, S&P 500 and Nasdaq gain after Democrats win control of Congress",
+   "publisher": "yahoo.com",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-rallies-1500-points-sp-500-nasdaq-midterm-elections-democrats-sweep-201207340.html",
+   "published_at": "2026-11-04T21:07:50.000000Z",
+   "listed_at": "2026-11-04T21:15:00.000000Z",
+   "available_at": "2026-11-04T21:26:11.242930Z",
+   "article_time": "2026-11-04T21:07:50.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  }
+ ],
+ "digest_items": [
+  {
+   "digest": "dg_a12c3ad9c5a94c7d",
+   "item": 0,
+   "text": "The State Street Financial Select Sector SPDR ETF (XLF) is up nearly 10% from 2025's closing price, driven primarily by insurance stocks benefiting from higher interest rates, while bank stocks like Bank of America and Wells Fargo have seen only modest gains due to tepid loan demand.",
+   "digest_date": "2026-11-13",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLF"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_a12c3ad9c5a94c7d",
+   "item": 1,
+   "text": "A survey by IntraFi indicates that 83% of bank executives expect the economy to remain the same or worsen over the next 12 months, creating uncertainty for loan demand and potential losses.",
+   "digest_date": "2026-11-13",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLF"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_776d1a77f5274e23",
+   "item": 0,
+   "text": "Market volatility in the tech sector, including a near-6% slide in NVIDIA shares described as healthy profit-taking after a 31% gain, and a 17% drop in Analog Devices, creates a mixed backdrop for the financial sector's exposure to corporate earnings and credit conditions.",
+   "digest_date": "2026-11-27",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLF"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_dbd7b9c31da94eff",
+   "item": 0,
+   "text": "US stocks rallied on Wednesday following a Democratic sweep of both chambers of Congress, with the Dow Jones Industrial Average rising 3% (over 1,500 points) for its best single-day performance since April 2025.",
+   "digest_date": "2026-11-04",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLF"
+   },
+   "field_states": {}
+  }
+ ],
+ "generated_at": "2026-12-03T16:49:25.315003Z",
+ "field_states": {}
+}

@@ -1,0 +1,73 @@
+{
+ "instrument": {
+  "key": "security:XLV",
+  "name": "State Street Health Care Select Sector SPDR ETF",
+  "currency": "USD",
+  "price_scale": 1,
+  "price_precision": 4,
+  "classification": {
+   "object_kind": "tradable",
+   "asset_class": "equity",
+   "instrument_type": "etf",
+   "underlying_asset_class": "equity",
+   "asset_subclass": null,
+   "registered": true
+  },
+  "venue": "ARCX",
+  "exchange_name": "NYSE Arca",
+  "continuous": null,
+  "listing": {
+   "id": "lst_1u",
+   "state": "listed",
+   "last_listed_date": null,
+   "delisting_reason": null
+  },
+  "field_states": {}
+ },
+ "price_basis": "split_dividend_adjusted",
+ "through": "2026-12-16",
+ "last_value": {
+  "value": 176.34,
+  "date": "2026-12-16"
+ },
+ "window": {
+  "bars": 501,
+  "missing": [],
+  "settled_through": "2026-12-15"
+ },
+ "volume_available": true,
+ "rsi": 38.6076,
+ "macd": -1.0016,
+ "macd_signal": 0.0451,
+ "macd_histogram": -1.0467,
+ "stochastic_k": 17.4486,
+ "stochastic_d": 27.8012,
+ "cci": -165.5741,
+ "roc": 0.2558,
+ "sma_50": 181.0204,
+ "sma_200": 162.2611,
+ "ema_10": 179.8814,
+ "ema_50": 179.736,
+ "bb_upper": 187.7879,
+ "bb_middle": 181.385,
+ "bb_lower": 174.9821,
+ "atr": 3.226,
+ "atr_5": 3.1217,
+ "z_score_75": -0.0656,
+ "pvo": 1.0966,
+ "mfi": 25.7929,
+ "adx": 19.1615,
+ "vwma": 180.9964,
+ "ichimoku": {
+  "conversion_line": 180.045,
+  "base_line": 182.44,
+  "span_a": 181.725,
+  "span_b": 178.4003,
+  "cloud_top": 181.725,
+  "cloud_bottom": 178.4003
+ },
+ "sma50_vs_sma200": "above",
+ "price_vs_sma50": "below",
+ "price_vs_sma200": "above",
+ "field_states": {}
+}

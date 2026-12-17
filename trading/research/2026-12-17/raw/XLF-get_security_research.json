@@ -1,0 +1,114 @@
+{
+ "object": "research.shared_report",
+ "instrument": {
+  "key": "security:XLF",
+  "name": "State Street Financial Select Sector SPDR ETF",
+  "currency": "USD",
+  "price_scale": 1,
+  "price_precision": 4,
+  "classification": {
+   "object_kind": "tradable",
+   "asset_class": "equity",
+   "instrument_type": "etf",
+   "underlying_asset_class": "equity",
+   "asset_subclass": null,
+   "registered": true
+  },
+  "venue": "ARCX",
+  "exchange_name": "NYSE Arca",
+  "continuous": null,
+  "listing": {
+   "id": "lst_1o",
+   "state": "listed",
+   "last_listed_date": null,
+   "delisting_reason": null
+  },
+  "field_states": {}
+ },
+ "authorship": "tauric_ai",
+ "data_session": "2026-12-16",
+ "prepared_for": "2026-12-17",
+ "generated_at": "2026-12-17T10:19:51.619007Z",
+ "known_at": "2026-12-17T10:08:19.695891Z",
+ "stance": "neutral",
+ "report": "## Technical Analysis\n\n**The technical picture for ARCX:XLF (referred to as XLF in the supplied news) is a mix of a weakened intermediate trend and near-term oversold readings, based on the price history and oscillators supplied through 2026-12-16.**\n\n- The share price has lost momentum over the recent two weeks. It closed below both the 50-session and 200-session average closes. *Supporting evidence: \"As of the close on 2026-12-16: close 53.15.\" and \"50-session average close: 56.16; the close is -5.4% against it\"; \"200-session average close: 54.10; the close is -1.8% against it\"* `Sources: Current market facts, 2026-12-16`\n- The pullback is material relative to the 52-week range. The security is 10.2% below its closing high and 12.0% above its closing low. *Supporting evidence: \"52-week closing low 47.48 (2026-03-27) and closing high 59.20 (2026-11-04); the close is -10.2% against the closing high and +12.0% against the closing low\"* `Sources: Current market facts, 2026-12-16`\n- Short-term oscillators are near low readings. This can set up a technical rebound, but it does not by itself confirm a trend change. *Supporting evidence: \"KDJ %D: 2026-12-16: 18.409\" and \"MFI (6): 2026-12-16: 14.136\", where MFI \"below 20 marks short-term extremes\"* `Sources: KDJ %D, 2026-12-16; MFI (6), 2026-12-16`\n- The close is very near the lower Bollinger band. It is also below the 14-session volume-weighted average, which means recent price action has been weak on a volume-adjusted basis. *Supporting evidence: \"Bollinger lower band: 2026-12-16: 52.991\" and \"VWMA (14): 2026-12-16: 55.282\"* `Sources: Bollinger lower band, 2026-12-16; VWMA (14), 2026-12-16`\n- Volatility remains moderate based on the ATR value. The recent high-volume down session adds evidence of selling pressure. *Supporting evidence: \"ATR (14): 2026-12-16: 0.933\" and \"2026-12-15 53.63 53.67 52.79 52.81 79.9M\"* `Sources: ATR (14), 2026-12-16; Market data, 2026-12-15`\n\n| Metric | 2026-12-16 value | Technical signal |\n|---|---:|---|\n| Close | 53.15 | -5.4% vs 50-session average; -1.8% vs 200-session average |\n| 52-week closing range | 47.48 to 59.20 | -10.2% from high; +12.0% from low |\n| KDJ %D | 18.409 | Near low readings |\n| MFI (6) | 14.136 | Below 20 short-term extreme |\n| Bollinger lower band | 52.991 | Close near lower band |\n| VWMA (14) | 55.282 | Close below VWMA |\n| ATR (14) | 0.933 | Moderate daily range |\n\n**Technically, XLF is weak enough to limit a high-conviction buy case, but oversold momentum metrics create a possible mean-reversion setup if broader financials stabilize.**\n\n## Macro Environment\n\n**The macro input shows a still-expanding economy with elevated rates, a supportive setting for financial-sector income, while mortgage rates and volatility introduce caution.**\n\n- Growth data support financial-sector activity. The supplied quarterly GDP growth figure is 4.3%. *Supporting evidence: \"GDP Growth % (us.gdp.real_growth_rate.sa; quarterly) | 2026-Q3 (quarter) | 4.3 | Percent Change from Preceding Period\"* `Sources: Macroeconomic indicators, 2026-Q3`\n- The labor market is not showing acute stress. Unemployment is 4% and initial jobless claims are 193,000. *Supporting evidence: \"Unemployment (us.unemployment_rate.u3.sa; monthly) | 2026-11 (month) | 4 | Percent\" and \"Initial Claims (us.jobless_claims.initial.sa; weekly) | week ending 2026-12-05 | 193,000 | Number\"* `Sources: Macroeconomic indicators, 2026-11; Macroeconomic indicators, week ending 2026-12-05`\n- The policy-rate and yield-curve backdrop supports the rate-sensitive financial sector. The 10Y-3M spread is positive while the Fed funds monthly average is 3.88%. *Supporting evidence: \"Fed Funds Rate (us.fed_funds.effective_rate.monthly_avg; monthly) | 2026-11 (month) | 3.88 | Percent\", \"10-Year Treasury (us.treasury.cmt_yield.10y; daily) | 2026-12-15 (day) | 4.84 | Percent\", and \"10Y-3M Spread (us.treasury.spread.10y_3m; daily) | 2026-12-16 (day) | 0.51 | Percent\"* `Sources: Macroeconomic indicators, 2026-11; 2026-12-15; 2026-12-16`\n- Financial stress is below average, but credit spreads and volatility are not negligible. High-yield spreads are 3.91% and VIX is 23.77. *Supporting evidence: \"Financial Conditions (us.financial_conditions.nfci; weekly) | week ending 2026-12-11 | -0.433\", \"Financial Stress (us.financial_stress.stlfsi4; weekly) | week ending 2026-12-11 | -0.2243\", \"High Yield Spread (us.corporate.oas.high_yield; daily) | 2026-12-15 (day) | 3.91 | Percent\", and \"Cboe Volatility Index (us.volatility_index.vix; daily) | 2026-12-16 (day) | 23.77\"* `Sources: Macroeconomic indicators, week ending 2026-12-11; 2026-12-15; 2026-12-16`\n- Inflation expectations are near 2%, while mortgage rates remain elevated. That is a mixed backdrop for housing-sensitive financial names. *Supporting evidence: \"5Y Breakeven Inflation (us.inflation.breakeven.5y; daily) | 2026-12-16 (day) | 2.07 | Percent\", \"10Y Breakeven Inflation (us.inflation.breakeven.10y; daily) | 2026-12-16 (day) | 2.09 | Percent\", and \"30Y Mortgage Rate (us.mortgage_rate.fixed_30y; weekly) | week ending 2026-12-10 | 7.23 | Percent\"* `Sources: Macroeconomic indicators, 2026-12-16; week ending 2026-12-10`\n\n| Indicator | Period | Value |\n|---|---|---:|\n| GDP Growth % | 2026-Q3 | 4.3% |\n| Unemployment | 2026-11 | 4% |\n| Fed Funds Rate, monthly avg | 2026-11 | 3.88% |\n| 10-Year Treasury | 2026-12-15 | 4.84% |\n| 10Y-3M Spread | 2026-12-16 | 0.51 |\n| 30Y Mortgage Rate | week ending 2026-12-10 | 7.23% |\n| Cboe Volatility Index | 2026-12-16 | 23.77 |\n\n**Macro fundamentals are not a bear-case by themselves; they support insurance and bank revenue, but they do not remove credit-cycle risk.**\n\n## Sector & News Catalysts\n\n**Because no company-level financial statements are provided, the sector case relies on the news thesis, which positions XLF as a financial-sector vehicle with insurance and bank components.**\n\n- The main bullish catalyst is insurance outperformance from higher interest rates. This is also the stated driver of XLF's nearly 10% gain from its 2025 close. *Supporting evidence: \"XLF has gained nearly 10% from its 2025 closing price, driven primarily by insurance stocks benefiting from higher interest rates, while bank stocks have seen only modest gains due to tepid loan demand.\"* `Sources: News thesis, 2026-12-03; fool.com, 2026-11-13; aol.com, 2026-11-13`\n- A political catalyst provided a broad market bid in late 2026. The Dow's 3% gain improved the sentiment backdrop for financial equities. *Supporting evidence: \"US stocks rallied following a Democratic sweep of both chambers of Congress, with the Dow Jones Industrial Average rising 3% for its best single-day performance since April 2025.\"* `Sources: News thesis, 2026-12-03; yahoo.com, 2026-11-04`\n- The key bearish catalyst is weak bank loan demand. Bank executives are also pessimistic about the next 12 months, which raises credit-loss uncertainty. *Supporting evidence: \"bank stocks have seen only modest gains due to tepid loan demand\" and \"A survey by IntraFi indicates that 83% of bank executives expect the economy to remain the same or worsen over the next 12 months, creating uncertainty for loan demand and potential losses.\"* `Sources: News thesis, 2026-12-03; fool.com, 2026-11-13; aol.com, 2026-11-13`\n- Tech-sector volatility creates a mixed backdrop for financials. It matters because it can affect corporate earnings, credit conditions, and broader risk appetite. *Supporting evidence: \"Market volatility in the tech sector, including a near-6% slide in NVIDIA shares and a 17% drop in Analog Devices, creates a mixed backdrop for the financial sector's exposure to corporate earnings and credit conditions.\"* `Sources: News thesis, 2026-12-03; 247wallst.com, 2026-11-25`\n- An AI-sector rally appears in the news file, but it is not directly tied to XLF. It should be treated as broader market sentiment rather than a financial-sector catalyst. *Supporting evidence: \"Anthropic shares rose 6.14% in after-hours trading, moving from an open of $78 to $82.79, amid a broad rally in the AI sector.\" and \"The rally was driven by a report of a record $132 billion AI backlog at Dell\"* `Sources: News, 2026-11-25`\n\n| Theme | News evidence | Implication |\n|---|---|---|\n| Insurance benefit from rates | XLF gained nearly 10% from 2025 close on insurance strength | Positive |\n| Bank loan demand | Bank stocks modest; 83% of bank executives pessimistic | Negative |\n| Political/market rally | Dow rose 3% after Democratic sweep | Positive sentiment |\n| Tech volatility | NVIDIA near-6% slide; Analog Devices 17% drop | Mixed |\n| AI sector rally | Dell $132 billion AI backlog; Anthropic 6.14% after-hours | Broad market only |\n\n**News supports a two-speed financial sector: insurance can keep outperforming, while banks may underperform unless loan demand stabilizes.**\n\n## Dividends\n\n**The distribution data are explicit, but the fundamental data needed to judge payout durability are unavailable.**\n\n- The trailing 12-month dividend is modest in yield. It totals $0.826 per share, or 1.55% of the close. *Supporting evidence: \"Cash dividends per share with an ex-date in the 12 months to 2026-12-16 (any special dividend included): 0.191 (2025-12-22), 0.251 (2026-03-23), 0.187 (2026-06-22), 0.197 (2026-09-21); 0.826 in all, 1.55% of this close\"* `Sources: Current market facts, 2026-12-16`\n- The payment pattern is quarterly and stable in magnitude. No special dividend is reported in the 12-month distribution list. *Supporting evidence: \"0.191 (2025-12-22), 0.251 (2026-03-23), 0.187 (2026-06-22), 0.197 (2026-09-21)\"* `Sources: Current market facts, 2026-12-16`\n- The yield is below short-term Treasury yields. That makes income a secondary contributor to expected return rather than the main driver. *Supporting evidence: \"1.55% of this close\" and \"1-Month Treasury (us.treasury.cmt_yield.1mo; daily) | 2026-12-15 (day) | 4.3 | Percent\"* `Sources: Current market facts, 2026-12-16; Macroeconomic indicators, 2026-12-15`\n- Sustainability cannot be assessed from the supplied data. SEC financials and filings are unavailable. *Supporting evidence: \"No SEC financial data is available for this security.\" and \"No SEC filings are available for this security.\"* `Sources: Fundamentals, available data`\n\n| Ex-date | DPS |\n|---|---:|\n| 2025-12-22 | 0.191 |\n| 2026-03-23 | 0.251 |\n| 2026-06-22 | 0.187 |\n| 2026-09-21 | 0.197 |\n| 12-month total | 0.826 |\n| Yield to close | 1.55% |\n\n**Income provides a small cushion, but it does not change the core 12-month return equation, which depends on financial-sector equity performance.**\n\n## Risk Assessment\n\n**The risk framework combines the missing fundamental data, technical weakness, sector-specific credit concerns, and macro stress indicators.**\n\n- Technical risk is elevated because price is below the 50-session and 200-session averages. It is also below the 14-session VWMA. *Supporting evidence: \"50-session average close: 56.16; the close is -5.4% against it\", \"200-session average close: 54.10; the close is -1.8% against it\", and \"VWMA (14): 2026-12-16: 55.282\"* `Sources: Current market facts, 2026-12-16; VWMA (14), 2026-12-16`\n- Credit-cycle risk is the main fundamental concern. Loan demand is described as tepid, and bank executives are pessimistic about the next 12 months. *Supporting evidence: \"bank stocks have seen only modest gains due to tepid loan demand\" and \"83% of bank executives expect the economy to remain the same or worsen over the next 12 months, creating uncertainty for loan demand and potential losses.\"* `Sources: News thesis, 2026-12-03; fool.com, 2026-11-13; aol.com, 2026-11-13`\n- Market and financial-condition risk is meaningful. VIX is above 20, high-yield spreads are elevated, and mortgage rates are high. *Supporting evidence: \"Cboe Volatility Index (us.volatility_index.vix; daily) | 2026-12-16 (day) | 23.77\", \"High Yield Spread (us.corporate.oas.high_yield; daily) | 2026-12-15 (day) | 3.91 | Percent\", and \"30Y Mortgage Rate (us.mortgage_rate.fixed_30y; weekly) | week ending 2026-12-10 | 7.23 | Percent\"* `Sources: Macroeconomic indicators, 2026-12-16; 2026-12-15; week ending 2026-12-10`\n- Data-gap risk limits confidence. Analyst coverage, insider transactions, and SEC financials are not available. *Supporting evidence: \"No analyst coverage was published as of 2026-12-17.\" and \"Insider transactions: not available for this security.\" and \"No SEC financial data is available for this security.\"* `Sources: Sentiment, 2026-12-17; Fundamentals, available data`\n- Offsetting risks, the macro environment is not in stress. GDP growth is 4.3%, financial conditions are loose, and financial stress is below average. *Supporting evidence: \"GDP Growth % (us.gdp.real_growth_rate.sa; quarterly) | 2026-Q3 (quarter) | 4.3\", \"Financial Conditions (us.financial_conditions.nfci; weekly) | week ending 2026-12-11 | -0.433\", and \"Financial Stress (us.financial_stress.stlfsi4; weekly) | week ending 2026-12-11 | -0.2243\"* `Sources: Macroeconomic indicators, 2026-Q3; week ending 2026-12-11`\n\n| Risk | Evidence | Direction |\n|---|---|---|\n| Technical breakdown | Close below 50-session, 200-session, and VWMA | Negative |\n| Bank loan demand/credit | 83% of bank executives pessimistic; tepid loan demand | Negative |\n| Rate/volatility | 30Y mortgage 7.23%; VIX 23.77; high-yield 3.91% | Mixed |\n| Data gap | No SEC data, no analyst coverage, no insider data | Negative |\n| Macro support | GDP growth 4.3%; financial stress below average | Positive |\n\n**The single most important risk is a deterioration in bank loan demand or credit losses, because that would convert a rate-sensitive financial sector story into a credit-loss story.**\n\n## Conclusion\n\n**The 12-month view is NEUTRAL: the available data support modest expected total return rather than a high-conviction upside or downside case.**\n\n- Our view is that expected 12-month total return is likely to fall between -10% and +10%. The dominant drivers are supportive macro growth and rates, weak technicals, and a split-sector narrative with insurance benefiting while banks face loan-demand concerns. *Supporting evidence: \"GDP Growth % ... 2026-Q3 (quarter) | 4.3\", \"close 53.15\" vs \"50-session average close: 56.16\", and \"XLF has gained nearly 10% ... driven primarily by insurance stocks benefiting from higher interest rates, while bank stocks have seen only modest gains due to tepid loan demand.\"* `Sources: Macroeconomic indicators, 2026-Q3; Current market facts, 2026-12-16; News thesis, 2026-12-03`\n- Valuation data are unavailable, so the view rests on technicals, macro conditions, the news narrative, and dividends rather than on price-to-fundamentals. The dividend yield is 1.55%, which is a small income cushion rather than a major return driver. *Supporting evidence: \"No SEC financial data is available for this security.\" and \"0.826 in all, 1.55% of this close\"* `Sources: Fundamentals, available data; Current market facts, 2026-12-16`\n- The single most important risk that would change this view is worsening bank loan demand or credit losses. If the 83% bank-executive pessimism materializes in loan losses or demand collapse, the stance would move negative; if loan demand stabilizes and the technical trend turns upward, the stance could move positive. *Supporting evidence: \"83% of bank executives expect the economy to remain the same or worsen over the next 12 months, creating uncertainty for loan demand and potential losses.\"* `Sources: News thesis, 2026-12-03`\n\n**In sum, macro support and oversold technicals provide a defensive argument, but bank credit concerns and missing fundamentals cap the positive case.**",
+ "inputs": {
+  "sources": [
+   {
+    "key": "macro",
+    "state": "read",
+    "as_of": "2026-12-17T10:08:19.695891Z",
+    "coverage": null
+   },
+   {
+    "key": "filings",
+    "state": "absent",
+    "as_of": null,
+    "coverage": null
+   },
+   {
+    "key": "insider",
+    "state": "absent",
+    "as_of": null,
+    "coverage": null
+   },
+   {
+    "key": "analyst",
+    "state": "absent",
+    "as_of": null,
+    "coverage": null
+   },
+   {
+    "key": "financials",
+    "state": "absent",
+    "as_of": null,
+    "coverage": null
+   },
+   {
+    "key": "technicals",
+    "state": "read",
+    "as_of": "2026-12-16",
+    "coverage": null
+   },
+   {
+    "key": "news",
+    "state": "read",
+    "as_of": "2026-12-17T10:08:19.695891Z",
+    "coverage": {
+     "window_days": 30,
+     "items": 1,
+     "read": 1
+    }
+   }
+  ],
+  "thesis": {
+   "revision": "rv_47c12c0637403045",
+   "generated_at": "2026-12-03T16:49:25.315003Z"
+  }
+ },
+ "evidence": {
+  "article_ids": [
+   "art_2jAo"
+  ],
+  "thesis_revision": "rv_47c12c0637403045",
+  "articles": [
+   {
+    "id": "art_2jAo",
+    "title": "Anthropic rises 6.1% after-hours as AI sector rallies",
+    "publisher": "247wallst.com",
+    "url": "https://247wallst.com/cards/anthropic-ant-enriched-price-move-01m8aafsfb7yjs7nsx7vgrznpt",
+    "published_at": "2026-11-25T21:40:14.000000Z",
+    "listed_at": "2026-11-25T22:45:00.000000Z",
+    "available_at": "2026-11-25T22:44:52.170783Z",
+    "article_time": "2026-11-25T21:40:14.000000Z",
+    "article_time_kind": "published",
+    "field_states": {}
+   }
+  ],
+  "articles_total": 1
+ },
+ "method": {
+  "model": "tauric",
+  "input_id": "391d78d5a2945bd79d086da196f862c38208885cff03e03068e11393f440ebd4"
+ }
+}

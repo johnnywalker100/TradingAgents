@@ -1,0 +1,679 @@
+{
+ "instrument": {
+  "key": "security:QQQ",
+  "name": "Invesco QQQ Trust",
+  "currency": "USD",
+  "price_scale": 1,
+  "price_precision": 4,
+  "classification": {
+   "object_kind": "tradable",
+   "asset_class": "equity",
+   "instrument_type": "etf",
+   "underlying_asset_class": "equity",
+   "asset_subclass": null,
+   "registered": true
+  },
+  "venue": "XNAS",
+  "exchange_name": "Nasdaq Stock Market",
+  "continuous": null,
+  "listing": {
+   "id": "lst_12",
+   "state": "listed",
+   "last_listed_date": null,
+   "delisting_reason": null
+  },
+  "field_states": {}
+ },
+ "point_in_time": {
+  "known_at": null,
+  "basis": {
+   "content": "current"
+  },
+  "since": null,
+  "recorded_since": null,
+  "complete": null,
+  "evidence": null,
+  "historical_vintages": null,
+  "segments": null,
+  "uncertain": null
+ },
+ "revision": "rv_8ef5df9293b4320e",
+ "authorship": "tauric_ai",
+ "content": {
+  "risks": [
+   {
+    "text": "The fund has fallen 16.4% from its October 6, 2026 record close of $759.66, entering bear market territory for the first time since April 2025.",
+    "claim_id": "r1",
+    "article_ids": [
+     "art_2Fhn",
+     "art_2FkD",
+     "art_2f2b"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_01633c06dc9640e3",
+      "item": 2
+     },
+     {
+      "digest": "dg_c5224ad8bbfb4dc2",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "NVIDIA, the fund's largest holding at 5.28% of the portfolio, fell to a 52-week low on December 14, 2026, and has dropped 45% since early October.",
+    "claim_id": "r2",
+    "article_ids": [
+     "art_2EXC",
+     "art_2Ayi"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_01633c06dc9640e3",
+      "item": 1
+     },
+     {
+      "digest": "dg_90bc348745a14497",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The Federal Reserve raised its target range by a quarter point to 4% to 4.25% on December 9, 2026, driven by November consumer prices rising 3.7% year-over-year.",
+    "claim_id": "r3",
+    "article_ids": [
+     "art_2Bet",
+     "art_2Cm3"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_a6c26f38fa144fda",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Short interest in the fund has doubled in less than a year to reach 11% of outstanding shares, the highest level since 2023.",
+    "claim_id": "r4",
+    "article_ids": [
+     "art_2dvF"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_c5224ad8bbfb4dc2",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Nscale, a private company backed by Nvidia, paused construction on its Monarch data-center campus in West Virginia due to financing pressures, shifting market sentiment from AI demand to project financing.",
+    "claim_id": "r5",
+    "article_ids": [
+     "art_2Bet",
+     "art_2Cm3"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_a6c26f38fa144fda",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "NVIDIA disclosed material weaknesses in financial reporting controls and requested an additional five days to file its quarterly report following the close on December 4, 2026.",
+    "claim_id": "r6",
+    "article_ids": [
+     "art_2vcO"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_b324712e12cf4b86",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "drivers": [
+   {
+    "text": "The fund's forward price-to-earnings ratio has compressed to 17.5, a valuation level not seen since 2016, which some analysts view as attractive relative to projected earnings growth.",
+    "claim_id": "d1",
+    "article_ids": [
+     "art_2sLZ",
+     "art_2tDU",
+     "art_2Bx7"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_b324712e12cf4b86",
+      "item": 1
+     },
+     {
+      "digest": "dg_a6c26f38fa144fda",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Greg Newman of Newman Group, ScotiaMcLeod, identified the fund as a top pick, citing projected Nasdaq earnings-per-share growth of 44% in 2026 and 26% in 2027 against a valuation of approximately 15 times earnings.",
+    "claim_id": "d2",
+    "article_ids": [
+     "art_2huv"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_984a7901b26c4735",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The fund absorbed $19.0 billion in inflows from November 2 to November 25, 2025, marking its largest monthly inflow in records dating back to 2010.",
+    "claim_id": "d3",
+    "article_ids": [
+     "art_2ook"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_401748a3557f4a0c",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "FactSet estimates 60% year-over-year earnings growth for the tech sector in Q4, while the 'Magnificent Seven' stocks grew year-over-year earnings by 27% in Q3.",
+    "claim_id": "d4",
+    "article_ids": [
+     "art_2Bx7"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_a6c26f38fa144fda",
+      "item": 4
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The fund has generated a 19.7% average annual return over the past 10 years, outperforming the S&P 500 index over the same period.",
+    "claim_id": "d5",
+    "article_ids": [
+     "art_2DMY",
+     "art_2EyF"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_dccfee616c7f4dbb",
+      "item": 3
+     },
+     {
+      "digest": "dg_01633c06dc9640e3",
+      "item": 5
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The Invesco QQQ Trust led a market rebound with a 2.3% gain on December 16, 2026, driven largely by big technology and chip stocks following a memory deal between Micron Technology and Apple.",
+    "claim_id": "d6",
+    "article_ids": [
+     "art_2GQZ"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_9de734d9990c4623",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2026-12-21",
+    "text": "Nasdaq added Anthropic, General Motors, and Hilton to the Nasdaq-100 index and removed CoreWeave, effective before trading opens on December 21, meaning QQQ holders will start owning Anthropic on that date.",
+    "timing_stated": "before trading opens on December 21",
+    "timing_status": "upcoming"
+   },
+   {
+    "date": "2027-01-26",
+    "text": "The next Federal Reserve meeting is scheduled for Jan. 26 and 27, where markets currently price in a 76.9% chance of another rate hike.",
+    "timing_stated": "Jan. 26 and 27",
+    "timing_status": "upcoming"
+   },
+   {
+    "date": "2026-12-08",
+    "text": "A SpaceX lockup period expires on December 8, potentially releasing an estimated 797.6 million shares to the market and increasing the publicly available float.",
+    "timing_stated": "December 8",
+    "timing_status": "past"
+   }
+  ],
+  "narrative": "The Invesco QQQ Trust rebounded 2.3% on December 16, 2026, driven by chip strength following a memory deal between Micron and Apple, after the Nasdaq-100 index formed a death cross on December 15. The fund remains nearly 18% below its October 6 high, with a forward earnings multiple of approximately 17x described as the cheapest in a decade. Upcoming catalysts include the December 21 addition of Anthropic, General Motors, and Hilton to the Nasdaq-100 index, and the next Federal Reserve meeting in late January.",
+  "open_questions": [
+   "Whether the AI tech selloff will continue to the point where the Federal Reserve does not raise rates again after December, as argued by Peter Boockvar of OnePoint BFG Wealth Partners.",
+   "If the recent rebound in the Nasdaq-100 is a sustainable recovery or a bear rally, given that the index currently sits at 24,770 points, roughly the same as four months ago.",
+   "The potential impact of a SpaceX acquisition of Tesla on Nasdaq-100 ETF weights, given Tesla's current 3.5% allocation in the Invesco QQQ ETF.",
+   "Whether the fund's current 15% drawdown will follow the historical pattern of full recovery within two years, as seen in four of the last five similar drops since 2000."
+  ],
+  "instruments": []
+ },
+ "superseded": false,
+ "evidence": {
+  "digests": [
+   "dg_56e56ce5a09f4526",
+   "dg_e2bcb3d89fce4701",
+   "dg_3b68e61f16bf480f",
+   "dg_45ac9a5fb0e74f07",
+   "dg_c5224ad8bbfb4dc2",
+   "dg_b9684f05b11c4fec",
+   "dg_984a7901b26c4735",
+   "dg_edefc767d5fc47e8",
+   "dg_bd7247bdf4534679",
+   "dg_624c00f727164e29",
+   "dg_401748a3557f4a0c",
+   "dg_7ae709bb8f6a4b75",
+   "dg_9cb109a4ee1e4444",
+   "dg_b324712e12cf4b86",
+   "dg_90bc348745a14497",
+   "dg_a6c26f38fa144fda",
+   "dg_dccfee616c7f4dbb",
+   "dg_01633c06dc9640e3",
+   "dg_9de734d9990c4623"
+  ],
+  "cutoff_at": "2026-12-17T08:33:05.556702Z"
+ },
+ "articles": [
+  {
+   "id": "art_2Fhn",
+   "title": "The WSJ Found a 55-Year-Old With 80% in Stocks. At 55 You Can Ride Out an AI Crash. At 63 You Can't",
+   "publisher": "247wallst.com",
+   "url": "https://247wallst.com/investing/2026/12/15/the-wsj-found-a-55-year-old-with-80-in-stocks-at-55-you-can-ride-out-an-ai-crash-at-63-you-cant/",
+   "published_at": "2026-12-15T21:19:46.000000Z",
+   "listed_at": "2026-12-15T21:45:00.000000Z",
+   "available_at": "2026-12-15T22:24:01.411912Z",
+   "article_time": "2026-12-15T21:19:46.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2FkD",
+   "title": "The WSJ Found a 55-Year-Old With 80% in Stocks. At 55 You Can Ride Out an AI Crash. At 63 You Can't",
+   "publisher": "aol.com",
+   "url": "https://www.aol.com/articles/wsj-found-55-old-80-211946000.html",
+   "published_at": "2026-12-15T21:19:46.000000Z",
+   "listed_at": "2026-12-15T22:15:00.000000Z",
+   "available_at": "2026-12-15T22:29:15.355711Z",
+   "article_time": "2026-12-15T21:19:46.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2f2b",
+   "title": "Charlie Bilello Flags the Nasdaq 100's First Bear Market Since April 2025",
+   "publisher": "247wallst.com",
+   "url": "https://247wallst.com/investing/2026/11/22/charlie-bilello-flags-the-nasdaq-100s-first-bear-market-since-april-2025/",
+   "published_at": "2026-11-22T21:17:16.000000Z",
+   "listed_at": "2026-11-22T22:45:00.000000Z",
+   "available_at": "2026-11-22T22:48:44.409864Z",
+   "article_time": "2026-11-22T21:17:16.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2EXC",
+   "title": "The S&P 500 Fell 1.1% Monday. Here's What That Cost a Retiree With $500,000 in an Index Fund",
+   "publisher": "247wallst.com",
+   "url": "https://247wallst.com/investing/etf/2026/12/15/the-sp-500-fell-1-1-monday-heres-what-that-cost-a-retiree-with-500000-in-an-index-fund/",
+   "published_at": "2026-12-15T16:43:34.000000Z",
+   "listed_at": "2026-12-15T17:00:00.000000Z",
+   "available_at": "2026-12-15T17:43:12.832699Z",
+   "article_time": "2026-12-15T16:43:34.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2Ayi",
+   "title": "If You'd Invested $10,000 in QQQ 10 Years Ago, Here's How Much You'd Have Today",
+   "publisher": "aol.com",
+   "url": "https://www.aol.com/articles/youd-invested-10-000-qqq-013516000.html",
+   "published_at": "2026-12-11T01:35:16.000000Z",
+   "listed_at": "2026-12-11T02:45:00.000000Z",
+   "available_at": "2026-12-11T03:09:32.934932Z",
+   "article_time": "2026-12-11T01:35:16.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2Bet",
+   "title": "The Nasdaq's 2026 Gain Is Almost Gone After a 3% Plunge",
+   "publisher": "aol.com",
+   "url": "https://www.aol.com/articles/nasdaq-2026-gain-almost-gone-171328000.html",
+   "published_at": "2026-12-11T17:13:28.000000Z",
+   "listed_at": "2026-12-11T17:45:00.000000Z",
+   "available_at": "2026-12-11T18:10:50.283346Z",
+   "article_time": "2026-12-11T17:13:28.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2Cm3",
+   "title": "Jim Cramer sends stock market investors a warning after Fed move",
+   "publisher": "aol.com",
+   "url": "https://www.aol.com/articles/jim-cramer-sends-stock-market-180700000.html",
+   "published_at": "2026-12-12T18:07:00.000000Z",
+   "listed_at": "2026-12-12T21:30:00.000000Z",
+   "available_at": "2026-12-12T21:41:59.248001Z",
+   "article_time": "2026-12-12T18:07:00.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2dvF",
+   "title": "US stocks are lower; Health Care leads while Technology lags",
+   "publisher": "247wallst.com",
+   "url": "https://247wallst.com/cards/us-stocks-are-lower-health-care-leads-while-technology-lags-spy-market-explainer-01m7wsjhhdmv6ssbq8qw6635gq",
+   "published_at": "2026-11-20T15:30:57.000000Z",
+   "listed_at": "2026-11-20T16:00:00.000000Z",
+   "available_at": "2026-11-20T16:13:14.709511Z",
+   "article_time": "2026-11-20T15:30:57.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2vcO",
+   "title": "Is Invesco QQQ a Buy After the Tech Sell-Off?",
+   "publisher": "fool.com",
+   "url": "https://www.fool.com/investing/2026/12/06/is-invesco-qqq-a-buy-after-the-tech-sell-off/?source=iedfolrf0000001",
+   "published_at": "2026-12-07T02:54:02.000000Z",
+   "listed_at": "2026-12-07T03:45:00.000000Z",
+   "available_at": "2026-12-07T04:22:36.165570Z",
+   "article_time": "2026-12-07T02:54:02.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2sLZ",
+   "title": "VOO vs. QQQ: Which ETF Is the Better Buy After the AI Selloff?",
+   "publisher": "fool.com",
+   "url": "https://www.fool.com/investing/2026/12/04/voo-vs-qqq-which-etf-is-the-better-buy-after-the-ai-selloff/?source=iedfolrf0000001",
+   "published_at": "2026-12-04T11:15:02.000000Z",
+   "listed_at": "2026-12-04T12:00:00.000000Z",
+   "available_at": "2026-12-04T12:11:02.731274Z",
+   "article_time": "2026-12-04T11:15:02.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2tDU",
+   "title": "QQQ (NASDAQ: QQQ) Hits Lowest Forward Valuation Since 2016, Raising Questions About Whether VOO Can Compete As A Buy-The-Dip Play",
+   "publisher": "foreignpolicyjournal.com",
+   "url": "https://www.foreignpolicyjournal.com/2026/12/04/qqq-nasdaq-qqq-hits-lowest-forward-valuation-since-2016-raising-questions-about-whether-voo-can-compete-as-a-buy-the-dip-play/",
+   "published_at": "2026-12-04T19:28:00.000000Z",
+   "listed_at": "2026-12-04T22:45:00.000000Z",
+   "available_at": "2026-12-04T22:50:01.743860Z",
+   "article_time": "2026-12-04T19:28:00.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2Bx7",
+   "title": "Here's Where Wall Street Analysts Think QQQ Is Headed Next Year",
+   "publisher": "aol.com",
+   "url": "https://www.aol.com/articles/heres-where-wall-street-analysts-192201000.html",
+   "published_at": "2026-12-11T19:22:01.000000Z",
+   "listed_at": "2026-12-11T20:00:00.000000Z",
+   "available_at": "2026-12-11T21:22:53.726257Z",
+   "article_time": "2026-12-11T19:22:01.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2huv",
+   "title": "Why this investor loves Invesco QQQ Trust right now",
+   "publisher": "cantechletter.com",
+   "url": "https://www.cantechletter.com/2026/11/why-this-investor-loves-invesco-qqq-trust-right-now/",
+   "published_at": "2026-11-24T14:26:24.000000Z",
+   "listed_at": "2026-11-24T16:00:00.000000Z",
+   "available_at": "2026-11-24T16:05:48.290222Z",
+   "article_time": "2026-11-24T14:26:24.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2ook",
+   "title": "Someone bought the dip. VOO, QQQ Record Inflows: Investors Bought the November Dip",
+   "publisher": "investmentwatchblog.com",
+   "url": "https://www.investmentwatchblog.com/someone-bought-the-dip-voo-qqq-record-inflows-investors-bought-the-november-dip/",
+   "published_at": "2026-12-01T19:16:07.000000Z",
+   "listed_at": "2026-12-01T21:45:00.000000Z",
+   "available_at": "2026-12-01T21:47:43.311893Z",
+   "article_time": "2026-12-01T19:16:07.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2DMY",
+   "title": "The 2 Best Growth Index ETFs to Invest $100 in Right Now",
+   "publisher": "aol.com",
+   "url": "https://www.aol.com/articles/2-best-growth-index-etfs-192002000.html",
+   "published_at": "2026-12-14T19:20:02.000000Z",
+   "listed_at": "2026-12-14T20:15:00.000000Z",
+   "available_at": "2026-12-14T20:23:02.486940Z",
+   "article_time": "2026-12-14T19:20:02.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2EyF",
+   "title": "The 2 Best Growth Index ETFs to Invest $100 in Right Now",
+   "publisher": "fool.com",
+   "url": "https://www.fool.com/investing/2026/12/14/the-2-best-growth-index-etfs-to-invest-usd100-in-right-now/",
+   "published_at": "2026-12-14T19:00:02.000000Z",
+   "listed_at": "2026-12-15T11:15:00.000000Z",
+   "available_at": "2026-12-15T12:06:15.320354Z",
+   "article_time": "2026-12-14T19:00:02.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2GQZ",
+   "title": "Is This a Meaningful Low, or Just a Relief Rally?",
+   "publisher": "thestreet.com",
+   "url": "https://pro.thestreet.com/market-commentary/is-this-a-meaningful-low-or-just-a-relief-rally",
+   "published_at": "2026-12-16T21:06:02.000000Z",
+   "listed_at": "2026-12-17T00:15:00.000000Z",
+   "available_at": "2026-12-17T00:37:15.025216Z",
+   "article_time": "2026-12-16T21:06:02.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  }
+ ],
+ "digest_items": [
+  {
+   "digest": "dg_01633c06dc9640e3",
+   "item": 2,
+   "text": "The Invesco QQQ Trust closed December 14 down 16.4% from its October 6 high, while the SPDR S&P 500 ETF Trust closed down 10.2% from its October 6 high.",
+   "digest_date": "2026-12-16",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:QQQ"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_c5224ad8bbfb4dc2",
+   "item": 0,
+   "text": "Invesco QQQ Trust (QQQ) crossed into bear market territory for the first time since April 2025, trading as low as $606.23 on November 20, 2026, before closing at $608.45, a 20.2% decline from its record close of $759.66 on October 6, 2026.",
+   "digest_date": "2026-11-23",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:QQQ"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_01633c06dc9640e3",
+   "item": 1,
+   "text": "NVIDIA fell 3.07% to a 52-week low on Monday, December 14, a decline that significantly impacted broad index funds due to its 5.28% weighting in the Invesco QQQ Trust.",
+   "digest_date": "2026-12-16",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:QQQ"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_90bc348745a14497",
+   "item": 3,
+   "text": "Nvidia, the Invesco QQQ Trust's largest holding at 5.8% of the portfolio, has dropped 45% since early October, while the fund's top 10 positions account for 44.9% of the asset base and the technology sector represents 62% of the portfolio.",
+   "digest_date": "2026-12-11",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:QQQ"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_a6c26f38fa144fda",
+   "item": 1,
+   "text": "The decline followed the Federal Reserve's 12-0 vote on Dec. 9 to raise its target range by a quarter point to 4% to 4.25%, a move driven by November consumer prices rising 3.7% year-over-year.",
+   "digest_date": "2026-12-14",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:QQQ"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_c5224ad8bbfb4dc2",
+   "item": 2,
+   "text": "Short interest in Invesco QQQ Trust (QQQ) has doubled in less than a year to reach 11% of outstanding shares, the highest level since 2023 and within three points of the 2022 bear market peak of approximately 14%.",
+   "digest_date": "2026-11-23",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:QQQ"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_a6c26f38fa144fda",
+   "item": 2,
+   "text": "Market sentiment shifted from AI demand to project financing after Nscale, a private company backed by Nvidia, paused construction on its Monarch data-center campus in West Virginia due to financing pressures.",
+   "digest_date": "2026-12-14",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:QQQ"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_b324712e12cf4b86",
+   "item": 3,
+   "text": "Nvidia disclosed material weaknesses in financial reporting controls and requested an additional five days to file its quarterly report following Friday's close.",
+   "digest_date": "2026-12-07",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:QQQ"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_b324712e12cf4b86",
+   "item": 1,
+   "text": "The Invesco QQQ ETF trades at a forward price/earnings ratio of 17.5, a valuation level unseen since 2016.",
+   "digest_date": "2026-12-07",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:QQQ"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_a6c26f38fa144fda",
+   "item": 3,
+   "text": "ETF Action data indicates a 31% upside potential for Invesco QQQ Trust over the next 12 months, supported by a forward price/earnings ratio of approximately 17.4, the lowest level since March 2020.",
+   "digest_date": "2026-12-14",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:QQQ"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_984a7901b26c4735",
+   "item": 1,
+   "text": "Greg Newman of Newman Group, ScotiaMcLeod, identified the Invesco QQQ Trust as a top pick following a recent technology selloff, citing projected Nasdaq earnings-per-share growth of 44% in 2026 and 26% in 2027 against a valuation of approximately 15 times earnings. Newman attributed the recent decline to investor fears regarding data center growth and uncertainty over AI investment returns, describing the current risk-reward as 'great.'",
+   "digest_date": "2026-11-25",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:QQQ"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_401748a3557f4a0c",
+   "item": 0,
+   "text": "The Invesco QQQ Trust absorbed $19.0 billion in inflows from November 2 to November 25, 2025, exceeding its previous record of $16.9 billion set in August and marking its largest monthly inflow in records dating back to 2010.",
+   "digest_date": "2026-12-02",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:QQQ"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_a6c26f38fa144fda",
+   "item": 4,
+   "text": "FactSet estimates 60% year-over-year earnings growth for the tech sector in Q4, while the 'Magnificent Seven' stocks grew year-over-year earnings by 27% in Q3.",
+   "digest_date": "2026-12-14",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:QQQ"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_dccfee616c7f4dbb",
+   "item": 3,
+   "text": "The Invesco QQQ Trust, which tracks the Nasdaq-100 index, has generated a 19.7% average annual return over the past 10 years and holds over 60% tech stocks.",
+   "digest_date": "2026-12-15",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:QQQ"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_01633c06dc9640e3",
+   "item": 5,
+   "text": "The Invesco QQQ Trust has generated a 19.7% average annual return over the past 10 years, with over 60% of its holdings in tech stocks.",
+   "digest_date": "2026-12-16",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:QQQ"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_9de734d9990c4623",
+   "item": 0,
+   "text": "The Invesco QQQ Trust led a market rebound with a 2.3% gain on Wednesday, driven largely by big technology and chip stocks following a memory deal between Micron Technology and Apple.",
+   "digest_date": "2026-12-17",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:QQQ"
+   },
+   "field_states": {}
+  }
+ ],
+ "generated_at": "2026-12-17T08:33:36.670436Z",
+ "field_states": {}
+}

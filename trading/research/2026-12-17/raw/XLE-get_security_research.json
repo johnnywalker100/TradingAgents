@@ -1,0 +1,127 @@
+{
+ "object": "research.shared_report",
+ "instrument": {
+  "key": "security:XLE",
+  "name": "State Street Energy Select Sector SPDR ETF",
+  "currency": "USD",
+  "price_scale": 1,
+  "price_precision": 4,
+  "classification": {
+   "object_kind": "tradable",
+   "asset_class": "equity",
+   "instrument_type": "etf",
+   "underlying_asset_class": "equity",
+   "asset_subclass": null,
+   "registered": true
+  },
+  "venue": "ARCX",
+  "exchange_name": "NYSE Arca",
+  "continuous": null,
+  "listing": {
+   "id": "lst_1n",
+   "state": "listed",
+   "last_listed_date": null,
+   "delisting_reason": null
+  },
+  "field_states": {}
+ },
+ "authorship": "tauric_ai",
+ "data_session": "2026-12-16",
+ "prepared_for": "2026-12-17",
+ "generated_at": "2026-12-17T10:20:30.620024Z",
+ "known_at": "2026-12-17T10:08:14.557382Z",
+ "stance": "neutral",
+ "report": "## Technical\n\n**The technical picture for ARCX:XLE is dominated by a sharp recent pullback from the October high, with short-term momentum weak but early volume signs of stabilization.**\n\n- The close is below both the 50-session and 200-session average closes. That pattern signals a deteriorating medium-term trend. *Supporting evidence: \"As of the close on 2026-12-16: close 57.19. ... 50-session average close: 64.02; the close is -10.7% against it ... 200-session average close: 59.85; the close is -4.4% against it\"* `Sources: Current market facts, 2026-12-16`\n- The current price is still well above the 52-week closing low. It is also well below the 52-week closing high, showing a meaningful drawdown after a strong advance. *Supporting evidence: \"52-week closing low 42.60 (2025-12-16) and closing high 70.02 (2026-10-30); the close is -18.3% against the closing high and +34.3% against the closing low\"* `Sources: Current market facts, 2026-12-16`\n- KDJ %K has fallen sharply over the last two weeks. The low reading suggests the close is near the bottom of its 9-session range. *Supporting evidence: \"2026-12-16: 11.287 ... Change: down from 62.823 on 2026-12-02 to 11.287 on 2026-12-16; the last session down from 13.467.\"* `Sources: KDJ %K (9), 2026-12-16`\n- PVO has moved from negative to positive. That indicates recent volume is above its 26-session average, though the latest session eased. *Supporting evidence: \"2026-12-16: 3.325 ... Change: up from -8.081 on 2026-12-02 to 3.325 on 2026-12-16; the last session down from 5.444.\"* `Sources: PVO line, 2026-12-16`\n- ATR remains modest and has slipped slightly. The value implies daily swings of about $1.34, which is volatility but not an extreme dislocation. *Supporting evidence: \"2026-12-16: 1.338 ... Change: down from 1.445 on 2026-12-02 to 1.338 on 2026-12-16; the last session down from 1.389.\"* `Sources: ATR (14), 2026-12-16`\n- The 50 EMA is above the close and has continued to decline. This keeps the medium-term trend negative even if short-term momentum has stabilized. *Supporting evidence: \"2026-12-16: 62.464 ... Change: down from 63.469 on 2026-12-02 to 62.464 on 2026-12-16; the last session down from 62.679.\"* `Sources: 50 EMA, 2026-12-16`\n\n| Metric | 2026-12-16 | 2026-12-02 | Change |\n|---|---:|---:|---:|\n| Close | 57.19 | 63.64 | -6.45 |\n| KDJ %K (9) | 11.287 | 62.823 | -51.536 |\n| PVO | 3.325 | -8.081 | +11.406 |\n| ATR (14) | 1.338 | 1.445 | -0.107 |\n| 50 EMA | 62.464 | 63.469 | -1.005 |\n\n**Technically, XLE is in a pullback with oversold short-term momentum, but the close remains below key moving averages, so the medium-term trend is not yet confirmed to have reversed.**\n\n## Dividends\n\n**XLE provides a material income stream, with quarterly distributions totaling 2.66% of the 2026-12-16 close.**\n\n- XLE paid four cash dividends in the 12 months ending 2026-12-16. The total distribution was 1.523 per share. *Supporting evidence: \"Cash dividends per share with an ex-date in the 12 months to 2026-12-16 (any special dividend included): 0.373 (2025-12-22), 0.385 (2026-03-23), 0.385 (2026-06-22), 0.38 (2026-09-21); 1.523 in all, 2.66% of this close\"* `Sources: Current market facts, 2026-12-16`\n- The 12-month distribution equals 2.66% of the 2026-12-16 close. That provides a modest income cushion for a 12-month holding period. *Supporting evidence: \"1.523 in all, 2.66% of this close\"* `Sources: Current market facts, 2026-12-16`\n- The 2026 ex-date payments were stable at 0.38, 0.385, and 0.385 per share. This pattern suggests a consistent quarterly distribution cadence. *Supporting evidence: \"0.385 (2026-03-23), 0.385 (2026-06-22), 0.38 (2026-09-21)\"* `Sources: Current market facts, 2026-12-16`\n- Earlier sector coverage cited a 2.2% trailing-12-month dividend yield and a 0.08% expense ratio. The current market-data yield of 2.66% is the value we use for the 2026-12-16 close. *Supporting evidence: \"XLE has a lower expense ratio of 0.08% and a higher trailing-12-month dividend yield of 2.2% compared to the State Street SPDR S&P Oil & Gas Exploration & Production ETF (XOP) at 0.35% and 1.6%, respectively.\"* `Sources: news thesis, 2026-11-18, citing fool.com, 2026-10-23`\n- No SEC financial data is available, so distribution sustainability cannot be verified from fund financial statements. The income assessment is therefore limited to the reported market-data distributions. *Supporting evidence: \"No SEC financial data is available for this security.\"* `Sources: Fundamentals, no date provided`\n\n| Ex-date | Cash dividend per share | Note |\n|---|---:|---|\n| 2025-12-22 | 0.373 | prior-year ex-date in 12-month window |\n| 2026-03-23 | 0.385 | 2026 ex-date |\n| 2026-06-22 | 0.385 | 2026 ex-date |\n| 2026-09-21 | 0.38 | 2026 ex-date |\n| Total | 1.523 | 2.66% of 2026-12-16 close |\n\n**The dividend supports total return and can cushion price weakness, but without fund-level fundamentals it cannot be treated as proof of earnings strength.**\n\n## News and Sector Catalysts\n\n**Recent news shows XLE in a sector that had strong 2026 performance but is now exposed to falling oil prices, profit-taking, and macro uncertainty.**\n\n- The most recent news reports a broad global equity decline. It also reports that the U.S. energy sector index fell 2.4% on falling oil prices. *Supporting evidence: \"The S&P 500 declined by 91.12 points (1.30%) to 6,893.46 points ... US energy sector index declined by 2.4% on falling oil prices\"* `Sources: en.apa.az, 2026-12-16`\n- Earlier coverage described XLE outperforming the S&P 500 in the week after midterms. It noted the ETF was still 7.2% below its pre-midterm level. *Supporting evidence: \"XLE outperformed the S&P 500 in the week following the midterm elections, rising 5.4% against the index's 2.5% gain, though it remains 7.2% below its pre-midterm level.\"* `Sources: news thesis, 2026-11-18`\n- The news thesis attributes prior strength to strong sector earnings expectations. It also highlights large holding concentration in ExxonMobil and Chevron. *Supporting evidence: \"Energy stocks within the S&P 500 are projected to deliver 127.6% more in earnings per share than last year, according to FactSet.\" and \"with ExxonMobil and Chevron comprising over 40% of XLE's assets.\"* `Sources: news thesis, 2026-11-18, citing aol.com, 2026-10-23; fool.com, 2026-10-23`\n- A key bearish catalyst is the EIA projection that crude prices will slide to about $80 in 2027. That forecast may cap further gains for major energy holdings. *Supporting evidence: \"The U.S. Energy Information Administration predicts crude oil prices will slide to an average of around $80 in 2027, which may cap further gains for energy stocks like Chevron and ExxonMobil, making XLE's strong performance difficult to repeat.\"* `Sources: news thesis, 2026-11-18, citing fool.com, 2026-11-13; aol.com, 2026-11-13`\n- Recent risk news describes a sharp oil-price decline and bearish option positioning. It cites WTI settling at $88.12 a barrel, down more than 8% on the day. *Supporting evidence: \"West Texas Intermediate crude settled at $88.12 a barrel, down more than 8% on the day.\" and \"Options volume on XLE jumped to more than three times the 30-day average, with 57% of volume in puts\"* `Sources: news thesis, 2026-11-18, citing aol.com, 2026-11-04; CNBC, 2026-11-04`\n- Positive catalysts include ExxonMobil Venezuela investment talks and data-center electricity demand. These are narrative-level drivers, not verified financial data. *Supporting evidence: \"Positive developments for the sector include ExxonMobil's preliminary agreement to evaluate investments in Venezuela and expectations that data centers will drive a 43% rise in US electricity consumption this year\"* `Sources: news thesis, 2026-11-18`\n\n| Theme | Reported evidence | Direction |\n|---|---|---|\n| Crude price | EIA predicts about $80 average in 2027 | Bearish |\n| Sector momentum | U.S. energy sector index fell 2.4% on falling oil | Bearish |\n| Prior performance | XLE YTD return 55.4% as of 2026-10-23 | Bullish context |\n| Earnings expectations | Energy stocks projected 127.6% more EPS than last year | Bullish context |\n| Option positioning | 57% of options volume in puts after oil drop | Bearish |\n\n**News supports both a strong earnings backdrop and a deteriorating oil-price backdrop; the current price weakness appears tied to the latter.**\n\n## Macro Environment\n\n**The macro environment is mixed: growth and labor data are strong, but rates are high and financial stress is below average, creating an environment where sector-specific commodity prices matter.**\n\n- Real GDP growth in 2026-Q3 was 4.3% from the preceding period. Nominal GDP was $33,056.203 billion, indicating a strong economic backdrop. *Supporting evidence: \"GDP Growth % (us.gdp.real_growth_rate.sa; quarterly) | 2026-Q3 (quarter) | 4.3 | Percent Change from Preceding Period\" and \"GDP (us.gdp.nominal.sa; quarterly) | 2026-Q3 (quarter) | 33,056.203 | Billions of Dollars\"* `Sources: Macroeconomic indicators, 2026-Q3`\n- Labor data remains relatively strong, with 4.0% unemployment and 61.8% participation in 2026-11. Nonfarm payrolls were 159,209 thousand persons. *Supporting evidence: \"Unemployment (us.unemployment_rate.u3.sa; monthly) | 2026-11 (month) | 4 | Percent\" and \"Nonfarm Payrolls (us.employment.nonfarm_payrolls.sa; monthly) | 2026-11 (month) | 159,209 | Thousands of Persons\"* `Sources: Macroeconomic indicators, 2026-11`\n- Interest rates are elevated, with the 10-year Treasury at 4.84% on 2026-12-15. The 30-year Treasury was 5.24% on the same date. *Supporting evidence: \"10-Year Treasury (us.treasury.cmt_yield.10y; daily) | 2026-12-15 (day) | 4.84 | Percent\" and \"30-Year Treasury (us.treasury.cmt_yield.30y; daily) | 2026-12-15 (day) | 5.24 | Percent\"* `Sources: Macroeconomic indicators, 2026-12-15`\n- Inflation expectations in Treasury markets are relatively contained. The 5-year and 10-year breakevens were 2.07% and 2.09% on 2026-12-16. *Supporting evidence: \"5Y Breakeven Inflation (us.inflation.breakeven.5y; daily) | 2026-12-16 (day) | 2.07 | Percent\" and \"10Y Breakeven Inflation (us.inflation.breakeven.10y; daily) | 2026-12-16 (day) | 2.09 | Percent\"* `Sources: Macroeconomic indicators, 2026-12-16`\n- The yield curve is not inverted, with a 10Y-3M spread of 0.51 percentage points. The 10Y-2Y spread is 0.19 percentage points. *Supporting evidence: \"10Y-3M Spread (us.treasury.spread.10y_3m; daily) | 2026-12-16 (day) | 0.51 | Percent\" and \"10Y-2Y Spread (us.treasury.spread.10y_2y; daily) | 2026-12-16 (day) | 0.19 | Percent\"* `Sources: Macroeconomic indicators, 2026-12-16`\n- Financial conditions are looser than average, and financial stress is below average. However, the VIX at 23.77 indicates elevated equity volatility. *Supporting evidence: \"Financial Conditions (us.financial_conditions.nfci; weekly) | week ending 2026-12-11 | -0.433 | Index\" and \"Cboe Volatility Index (us.volatility_index.vix; daily) | 2026-12-16 (day) | 23.77 | as published\"* `Sources: Macroeconomic indicators, 2026-12-11 and 2026-12-16`\n- The news thesis adds a near-certain December Fed rate hike driven by hotter-than-expected inflation. That narrative sits alongside the macro table's daily Fed Funds rate of 4.14% on 2026-12-15. *Supporting evidence: \"a near-certain Federal Reserve rate hike in December driven by hotter-than-expected inflation, and Treasury yields above 5%.\" and \"Daily Fed Funds (us.fed_funds.effective_rate; daily) | 2026-12-15 (day) | 4.14 | Percent\"* `Sources: news thesis, 2026-11-18; Macroeconomic indicators, 2026-12-15`\n\n| Indicator | Period | Value | Reading |\n|---|---|---:|---|\n| Real GDP growth | 2026-Q3 | 4.3% | Strong growth |\n| Unemployment | 2026-11 | 4.0% | Labor market relatively strong |\n| 10-Year Treasury | 2026-12-15 | 4.84% | Elevated rates |\n| 30-Year Treasury | 2026-12-15 | 5.24% | Elevated long rates |\n| 10Y-3M spread | 2026-12-16 | 0.51 pp | Not inverted |\n| VIX | 2026-12-16 | 23.77 | Elevated volatility |\n\n**Macro data do not point to a recession shock, but high long-term rates and the Fed-hike narrative create a less supportive discount-rate environment for commodities and equities.**\n\n## Risk Assessment\n\n**The dominant risks are commodity-price risk, technical trend risk, and the lack of fund-level fundamentals.**\n\n- Crude-price weakness is the most direct bearish risk for XLE. The EIA forecast of about $80 average crude in 2027 may cap energy earnings. *Supporting evidence: \"The U.S. Energy Information Administration predicts crude oil prices will slide to an average of around $80 in 2027, which may cap further gains for energy stocks like Chevron and ExxonMobil\"* `Sources: news thesis, 2026-11-18, citing fool.com, 2026-11-13; aol.com, 2026-11-13`\n- Technical trend risk is present because the close is below the 50-session and 200-session averages. It is also below the 50 EMA. *Supporting evidence: \"close 57.19 ... 50-session average close: 64.02 ... 200-session average close: 59.85\" and \"2026-12-16: 62.464\"* `Sources: Current market facts, 2026-12-16; 50 EMA, 2026-12-16`\n- Fundamental visibility is limited because no SEC financial data, analyst coverage, or insider transactions are available. That reduces confidence in a precise valuation or earnings outlook. *Supporting evidence: \"No SEC financial data is available for this security.\" ... \"No analyst coverage was published as of 2026-12-17.\" ... \"Insider transactions: not available for this security.\"* `Sources: Fundamentals, no date provided; Sentiment, 2026-12-17`\n- Broader market risk is visible in the latest global equity decline. The U.S. energy sector index fell 2.4% on falling oil prices. *Supporting evidence: \"The S&P 500 declined by 91.12 points (1.30%) to 6,893.46 points ... US energy sector index declined by 2.4% on falling oil prices\"* `Sources: en.apa.az, 2026-12-16`\n- A bullish offset is the ETF's 34.3% cushion above its 52-week closing low. The 2.66% distribution can also support demand if the sell-off becomes deep. *Supporting evidence: \"the close is ... +34.3% against the closing low\" and \"1.523 in all, 2.66% of this close\"* `Sources: Current market facts, 2026-12-16`\n- Another bullish offset is early momentum stabilization, with PVO positive and KDJ near lows. These signals are not yet a confirmed trend reversal. *Supporting evidence: \"2026-12-16: 3.325\" and \"2026-12-16: 11.287\"* `Sources: PVO line, 2026-12-16; KDJ %K (9), 2026-12-16`\n\n| Risk factor | Evidence from input | Impact | Possible offset |\n|---|---|---|---|\n| Crude price | EIA about $80 2027; sector fell 2.4% | High | 2.66% distribution; oversold KDJ |\n| Technical trend | Close below 50/200 avg and 50 EMA | Medium | PVO positive; above 52-week low |\n| Data gap | No SEC, analyst, or insider data | Medium | Technical, macro, and news still informative |\n| Market risk | Global equity decline | Medium | Financial conditions loose; stress below average |\n\n**The risk profile is asymmetric to the downside on oil, but oversold technicals and income provide some support; the missing fundamentals reduce confidence in a precise outcome.**\n\n## Valuation and Data Gaps\n\n**No direct valuation metrics are available, so the thesis must rely on market price, distribution yield, technicals, macro, and news.**\n\n- No SEC financial data or filings are available for this security. Therefore, revenue, earnings, expenses, assets, liabilities, and fund-level cash flows cannot be assessed. *Supporting evidence: \"No SEC financial data is available for this security.\"* `Sources: Fundamentals, no date provided`\n- No analyst coverage was published as of 2026-12-17. That means there are no target prices, rating changes, or consensus estimates to anchor expected return. *Supporting evidence: \"No analyst coverage was published as of 2026-12-17.\"* `Sources: Sentiment, 2026-12-17`\n- Insider transactions are not available for this security. This removes a potential signal of holder confidence or fund-management behavior. *Supporting evidence: \"Insider transactions: not available for this security.\"* `Sources: Sentiment, no date provided`\n- The only direct valuation-like metric available is the 12-month distribution yield of 2.66% of the 2026-12-16 close. That metric provides an income lens, not an earnings multiple. *Supporting evidence: \"1.523 in all, 2.66% of this close\"* `Sources: Current market facts, 2026-12-16`\n- News-based comparisons provide relative performance and fee/yield context, but they are not fundamental valuations. They should be treated as market context rather than independent evidence. *Supporting evidence: \"XLE has a lower expense ratio of 0.08% and a higher trailing-12-month dividend yield of 2.2% compared to the State Street SPDR S&P Oil & Gas Exploration & Production ETF (XOP) at 0.35% and 1.6%, respectively.\"* `Sources: news thesis, 2026-11-18, citing fool.com, 2026-10-23`\n- Technical levels provide practical support and resistance references. The 52-week low at 42.60 and high at 70.02 frame the current price. *Supporting evidence: \"52-week closing low 42.60 (2025-12-16) and closing high 70.02 (2026-10-30)\"* `Sources: Current market facts, 2026-12-16`\n\n| Data category | Availability | Consequence |\n|---|---|---|\n| SEC financial data | Not available | No revenue, earnings, balance sheet, or cash-flow assessment |\n| Analyst coverage | Not available | No target prices or consensus estimates |\n| Insider transactions | Not available | No insider-flow signal |\n| Valuation multiples | Not available | Use distribution yield and technical levels only |\n\n**The absence of fundamental and analyst data makes the investment case primarily market-based: yield, trend, news, and macro rather than earnings multiples or balance-sheet strength.**\n\n## Conclusion\n\n**Synthesizing the technical pullback, income support, oil-price news, macro data, and data gaps into a 12-month view.**\n\n- Our view is that the evidence supports a neutral 12-month total-return expectation, between -10% and +10%, rather than a clearly positive or negative outcome. This is our view from the cited data, not a projected return derived from financial statements.\n- The dominant bearish driver is the crude-price outlook, with the EIA projecting about $80 average crude in 2027 and the U.S. energy sector index falling 2.4% on falling oil prices. This is reinforced by the technical trend: the close is below the 50-session and 200-session averages and below the 50 EMA.\n- The dominant stabilizing drivers are the 2.66% 12-month distribution yield and early momentum stabilization, with KDJ %K at 11.287 and PVO positive at 3.325. These signals can cushion a sell-off but do not confirm a durable reversal.\n- The single most important risk that would change this neutral view is a sustained crude-price path materially below the EIA's about-$80 2027 forecast, which would push the 12-month total-return view below -10%. Conversely, a durable oil-price recovery would be the key positive inflection, but the current data do not yet support that as the base case.\n\n**The balance of available evidence favors a neutral stance: the income cushion and oversold technicals limit downside confidence, while the bearish crude-price outlook and broken trend prevent a clearly positive return view.**",
+ "inputs": {
+  "sources": [
+   {
+    "key": "macro",
+    "state": "read",
+    "as_of": "2026-12-17T10:08:14.557382Z",
+    "coverage": null
+   },
+   {
+    "key": "filings",
+    "state": "absent",
+    "as_of": null,
+    "coverage": null
+   },
+   {
+    "key": "insider",
+    "state": "absent",
+    "as_of": null,
+    "coverage": null
+   },
+   {
+    "key": "analyst",
+    "state": "absent",
+    "as_of": null,
+    "coverage": null
+   },
+   {
+    "key": "financials",
+    "state": "absent",
+    "as_of": null,
+    "coverage": null
+   },
+   {
+    "key": "technicals",
+    "state": "read",
+    "as_of": "2026-12-16",
+    "coverage": null
+   },
+   {
+    "key": "news",
+    "state": "read",
+    "as_of": "2026-12-17T10:08:14.557382Z",
+    "coverage": {
+     "window_days": 30,
+     "items": 2,
+     "read": 2
+    }
+   }
+  ],
+  "thesis": {
+   "revision": "rv_82e08fe975f8ff32",
+   "generated_at": "2026-11-18T08:42:39.132873Z"
+  }
+ },
+ "evidence": {
+  "article_ids": [
+   "art_2FIo",
+   "art_2glL"
+  ],
+  "thesis_revision": "rv_82e08fe975f8ff32",
+  "articles": [
+   {
+    "id": "art_2FIo",
+    "title": "Global stock market decline deepens",
+    "publisher": "en.apa.az",
+    "url": "https://en.apa.az/bourse/global-stock-market-decline-deepens-542580",
+    "published_at": "2026-12-16T04:55:00.000000Z",
+    "listed_at": "2026-12-16T07:00:00.000000Z",
+    "available_at": "2026-12-16T07:08:58.967054Z",
+    "article_time": "2026-12-16T04:55:00.000000Z",
+    "article_time_kind": "published",
+    "field_states": {}
+   },
+   {
+    "id": "art_2glL",
+    "title": "If Inflation Stays Hot, These 5 ETFs Could Be Smart Buys",
+    "publisher": "aol.com",
+    "url": "https://www.aol.com/articles/inflation-stays-hot-5-etfs-210502000.html",
+    "published_at": "2026-11-23T21:05:02.000000Z",
+    "listed_at": "2026-11-23T21:45:00.000000Z",
+    "available_at": "2026-11-23T21:52:46.633701Z",
+    "article_time": "2026-11-23T21:05:02.000000Z",
+    "article_time_kind": "published",
+    "field_states": {}
+   }
+  ],
+  "articles_total": 2
+ },
+ "method": {
+  "model": "tauric",
+  "input_id": "fedd85afa1a49afa62fb91b7e453ce68ac13a9dddca8cfe6520c76fb265ae9c0"
+ }
+}

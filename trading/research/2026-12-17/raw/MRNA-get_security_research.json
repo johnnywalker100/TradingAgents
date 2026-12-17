@@ -1,0 +1,13 @@
+{"object":"research.shared_report","instrument":{"key":"security:MRNA","name":"Moderna, Inc.","venue":"XNAS"},"authorship":"tauric_ai","data_session":"2026-12-16","prepared_for":"2026-12-17","generated_at":"2026-12-17T09:55:31.898760Z","known_at":"2026-12-17T09:49:09.284665Z","stance":"neutral","freshness":null,
+"inputs":{"technicals_as_of":"2026-12-16","analyst_as_of":"2026-12-17T00:39:19Z","thesis_revision":"rv_efe52599b72bab40"},
+"report_abridged":{
+"fundamentals":"TTM rev $2.5B; Q3'26 rev $1.31B (+29.2%), NI $162M (first profitable qtr), EPS 0.38; TTM NI -$2.8B, EPS -7.04; current ratio 3.62; TTM OCF -$1.8B; FY25 FCF -$2.06B; equity $6.8B.",
+"growth":"FY26 rev ~$2.4B (growth guide raised to 15-25%); 2027E ~$2.7B, loss ~-$1.6B. Intismeran Ph3 melanoma: -42% recurrence/death w/ Keytruda (58% full series). mFLUSIVA FDA approved Aug-2026, EU CHMP positive 12-11. mNEXSPIKE RWE. 45 programs. BLA target end-2026, may slip to 2027.",
+"technical":"Close 220.83 (2026-12-16); 52w closing low 29.49 (2025-12-31), high 269.00 (2026-11-09), -17.9%. 50-session avg 227.62 (-3.0%); 200-session avg 116.57 (+89.4%). MACD hist -3.335 (from +2.204 on 12-02). KDJ %J -9.362. ATR14 16.64 (~7.5%). Closes from 258.39 (12-07) to 220.83.",
+"sentiment":"Consensus hold (23: 1 SB/3 B/15 H/3 S/1 SS). PT mean 166.05 (-24.8%) / median 175 / high 305 / low 45. Deutsche Bank Sell (12-03), PT 175. CFO Hoge 20 sales $254.1M (10b5-1), no buys.",
+"risks":"Arbutus/Genevant: $950M paid + potential $1.3B if appeal fails ($2.25B total); safety-monitoring records; mFLUSIVA approval controversy; FCF yield -2.31% vs 10Y 4.84%; BLA slip.",
+"valuation":"Mkt cap $89.35B (404.6M sh x 220.83); ~36x TTM revenue.",
+"catalysts":"JPM Healthcare Conf 2027-01-11 5:15pm ET; intismeran BLA end-2026/early-2027; mFLUSIVA EU launch 2027; Arbutus appeal.",
+"conclusion":"NEUTRAL; expected 12-month return -10% to +10%. NOTE: report known_at 2026-12-17T09:49Z predates today's cancer-vaccine data release (+12.6% intraday per caller's 14:35Z quote)."},
+"evidence":{"article_ids":["art_2GGI","art_2G6X","art_2FEx"],"articles":[{"id":"art_2GGI","title":"Moderna Vaccine Safety System Overwhelmed, Records Show","publisher":"worthynews.com","article_time":"2026-12-16T19:47:15Z"},{"id":"art_2G6X","title":"Hanoi steps up investment cooperation with US businesses","publisher":"vietnamnet.vn","article_time":"2026-12-16T14:00:00Z"},{"id":"art_2FEx","title":"Hanoi steps up investment cooperation with US businesses","publisher":"vietnam.vnanet.vn","article_time":"2026-12-16T04:01:54Z"}],"articles_total":52},
+"_saved":{"tool":"Tauric get_security_research (articles_limit 3)","fetched":"2026-12-17","note":"inline result transcribed; report body abridged; no freshness object"}}

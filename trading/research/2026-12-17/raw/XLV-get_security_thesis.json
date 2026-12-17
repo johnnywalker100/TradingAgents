@@ -1,0 +1,433 @@
+{
+ "instrument": {
+  "key": "security:XLV",
+  "name": "State Street Health Care Select Sector SPDR ETF",
+  "currency": "USD",
+  "price_scale": 1,
+  "price_precision": 4,
+  "classification": {
+   "object_kind": "tradable",
+   "asset_class": "equity",
+   "instrument_type": "etf",
+   "underlying_asset_class": "equity",
+   "asset_subclass": null,
+   "registered": true
+  },
+  "venue": "ARCX",
+  "exchange_name": "NYSE Arca",
+  "continuous": null,
+  "listing": {
+   "id": "lst_1u",
+   "state": "listed",
+   "last_listed_date": null,
+   "delisting_reason": null
+  },
+  "field_states": {}
+ },
+ "point_in_time": {
+  "known_at": null,
+  "basis": {
+   "content": "current"
+  },
+  "since": null,
+  "recorded_since": null,
+  "complete": null,
+  "evidence": null,
+  "historical_vintages": null,
+  "segments": null,
+  "uncertain": null
+ },
+ "revision": "rv_3b64249f5bcc9f8f",
+ "authorship": "tauric_ai",
+ "content": {
+  "risks": [
+   {
+    "text": "Recent U.S. midterm elections resulted in a shift toward Democrats, raising concerns about increased regulatory scrutiny of pharmaceutical and insurance companies within the healthcare sector.",
+    "claim_id": "r1",
+    "article_ids": [
+     "art_2myh"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_24278f3b0acd49e7",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The proposed Break Up Big Medicine Act would prohibit health insurers, pharmacy benefit managers, and wholesale drug distributors from owning or controlling health care providers, directly targeting UnitedHealth's vertically integrated model.",
+    "claim_id": "r2",
+    "article_ids": [
+     "art_27Xu"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_8c3cbf41aa504b78",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The Centers for Medicare & Medicaid Services (CMS) proposed a new 'CRUSH' rule on Monday aimed at tightening oversight of Medicare Advantage plans and targeting fraud, waste, and abuse.",
+    "claim_id": "r3",
+    "article_ids": [
+     "art_27Xu"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_8c3cbf41aa504b78",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "UnitedHealth's fourth-quarter 2025 report showed GAAP EPS of $0.01, impacted by a $2.88 billion pre-tax charge that included $799 million in cyberattack recovery costs, while full-year 2025 adjusted medical care ratio rose to 88.9% due to CMS funding cuts and rising medical costs.",
+    "claim_id": "r4",
+    "article_ids": [
+     "art_27Xu"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_8c3cbf41aa504b78",
+      "item": 4
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Medicare Advantage membership has shrunk by 935,000 since year-end 2025, posing a continued challenge for the insurer.",
+    "claim_id": "r5",
+    "article_ids": [
+     "art_27Xu"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_8c3cbf41aa504b78",
+      "item": 5
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "drivers": [
+   {
+    "text": "XLV is up 19% year-to-date in 2026, nearly tripling the return of the S&P 500 as investors rotate away from AI and technology stocks.",
+    "claim_id": "d1",
+    "article_ids": [
+     "art_2myh"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_24278f3b0acd49e7",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "XLV has outperformed the S&P 500 in four bear markets since its 1998 launch and has outperformed the S&P 500 over the past three months, a performance attributed to resilient healthcare demand.",
+    "claim_id": "d2",
+    "article_ids": [
+     "art_2C5D"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_76934cfd933d4d2b",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Healthcare stocks have outperformed the S&P 500's information-technology sector by roughly 25 percentage points over the past three months, with XLV holding up significantly better than the Nasdaq Composite Index and the S&P 500, which are barely in positive territory year to date.",
+    "claim_id": "d3",
+    "article_ids": [
+     "art_2Dfc"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_c1dc0da75db24035",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "XLV is up 19% year to date in 2026, exhibiting a current volatility of 22.7%, which is lower than the S&P 500's 26.6% volatility.",
+    "claim_id": "d4",
+    "article_ids": [
+     "art_2o28"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_5c6595b5d3ad4239",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Major healthcare holdings including Eli Lilly, Johnson & Johnson, AbbVie, and Merck have posted double-digit gains in 2026, with year-to-date increases of 31%, 33%, 32%, and 34%, respectively.",
+    "claim_id": "d5",
+    "article_ids": [
+     "art_2o28"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_5c6595b5d3ad4239",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Healthcare stocks are characterized as a defensive play against recession that offers growth potential driven by revenue from new blockbuster drugs.",
+    "claim_id": "d6",
+    "article_ids": [
+     "art_2o28"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_5c6595b5d3ad4239",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "catalysts": [
+   {
+    "date": null,
+    "text": "Progress of the Break Up Big Medicine Act introduced by Sen. Elizabeth Warren and Sen. Josh Hawley",
+    "timing_stated": "Progress of the Break Up Big Medicine Act introduced by Sen. Elizabeth Warren and Sen. Josh Hawley",
+    "timing_status": "undated"
+   },
+   {
+    "date": null,
+    "text": "Implementation details of the CMS 'CRUSH' rule for Medicare Advantage oversight",
+    "timing_stated": "Implementation details of the CMS 'CRUSH' rule for Medicare Advantage oversight",
+    "timing_status": "undated"
+   },
+   {
+    "date": null,
+    "text": "UnitedHealth's Medicare Advantage membership trends following the 935,000 decline since year-end 2025",
+    "timing_stated": "UnitedHealth's Medicare Advantage membership trends following the 935,000 decline since year-end 2025",
+    "timing_status": "undated"
+   },
+   {
+    "date": null,
+    "text": "Monitor potential regulatory developments affecting pharmaceutical and insurance companies following the shift toward Democrats in the U.S. midterm elections.",
+    "timing_stated": "Monitor potential regulatory developments affecting pharmaceutical and insurance companies following the shift toward Democrats in the U.S. midterm elections.",
+    "timing_status": "undated"
+   }
+  ],
+  "narrative": "XLV has delivered strong year-to-date gains in 2026, outperforming the S&P 500 and holding up better than the Nasdaq Composite during a recent correction. The fund's relative strength is attributed to resilient healthcare demand, a defensive profile, and a favorable historical December performance pattern. However, the sector faces headwinds from a shift toward Democrats in the U.S. midterm elections, which has raised concerns about increased regulatory scrutiny of pharmaceutical and insurance companies, alongside specific legislative proposals targeting health care conglomerates.",
+  "open_questions": [
+   "How will the shift toward Democrats in the U.S. midterm elections impact regulatory scrutiny of pharmaceutical and insurance companies?",
+   "What are the implementation details of the CMS 'CRUSH' rule for Medicare Advantage oversight?",
+   "How will UnitedHealth's Medicare Advantage membership trends evolve following the 935,000 decline since year-end 2025?"
+  ],
+  "instruments": []
+ },
+ "superseded": false,
+ "evidence": {
+  "digests": [
+   "dg_8c3cbf41aa504b78",
+   "dg_24278f3b0acd49e7",
+   "dg_5c6595b5d3ad4239",
+   "dg_76934cfd933d4d2b",
+   "dg_c1dc0da75db24035"
+  ],
+  "cutoff_at": "2026-12-15T08:36:48.204525Z"
+ },
+ "articles": [
+  {
+   "id": "art_2myh",
+   "title": "This ETF Has Nearly Quadrupled the S&P 500's Return in 2026. Could Buying It Today Set You Up for Life?",
+   "publisher": "fool.com",
+   "url": "https://www.fool.com/investing/2026/11/30/etf-xlv-nearly-quadrupled-sp-500-return-2026-buying-today-set-you-up-for-life/?source=iedfolrf0000001",
+   "published_at": "2026-11-30T12:15:01.000000Z",
+   "listed_at": "2026-11-30T14:00:00.000000Z",
+   "available_at": "2026-11-30T14:12:04.410445Z",
+   "article_time": "2026-11-30T12:15:01.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_27Xu",
+   "title": "Your \"Safe\" Health Care ETF Just Got Hit by UnitedHealth Again",
+   "publisher": "247wallst.com",
+   "url": "https://247wallst.com/investing/etf/2026/11/17/your-safe-health-care-etf-just-got-hit-by-unitedhealth-again/",
+   "published_at": "2026-11-17T16:47:29.000000Z",
+   "listed_at": "2026-11-17T17:15:00.000000Z",
+   "available_at": "2026-11-17T17:41:51.232572Z",
+   "article_time": "2026-11-17T16:47:29.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2C5D",
+   "title": "History Says These Are the Smartest ETFs to Own When the Next Bear Market Arrives",
+   "publisher": "fool.com",
+   "url": "https://www.fool.com/investing/2026/12/12/history-says-these-are-the-smartest-etfs-to-own-when-the-next-bear-market-arrives/?source=iedfolrf0000001",
+   "published_at": "2026-12-12T10:25:02.000000Z",
+   "listed_at": "2026-12-12T12:45:00.000000Z",
+   "available_at": "2026-12-12T14:00:57.867269Z",
+   "article_time": "2026-12-12T10:25:02.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2Dfc",
+   "title": "Healthcare Stocks Are Crushing the Market in 2026. History Says December Could Bring More Gains",
+   "publisher": "fool.com",
+   "url": "https://www.fool.com/investing/2026/12/14/healthcare-stocks-are-crushing-the-market-in-2026-history-says-december-could-bring-more-gains/?source=iedfolrf0000001",
+   "published_at": "2026-12-14T10:06:02.000000Z",
+   "listed_at": "2026-12-14T12:15:00.000000Z",
+   "available_at": "2026-12-14T12:25:53.735571Z",
+   "article_time": "2026-12-14T10:06:02.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2o28",
+   "title": "Looking For a Sector That's Less Volatile Than Energy and Tech? Try This One.",
+   "publisher": "aol.com",
+   "url": "https://www.aol.com/articles/looking-sector-thats-less-volatile-160502000.html",
+   "published_at": "2026-12-01T16:05:02.000000Z",
+   "listed_at": "2026-12-01T16:45:00.000000Z",
+   "available_at": "2026-12-01T16:55:31.768875Z",
+   "article_time": "2026-12-01T16:05:02.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  }
+ ],
+ "digest_items": [
+  {
+   "digest": "dg_24278f3b0acd49e7",
+   "item": 2,
+   "text": "Recent U.S. midterm elections resulted in a shift toward Democrats, raising concerns about increased regulatory scrutiny of pharmaceutical and insurance companies within the healthcare sector.",
+   "digest_date": "2026-12-01",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLV"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_8c3cbf41aa504b78",
+   "item": 2,
+   "text": "The proposed Break Up Big Medicine Act would prohibit health insurers, pharmacy benefit managers, and wholesale drug distributors from owning or controlling health care providers, directly targeting UnitedHealth's vertically integrated model.",
+   "digest_date": "2026-11-18",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLV"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_8c3cbf41aa504b78",
+   "item": 3,
+   "text": "The Centers for Medicare & Medicaid Services (CMS) proposed a new 'CRUSH' rule on Monday aimed at tightening oversight of Medicare Advantage plans and targeting fraud, waste, and abuse.",
+   "digest_date": "2026-11-18",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLV"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_8c3cbf41aa504b78",
+   "item": 4,
+   "text": "UnitedHealth's fourth-quarter 2025 report showed GAAP EPS of $0.01, impacted by a $2.88 billion pre-tax charge that included $799 million in cyberattack recovery costs, while full-year 2025 adjusted medical care ratio rose to 88.9% due to CMS funding cuts and rising medical costs.",
+   "digest_date": "2026-11-18",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLV"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_8c3cbf41aa504b78",
+   "item": 5,
+   "text": "Medicare Advantage membership has shrunk by 935,000 since year-end 2025, posing a continued challenge for the insurer, although the stock has recovered 22.18% year to date.",
+   "digest_date": "2026-11-18",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLV"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_24278f3b0acd49e7",
+   "item": 0,
+   "text": "The State Street Health Care Select Sector SPDR ETF (XLV) is up 19% year-to-date in 2026, nearly tripling the return of the S&P 500 as investors rotate away from AI and technology stocks.",
+   "digest_date": "2026-12-01",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLV"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_76934cfd933d4d2b",
+   "item": 1,
+   "text": "The State Street Health Care Select Sector SPDR ETF (XLV) has outperformed the S&P 500 in four bear markets since its 1998 launch and has outperformed the S&P 500 over the past three months, a performance attributed to resilient healthcare demand.",
+   "digest_date": "2026-12-14",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLV"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_c1dc0da75db24035",
+   "item": 0,
+   "text": "Healthcare stocks have outperformed the S&P 500's information-technology sector by roughly 25 percentage points over the past three months, with the State Street Health Care Select Sector SPDR Fund (XLV) holding up significantly better than the Nasdaq Composite Index and the S&P 500, which are barely in positive territory year to date.",
+   "digest_date": "2026-12-15",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLV"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_5c6595b5d3ad4239",
+   "item": 0,
+   "text": "The State Street Health Care Select Sector SPDR ETF (XLV) is up 19% year to date in 2026, exhibiting a current volatility of 22.7%, which is lower than the S&P 500's 26.6% volatility.",
+   "digest_date": "2026-12-02",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLV"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_5c6595b5d3ad4239",
+   "item": 1,
+   "text": "Major healthcare holdings including Eli Lilly, Johnson & Johnson, AbbVie, and Merck have posted double-digit gains in 2026, with year-to-date increases of 31%, 33%, 32%, and 34%, respectively.",
+   "digest_date": "2026-12-02",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLV"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_5c6595b5d3ad4239",
+   "item": 2,
+   "text": "Healthcare stocks are characterized as a defensive play against recession that offers growth potential driven by revenue from new blockbuster drugs.",
+   "digest_date": "2026-12-02",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:XLV"
+   },
+   "field_states": {}
+  }
+ ],
+ "generated_at": "2026-12-15T08:37:10.408359Z",
+ "field_states": {}
+}

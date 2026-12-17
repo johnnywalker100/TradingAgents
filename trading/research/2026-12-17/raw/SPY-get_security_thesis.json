@@ -1,0 +1,449 @@
+{
+ "instrument": {
+  "key": "security:SPY",
+  "name": "State Street SPDR S&P 500 ETF Trust",
+  "currency": "USD",
+  "price_scale": 1,
+  "price_precision": 4,
+  "classification": {
+   "object_kind": "tradable",
+   "asset_class": "equity",
+   "instrument_type": "etf",
+   "underlying_asset_class": "equity",
+   "asset_subclass": null,
+   "registered": true
+  },
+  "venue": "ARCX",
+  "exchange_name": "NYSE Arca",
+  "continuous": null,
+  "listing": {
+   "id": "lst_19",
+   "state": "listed",
+   "last_listed_date": null,
+   "delisting_reason": null
+  },
+  "field_states": {}
+ },
+ "point_in_time": {
+  "known_at": null,
+  "basis": {
+   "content": "current"
+  },
+  "since": null,
+  "recorded_since": null,
+  "complete": null,
+  "evidence": null,
+  "historical_vintages": null,
+  "segments": null,
+  "uncertain": null
+ },
+ "revision": "rv_5c2ed64b05309c73",
+ "authorship": "tauric_ai",
+ "content": {
+  "risks": [
+   {
+    "text": "The Federal Reserve raised rates on December 9 by a 12-0 vote, lifting its target range to 4% to 4.25%, while the 10-year Treasury yield stands at 4.845% and SPY is trading at roughly 23 times earnings.",
+    "claim_id": "r1",
+    "article_ids": [
+     "art_2EEB"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_870e91e753674812",
+      "item": 4
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "A potential government shutdown beginning at 12:01 a.m. on Saturday, December 12, coincides with a Federal Reserve decision on Wednesday, December 9, and the November CPI report on Thursday, December 10.",
+    "claim_id": "r2",
+    "article_ids": [
+     "art_2uhz"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_691cc083c7cd4861",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The Shiller CAPE ratio for the S&P 500 is currently at 40, a level last seen during the peak of the 2000 tech bubble, while the Buffett indicator is at or near all-time highs at approximately 250%.",
+    "claim_id": "r3",
+    "article_ids": [
+     "art_2bEK"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_0d5b5b97217044bf",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "NVIDIA (NVDA) fell 3.07% to $123.62 on Monday, hitting a 52-week low, which significantly impacted broad index funds due to its 4.95% weighting in SPY.",
+    "claim_id": "r4",
+    "article_ids": [
+     "art_2EXC"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_870e91e753674812",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The administration is reportedly preparing to raise tariffs on China, the European Union, and 14 other economies based on Section 301 investigations.",
+    "claim_id": "r5",
+    "article_ids": [
+     "art_2iQB"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_f76ae18aa26f4b0c",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "JPMorgan strategist Dubravko Lakos-Bujas cut his year-end 2027 S&P 500 target by 6% to 7,700 from 8,200, making it the lowest major call on Wall Street, while trimming the 2027 earnings estimate to $415 a share from $430 on AI financing and regulatory risks.",
+    "claim_id": "r6",
+    "article_ids": [
+     "art_2FZH"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_45c3f6727b8d4bf7",
+      "item": 0
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "drivers": [
+   {
+    "text": "The S&P 500 index has cooled to a 6.6% price gain and 7.8% total return through early December 2026, following annual price gains of 24.2% in 2023, 23.3% in 2024, and 16.4% in 2025.",
+    "claim_id": "d1",
+    "article_ids": [
+     "art_2C5x"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_11c601dc9cdb44b0",
+      "item": 2
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Through three quarterly payments in 2026, the State Street SPDR S&P 500 ETF Trust has paid $5.59 per share, which is about 6% higher than the same point in 2025.",
+    "claim_id": "d2",
+    "article_ids": [
+     "art_2CTG"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_11c601dc9cdb44b0",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "The forward price-to-earnings ratio for the State Street SPDR S&P 500 ETF (SPY) is 19, the lowest since the end of 2023, despite the S&P 500 gaining more than 100% since the beginning of 2023.",
+    "claim_id": "d3",
+    "article_ids": [
+     "art_2bEK"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_0d5b5b97217044bf",
+      "item": 1
+     }
+    ],
+    "instruments": []
+   },
+   {
+    "text": "Goldman Sachs and UBS project S&P 500 targets of 8,200 to 8,700 by late 2027.",
+    "claim_id": "d4",
+    "article_ids": [
+     "art_2C5x"
+    ],
+    "digest_refs": [
+     {
+      "digest": "dg_11c601dc9cdb44b0",
+      "item": 3
+     }
+    ],
+    "instruments": []
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2026-12-15",
+    "text": "The G20 summit in Miami on December 15, where President Trump and Chinese President Xi Jinping are scheduled to discuss extending a trade truce that expires January 10.",
+    "timing_stated": "December 15",
+    "timing_status": "past"
+   },
+   {
+    "date": null,
+    "text": "Monitor the Producer Price Index (PPI) data, with Continuum Economics forecasting November headline PPI to fall 0.1% from October, bringing the yearly rate down to 5.9%.",
+    "timing_stated": "",
+    "timing_status": "undated"
+   },
+   {
+    "date": null,
+    "text": "Joe Terranova of Virtus Investment Partners expects year-end tax-loss selling pressure to dissipate by the end of the week, stating that stabilization in the current deleveraging process is the best-case scenario for the market.",
+    "timing_stated": "by the end of the week",
+    "timing_status": "undated"
+   }
+  ],
+  "narrative": "SPY closed at $688.57 on December 16, 2026, marking its lowest close since April 13 and sitting 11.8% below its October 6 record. The fund fell 8.72% in the month ended December 15, reducing its year-to-date gain to 0.98%, while the CBOE Volatility Index closed at 25.40 on December 15. JPMorgan cut its year-end 2027 S&P 500 target to 7,700, the lowest major call on Wall Street, and Goldman Sachs raised its recession odds to 20%, as investors monitor year-end tax-loss selling and deleveraging pressures.",
+  "open_questions": [
+   "Whether the S&P 500's decline from the November 27 close is met with buyers, as characterized by Jim Cramer.",
+   "The timing, rates, and effective dates of the new Section 301 tariffs on 16 economies.",
+   "Whether the market rally continues toward the 7250-7350 target or reverses as strategists suggest.",
+   "Whether the VIX remains above 25 into January, which may indicate deleveraging continues to pressure prices."
+  ],
+  "instruments": []
+ },
+ "superseded": false,
+ "evidence": {
+  "digests": [
+   "dg_b1cb3e3039b14c0e",
+   "dg_f9f01450eb744f38",
+   "dg_a1e9ca7f233a4569",
+   "dg_0d5b5b97217044bf",
+   "dg_17fe4876a4824198",
+   "dg_ab3ef78783424b16",
+   "dg_86509483eea34a50",
+   "dg_f76ae18aa26f4b0c",
+   "dg_6c76f99ae49a44b1",
+   "dg_aa4466a03cff42a9",
+   "dg_691cc083c7cd4861",
+   "dg_a99666dc8af848e4",
+   "dg_11c601dc9cdb44b0",
+   "dg_870e91e753674812",
+   "dg_45c3f6727b8d4bf7"
+  ],
+  "cutoff_at": "2026-12-17T08:34:57.530603Z"
+ },
+ "articles": [
+  {
+   "id": "art_2EEB",
+   "title": "Stock Futures Rise After the S&P 500 Slides Back Into a Correction",
+   "publisher": "247wallst.com",
+   "url": "https://247wallst.com/investing/2026/12/15/stock-futures-rise-after-the-sp-500-slides-back-into-a-correction/",
+   "published_at": "2026-12-15T12:07:05.000000Z",
+   "listed_at": "2026-12-15T12:30:00.000000Z",
+   "available_at": "2026-12-15T13:33:37.426379Z",
+   "article_time": "2026-12-15T12:07:05.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2uhz",
+   "title": "A Government Shutdown Could Hit Dec. 11, the Same Week as the Fed Decision and CPI",
+   "publisher": "aol.com",
+   "url": "https://www.aol.com/articles/government-shutdown-could-hit-dec-154734000.html",
+   "published_at": "2026-12-05T15:47:34.000000Z",
+   "listed_at": "2026-12-05T17:15:00.000000Z",
+   "available_at": "2026-12-05T17:20:47.110040Z",
+   "article_time": "2026-12-05T15:47:34.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2bEK",
+   "title": "The Stock Market Is Sounding an Alarm, But History Has Good News for Investors",
+   "publisher": "aol.com",
+   "url": "https://www.aol.com/articles/stock-market-sounding-alarm-history-110500000.html",
+   "published_at": "2026-11-19T11:05:00.000000Z",
+   "listed_at": "2026-11-19T12:00:00.000000Z",
+   "available_at": "2026-11-19T12:20:02.605870Z",
+   "article_time": "2026-11-19T11:05:00.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2EXC",
+   "title": "The S&P 500 Fell 1.1% Monday. Here's What That Cost a Retiree With $500,000 in an Index Fund",
+   "publisher": "247wallst.com",
+   "url": "https://247wallst.com/investing/etf/2026/12/15/the-sp-500-fell-1-1-monday-heres-what-that-cost-a-retiree-with-500000-in-an-index-fund/",
+   "published_at": "2026-12-15T16:43:34.000000Z",
+   "listed_at": "2026-12-15T17:00:00.000000Z",
+   "available_at": "2026-12-15T17:43:12.832699Z",
+   "article_time": "2026-12-15T16:43:34.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2iQB",
+   "title": "Liberation Day Round 2.0? The Next Wave of Trump Tariffs Is Reportedly Close",
+   "publisher": "247wallst.com",
+   "url": "https://247wallst.com/investing/2026/11/25/liberation-day-round-2-0-the-next-wave-of-trump-tariffs-is-reportedly-close/",
+   "published_at": "2026-11-25T12:02:49.000000Z",
+   "listed_at": "2026-11-25T14:00:00.000000Z",
+   "available_at": "2026-11-25T14:42:41.385817Z",
+   "article_time": "2026-11-25T12:02:49.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2FZH",
+   "title": "JPMorgan Now Has Wall Street's Lowest S&P 500 Target for 2027",
+   "publisher": "aol.com",
+   "url": "https://www.aol.com/articles/jpmorgan-now-wall-street-lowest-120720000.html",
+   "published_at": "2026-12-16T12:07:20.000000Z",
+   "listed_at": "2026-12-16T12:45:00.000000Z",
+   "available_at": "2026-12-16T13:36:09.819538Z",
+   "article_time": "2026-12-16T12:07:20.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2C5x",
+   "title": "History Says 2027 Could Be a Bumpy Ride for Stocks. Here Are 3 Moves I'd Make Before January.",
+   "publisher": "fool.com",
+   "url": "https://www.fool.com/investing/2026/12/12/history-says-2027-could-be-a-bumpy-ride-for-stocks-here-are-3-moves-i-d-make-before-january/?source=iedfolrf0000001",
+   "published_at": "2026-12-12T11:23:01.000000Z",
+   "listed_at": "2026-12-12T12:45:00.000000Z",
+   "available_at": "2026-12-12T14:00:51.351687Z",
+   "article_time": "2026-12-12T11:23:01.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  },
+  {
+   "id": "art_2CTG",
+   "title": "If Another Stock Market Crash Comes, History Says What Happens to Index Fund Dividends",
+   "publisher": "aol.com",
+   "url": "https://www.aol.com/articles/another-stock-market-crash-comes-013902000.html",
+   "published_at": "2026-12-14T01:39:02.000000Z",
+   "listed_at": "2026-12-14T02:45:00.000000Z",
+   "available_at": "2026-12-14T03:04:43.313187Z",
+   "article_time": "2026-12-14T01:39:02.000000Z",
+   "article_time_kind": "published",
+   "field_states": {}
+  }
+ ],
+ "digest_items": [
+  {
+   "digest": "dg_870e91e753674812",
+   "item": 4,
+   "text": "The Federal Reserve raised rates on December 9 by a 12-0 vote, lifting its target range to 4% to 4.25%, while the 10-year Treasury yield stands at 4.845% and SPY is trading at roughly 23 times earnings.",
+   "digest_date": "2026-12-16",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:SPY"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_691cc083c7cd4861",
+   "item": 1,
+   "text": "A potential government shutdown beginning at 12:01 a.m. on Saturday, December 12, coincides with a Federal Reserve decision on Wednesday, December 9, and the November CPI report on Thursday, December 10.",
+   "digest_date": "2026-12-07",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:SPY"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_0d5b5b97217044bf",
+   "item": 0,
+   "text": "The Shiller CAPE ratio for the S&P 500 is currently at 40, a level last seen during the peak of the 2000 tech bubble, while the Buffett indicator is at or near all-time highs at approximately 250%.",
+   "digest_date": "2026-11-20",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:SPY"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_870e91e753674812",
+   "item": 2,
+   "text": "NVIDIA (NVDA) fell 3.07% to $123.62 on Monday, hitting a 52-week low, which significantly impacted broad index funds due to its 4.95% weighting in SPY.",
+   "digest_date": "2026-12-16",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:SPY"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_f76ae18aa26f4b0c",
+   "item": 3,
+   "text": "The administration is reportedly preparing to raise tariffs on China, the European Union, and 14 other economies based on Section 301 investigations, with SPY falling 0.51% to 718.58 on November 24 as the market reaction was described as muted compared to April 2025.",
+   "digest_date": "2026-11-27",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:SPY"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_45c3f6727b8d4bf7",
+   "item": 0,
+   "text": "JPMorgan strategist Dubravko Lakos-Bujas cut his year-end 2027 S&P 500 target by 6% to 7,700 from 8,200, making it the lowest major call on Wall Street, while trimming the 2027 earnings estimate to $415 a share from $430 on AI financing and regulatory risks.",
+   "digest_date": "2026-12-17",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:SPY"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_11c601dc9cdb44b0",
+   "item": 2,
+   "text": "The S&P 500 has cooled to a 6.6% price gain and 7.8% total return through early December 2026, following annual price gains of 24.2% in 2023, 23.3% in 2024, and 16.4% in 2025.",
+   "digest_date": "2026-12-14",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:SPY"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_11c601dc9cdb44b0",
+   "item": 1,
+   "text": "Through three quarterly payments in 2026, the State Street SPDR S&P 500 ETF Trust has paid $5.59 per share, which is about 6% higher than the same point in 2025.",
+   "digest_date": "2026-12-14",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:SPY"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_0d5b5b97217044bf",
+   "item": 1,
+   "text": "The forward price-to-earnings ratio for the State Street SPDR S&P 500 ETF (SPY) is 19, the lowest since the end of 2023, despite the S&P 500 gaining more than 100% since the beginning of 2023.",
+   "digest_date": "2026-11-20",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:SPY"
+   },
+   "field_states": {}
+  },
+  {
+   "digest": "dg_11c601dc9cdb44b0",
+   "item": 3,
+   "text": "Goldman Sachs and UBS project S&P 500 targets of 8,200 to 8,700 by late 2027, while the State Street SPDR S&P 500 ETF Trust experienced an 11.6% slide from its October 6 record high.",
+   "digest_date": "2026-12-14",
+   "scope_type": "security",
+   "instrument": {
+    "key": "security:SPY"
+   },
+   "field_states": {}
+  }
+ ],
+ "generated_at": "2026-12-17T08:35:18.189760Z",
+ "field_states": {}
+}

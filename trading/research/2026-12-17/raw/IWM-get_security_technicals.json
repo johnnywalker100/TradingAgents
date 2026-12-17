@@ -1,0 +1,73 @@
+{
+ "instrument": {
+  "key": "security:IWM",
+  "name": "iShares Russell 2000 ETF",
+  "currency": "USD",
+  "price_scale": 1,
+  "price_precision": 4,
+  "classification": {
+   "object_kind": "tradable",
+   "asset_class": "equity",
+   "instrument_type": "etf",
+   "underlying_asset_class": "equity",
+   "asset_subclass": null,
+   "registered": true
+  },
+  "venue": "ARCX",
+  "exchange_name": "NYSE Arca",
+  "continuous": null,
+  "listing": {
+   "id": "lst_B",
+   "state": "listed",
+   "last_listed_date": null,
+   "delisting_reason": null
+  },
+  "field_states": {}
+ },
+ "price_basis": "split_dividend_adjusted",
+ "through": "2026-12-16",
+ "last_value": {
+  "value": 258.46,
+  "date": "2026-12-16"
+ },
+ "window": {
+  "bars": 501,
+  "missing": [],
+  "settled_through": "2026-12-15"
+ },
+ "volume_available": true,
+ "rsi": 36.452,
+ "macd": -3.6873,
+ "macd_signal": -2.4047,
+ "macd_histogram": -1.2826,
+ "stochastic_k": 13.5018,
+ "stochastic_d": 25.1567,
+ "cci": -134.8969,
+ "roc": 0.7366,
+ "sma_50": 272.4966,
+ "sma_200": 278.1703,
+ "ema_10": 263.9162,
+ "ema_50": 272.4336,
+ "bb_upper": 280.0694,
+ "bb_middle": 267.1604,
+ "bb_lower": 254.2513,
+ "atr": 4.9991,
+ "atr_5": 4.8153,
+ "z_score_75": -2.1538,
+ "pvo": 1.967,
+ "mfi": 38.7507,
+ "adx": 37.2401,
+ "vwma": 265.647,
+ "ichimoku": {
+  "conversion_line": 266.2905,
+  "base_line": 268.9292,
+  "span_a": 276.9891,
+  "span_b": 283.5935,
+  "cloud_top": 283.5935,
+  "cloud_bottom": 276.9891
+ },
+ "sma50_vs_sma200": "below",
+ "price_vs_sma50": "below",
+ "price_vs_sma200": "below",
+ "field_states": {}
+}
