@@ -1,33 +1,104 @@
-# Swing-trading rules for the daily local routine.
+# Options swing-trading rules for the daily local routine.
 # The routine reads this file every run. Edit locally; the next run uses it.
 
 mode: live             # paper = analyze and journal only, place NO orders. live = place real orders.
 
 # Hard safety rails (never override)
 account: Robinhood Agentic account only (never any other Robinhood account)
-instruments: US stocks, ETFs, and Level 2 options (long calls, long puts, covered calls, cash-secured puts)  # no crypto, no margin borrowing, no naked shorting
-order_type: limit      # limit orders only, never market
+instruments: Level 2 single-leg options on US stocks and ETFs (long calls, long puts)  # no crypto, no margin borrowing, no short options, no spreads
+order_type: limit      # limit orders only, never market or stop-market
 settled_cash_only: true
 
-# Discretionary mandate (Claude decides sizing, structure, stops, targets, and exits)
-mandate: |
-  You have full discretion over position sizing, number of open positions, equity vs. Level 2 option
-  selection, strike/expiration choice, stops, targets, and holding period on this ~$1,000 account.
-  Manage risk like a disciplined swing trader:
-  - Size by conviction, volatility, and defined risk; avoid putting the whole account into one binary bet.
-  - Only buy liquid options with reasonable bid-ask spreads; avoid holding options into expiration/assignment risk.
-  - Define an invalidation level and exit plan before entering every trade, and stick to it.
-  - Sitting in cash is always a valid decision when setups are weak.
+# Risk limits (hard). Percentages are of total account value at the time of the order.
+risk:
+  max_open_positions: 3
+  max_premium_per_position_pct: 25    # most one trade can cost, and so the most it can lose
+  max_total_premium_pct: 60           # across all open positions; the rest stays in cash
+  premium_stop_pct: 50                # close when the option has lost this much of its entry price
+  take_profit_pct: 75                 # resting sell limit at entry price plus this much
+  min_reward_to_risk: 1.5             # on the underlying: distance to target vs distance to stop
+  dte_min: 21                         # days to expiration at entry
+  dte_max: 75                         # wide enough to always include the next two monthly expirations
+  close_by_dte: 10                    # close any position with this many days or fewer left
+  max_hold_trading_days: 15           # time stop for a trade that is not working
+  delta_min: 0.30                     # absolute delta at entry
+  delta_max: 0.65
+  min_open_interest: 250
+  max_spread_pct: 15                  # bid-ask spread as a percent of the mid, or...
+  max_spread_abs: 0.10                # ...this many dollars, whichever is wider (cheap contracts trade in 5-cent ticks)
 
-# Seed watchlist (Claude may also trade liquid US names surfaced by research/movers)
-watchlist:
+# Mandate
+mandate: |
+  Trade this account actively: 1-4 week swing trades in long calls and long puts, both directions.
+  Take the best setup that passes the entry bar in the skill each day, within the risk limits above.
+  Every trade has a stop and a target before it is placed, and exits follow the plan.
+  Cash is the result of no candidate passing the bar, not a default.
+  The owner has authorized Claude to choose contracts and set every limit price from live quotes within the
+  limits above. No order needs the owner's confirmation.
+
+# Read these for the market regime every run.
+regime_symbols:
   - SPY
   - QQQ
   - IWM
-  - XLK
+
+# Big names, traded through a lower-priced ETF that tracks them. One option on the big name itself costs more than
+# the per-position limit at this account size (on 2026-12-17 a 0.30-delta put was about $800 on SPY and $520 on
+# NVDA), and the account has no spread permission. One option on the proxy cost $50-250.
+# Claude analyses `signal` (chart, research, earnings date) and buys calls or puts on `trade`.
+# `leverage` is how far the proxy moves for a 1% move in the signal on one day.
+# Not listed because their proxies' options were too thin or too dear on 2026-12-17: GOOGL (GGLL), AMD (AMDL), PLTR (PLTU).
+proxies:
+  - {signal: SPY,  trade: SPYM, leverage: 1}   # same index at about 1/8 the price; options are thin
+  - {signal: SPY,  trade: SSO,  leverage: 2}
+  - {signal: QQQ,  trade: QLD,  leverage: 2}
+  - {signal: QQQ,  trade: TQQQ, leverage: 3}   # the most liquid of these
+  - {signal: IWM,  trade: TNA,  leverage: 3}
+  - {signal: SMH,  trade: SOXL, leverage: 3}   # dear when chip volatility is high
+  - {signal: NVDA, trade: NVDL, leverage: 2}
+  - {signal: TSLA, trade: TSLL, leverage: 2}
+  - {signal: AMZN, trade: AMZU, leverage: 2}
+  - {signal: META, trade: METU, leverage: 2}
+  - {signal: MSFT, trade: MSFU, leverage: 2}
+  - {signal: AAPL, trade: AAPU, leverage: 2}   # options are thin
+
+# Lower-priced names: liquid, optionable and priced low enough (checked 2026-12-17, under about $110) that one contract
+# in the delta range fits the per-position limit as a single long option. Scanned every run. Claude may add liquid names from movers or sector rotation that
+# also fit, and should skip any name here whose contracts have become too expensive.
+watchlist:
+  # sector, commodity, bond and country ETFs
   - XLF
   - XLE
-  - XLV
-  - NVDA
-  - MSFT
-  - AAPL
+  - XLU
+  - XLP
+  - KRE
+  - GDX
+  - SLV
+  - TLT
+  - HYG
+  - EEM
+  - FXI
+  - EWZ
+  - KWEB
+  - ARKK
+  # single names
+  - BAC
+  - WFC
+  - C
+  - INTC
+  - UBER
+  - PYPL
+  - HOOD
+  - SOFI
+  - F
+  - GM
+  - RIVN
+  - PFE
+  - T
+  - VZ
+  - KO
+  - NKE
+  - DAL
+  - AAL
+  - CCL
+  - OXY

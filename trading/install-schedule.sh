@@ -22,7 +22,7 @@ case "$cmd" in
     launchctl bootout "$DOMAIN/$LABEL" 2>/dev/null || true
     launchctl bootstrap "$DOMAIN" "$TARGET"
     echo "Installed and loaded $LABEL ($TARGET)."
-    echo "Schedule: Mon–Fri at 09:35 local time."
+    echo "Schedule: Mon–Fri at 09:35 (full run), 12:30 and 15:30 (position checks), local time."
     ;;
   uninstall)
     launchctl bootout "$DOMAIN/$LABEL" 2>/dev/null || true
