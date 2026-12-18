@@ -1,1 +1,26 @@
-{"positions": [], "closed": []}
+{
+  "positions": [
+    {
+      "symbol": "METU",
+      "signal_symbol": "META",
+      "leverage": 2,
+      "option_id": "a7165ee7-1b04-45c3-ae3a-dd31667fbf79",
+      "type": "call",
+      "strike": 28.0,
+      "expiration": "2027-01-15",
+      "quantity": 1,
+      "opened": "2026-12-18",
+      "entry_premium": 2.10,
+      "underlying_at_entry": 714.40,
+      "underlying_stop": 687.00,
+      "underlying_target": 760.00,
+      "premium_stop": 1.05,
+      "premium_target": 3.70,
+      "take_profit_order_id": "6b256aad-ed6f-486e-b39e-c00761f5acd5",
+      "entry_order_id": "6b256a98-858f-47e9-a499-805f15e2bd6a",
+      "close_by": "2027-01-05",
+      "thesis": "META broke above its 20-day high (712.45) on 12-17/12-18 and is above its 20/50/200-day averages with RSI 65, leading the tech bounce. Long via METU (2x) for a move to the 736-771 resistance band (target 760) within ~2 weeks. Invalidated below 687 (the 12-17 gap low)."
+    }
+  ],
+  "closed": []
+}
